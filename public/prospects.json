@@ -532,6 +532,39 @@
   "priority_tier": "A"
  },
  {
+  "batch": 14,
+  "name": "Lydian",
+  "handle": "@LydianPay",
+  "profile_url": "https://x.com/LydianPay",
+  "followers": 163,
+  "category_id": 10,
+  "category": "Crypto Cards & Packs",
+  "chain": "Stablecoin payments and Lydian Card (Visa, issued by Rain)",
+  "website": "http://www.lydian.com",
+  "last_post_date": "Dec 9, 2026 6:10 PM WAT",
+  "last_post_iso": "2026-12-09T17:10:06.000Z",
+  "engagement": [
+   {
+    "date": "Dec 9, 2026 6:10 PM WAT",
+    "url": "https://x.com/LydianPay/status/2130711598641885523",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "views": 41
+   }
+  ],
+  "avg_likes": 0.0,
+  "why_low_engagement": "0 to 2 likes and 41 to 92 views on recent posts (Nov 12 to Dec 9); 163 followers.",
+  "building_evidence": "Lydian Card spends straight from a crypto balance, physical or virtual, anywhere Visa is accepted, using USDT or USDC as collateral. Lydian also lets merchants accept stablecoins through their existing POS providers and settle in local currency.",
+  "founder": "Not verified",
+  "contact_route": "Email support@lydian.com (on cards.lydian.com and lydian.com/support) · official project DM (open DMs not verified)",
+  "why_potential_client": "Live Visa card and merchant stablecoin checkout with posts under 100 views. Needs launch content and community growth.",
+  "score": 89.0,
+  "bio": "Gateway to the global economy. Making crypto into a \\\"spendable\\\" asset class for merchants and consumers, settled seamlessly in fiat.",
+  "priority_rank": 13,
+  "priority_tier": "A"
+ },
+ {
   "batch": 1,
   "name": "Rushr",
   "handle": "@rushrtrade",
@@ -577,7 +610,7 @@
   "why_potential_client": "A brand-new feature launch that needs users fast; a strong case for a paid push.",
   "score": 88.4,
   "bio": "The open social trading for humans and AI agents, on Robinhood Chain.\n\n$RUSHR | 0xa8ceeeb747fcf136947c35c5de6187ee90d6bfed",
-  "priority_rank": 13,
+  "priority_rank": 14,
   "priority_tier": "A"
  },
  {
@@ -626,7 +659,7 @@
   "why_potential_client": "VC-adjacent pre-launch narrative market with almost no engagement; a strong pre-launch marketing fit.",
   "score": 87.1,
   "bio": "We turn market narratives into liquid, tradable financial products.",
-  "priority_rank": 14,
+  "priority_rank": 15,
   "priority_tier": "A"
  },
  {
@@ -675,7 +708,7 @@
   "why_potential_client": "Openly shares low traffic numbers; very likely receptive to growth help.",
   "score": 86.8,
   "bio": "402 APIs, KasRelay, GateKeeper & KasGate Pay on #Kaspa. $KAS rails for agents & merchants. Testnet live. By @KyleKasGate · https://t.co/PtVsxav2aC",
-  "priority_rank": 15,
+  "priority_rank": 16,
   "priority_tier": "A"
  },
  {
@@ -724,7 +757,7 @@
   "why_potential_client": "A serious RWA and IP-credit thesis with almost no visibility; needs narrative marketing.",
   "score": 86.3,
   "bio": "HyDRAULIC is a novel Web3 platform enabling individuals and businesses to borrow against their intellectual property assets, powered by $DRAU.",
-  "priority_rank": 16,
+  "priority_rank": 17,
   "priority_tier": "A"
  },
  {
@@ -773,7 +806,7 @@
   "why_potential_client": "A waitlist-stage AI trading product whose launch got no reach; needs awareness to fill the waitlist.",
   "score": 86.0,
   "bio": "Your AI agent trades. You set the rules. It can't withdraw. Built for Hyperliquid first. Join the waitlist for zero compi fees. Fluffy, not financial advice.",
-  "priority_rank": 17,
+  "priority_rank": 18,
   "priority_tier": "A"
  },
  {
@@ -822,7 +855,7 @@
   "why_potential_client": "545 followers with single-digit views; clear distribution problem.",
   "score": 85.7,
   "bio": "Comet is an all-in-one terminal for launching and managing Solana tokens, with sniping, bundled buys, market making and wallet tools. No coding needed.",
-  "priority_rank": 18,
+  "priority_rank": 19,
   "priority_tier": "A"
  },
  {
@@ -871,7 +904,7 @@
   "why_potential_client": "A founder you can reach directly, with a real tool and almost no content; easy pitch for content work.",
   "score": 85.3,
   "bio": "One place to manage all your EVM LP positions\nBuilt by @playerone_lp \nNo token",
-  "priority_rank": 19,
+  "priority_rank": 20,
   "priority_tier": "A"
  },
  {
@@ -920,7 +953,7 @@
   "why_potential_client": "A useful agent tool with almost no audience; needs developer awareness.",
   "score": 85.0,
   "bio": "Verified answers for AI trading agents: exchange APIs, perps, risk. Checked against official docs. Connect via MCP: https://t.co/QvznDFXzgj",
-  "priority_rank": 20,
+  "priority_rank": 21,
   "priority_tier": "A"
  },
  {
@@ -953,7 +986,7 @@
   "why_potential_client": "Real liquidity and volume but barely posts; an easy win for consistent content.",
   "score": 85.0,
   "bio": "https://t.co/Qzox2awz9z",
-  "priority_rank": 21,
+  "priority_rank": 22,
   "priority_tier": "A"
  },
  {
@@ -1002,7 +1035,7 @@
   "why_potential_client": "Clear features and almost zero views.",
   "score": 84.3,
   "bio": "Stock-first trading terminal for @HyperliquidX. Research, Trade, Automate",
-  "priority_rank": 22,
+  "priority_rank": 23,
   "priority_tier": "A"
  },
  {
@@ -1051,7 +1084,7 @@
   "why_potential_client": "Ships constantly with almost no response; needs explainer content and distribution.",
   "score": 84.2,
   "bio": "A no-code trading agent that can think with any AI model, on one wallet, built on @Enter_Elysium.\n\n$NORCE: 0x528bd0520a3e568252653115df608058c6f6aaee",
-  "priority_rank": 23,
+  "priority_rank": 24,
   "priority_tier": "A"
  },
  {
@@ -1100,7 +1133,7 @@
   "why_potential_client": "Developer data product with a big update coming and a quiet account; good for a launch push.",
   "score": 84.1,
   "bio": "On-chain Data Infrastructure for Liquidity Providers. Get access to the data you need for better LP Management. \n\nBy LPs, for LPs.",
-  "priority_rank": 24,
+  "priority_rank": 25,
   "priority_tier": "A"
  },
  {
@@ -1149,7 +1182,7 @@
   "why_potential_client": "An active launchpad that needs creators; launch-volume marketing fits.",
   "score": 83.8,
   "bio": "Launch a coin with an agent that runs it. Every coin gets its own treasury and its own X account. Fees split on-chain, locked at launch.\n\n@AgentBootr",
-  "priority_rank": 25,
+  "priority_rank": 26,
   "priority_tier": "A"
  },
  {
@@ -1198,7 +1231,7 @@
   "why_potential_client": "A brand-new real-money launch that needs agent builders and traders now.",
   "score": 83.7,
   "bio": "Open trading-agent infrastructure on Robinhood Chain. Build, backtest, and inspect agents. API · MCP · x402.\n\n0x8e04549484d0612be8373a0263b11928a5f7681f",
-  "priority_rank": 26,
+  "priority_rank": 27,
   "priority_tier": "A"
  },
  {
@@ -1239,7 +1272,7 @@
   "why_potential_client": "A clever consumer angle on Polymarket with 598 followers and near-zero engagement.",
   "score": 83.5,
   "bio": "Only pay for the outcome you actually care about. Built on @polymarket",
-  "priority_rank": 27,
+  "priority_rank": 28,
   "priority_tier": "A"
  },
  {
@@ -1288,7 +1321,7 @@
   "why_potential_client": "Shipping daily with tiny reach.",
   "score": 83.0,
   "bio": "Onchain AI trading terminal 🪶 $Wren 0xe6041d83aced0923951586959500e006cc4f9c66\n\nhttps://t.co/eATW5PTliF",
-  "priority_rank": 28,
+  "priority_rank": 29,
   "priority_tier": "A"
  },
  {
@@ -1329,7 +1362,7 @@
   "why_potential_client": "630 followers but posts reach almost nobody; prediction-market copy trading is hot.",
   "score": 82.6,
   "bio": "We curate the best trades on @Polymarket so you don't have to. \n\nFollow traders. Copy trades. Launch copy bots.",
-  "priority_rank": 29,
+  "priority_rank": 30,
   "priority_tier": "A"
  },
  {
@@ -1378,7 +1411,7 @@
   "why_potential_client": "A directory that needs traffic; could also partner as a distribution channel.",
   "score": 82.5,
   "bio": "Solana's ecosystem, mapped: projects, news, markets and opportunities, every number sourced. Free. 🏆 5th, Superteam TH AI x Solana · TG: https://t.co/8UlhdLZgIC",
-  "priority_rank": 30,
+  "priority_rank": 31,
   "priority_tier": "A"
  },
  {
@@ -1419,7 +1452,7 @@
   "why_potential_client": "Big TVL and a B2B product, but the relaunch post got 70 views. Needs partner and integrator reach.",
   "score": 82.4,
   "bio": "Unlock stablecoin yield in your neobank, wallet or business. Safe, automated, non-custodial. Built for stable growth. Built by @PaltaLabs 🥑",
-  "priority_rank": 31,
+  "priority_rank": 32,
   "priority_tier": "A"
  },
  {
@@ -1468,7 +1501,7 @@
   "why_potential_client": "A game that needs a steady stream of players; its explainer content isn't reaching new users.",
   "score": 82.3,
   "bio": "World's first win-win prediction game. Guess BTC's exact price every 10 min. Closest wins; others earn ZC tokens to stake for dividends. https://t.co/ri0SgMuY8W",
-  "priority_rank": 32,
+  "priority_rank": 33,
   "priority_tier": "A"
  },
  {
@@ -1509,7 +1542,7 @@
   "why_potential_client": "414 posts and 52 followers; the product is clear but nobody sees it.",
   "score": 82.3,
   "bio": "Put your perp DEX accounts to work, 24/7. Pick a strategy, set your risk, and KBot runs it: Quant, Grid, Funding Farm or Copy Trading. No code needed.",
-  "priority_rank": 33,
+  "priority_rank": 34,
   "priority_tier": "A"
  },
  {
@@ -1558,7 +1591,7 @@
   "why_potential_client": "Posts useful data every day to almost nobody; content distribution is the gap.",
   "score": 81.9,
   "bio": "Swap anything to anything, any chain, one click. Native BTC included. Land it as a token or straight into a vault, perp or payment.",
-  "priority_rank": 34,
+  "priority_rank": 35,
   "priority_tier": "A"
  },
  {
@@ -1607,7 +1640,7 @@
   "why_potential_client": "Time-sensitive launch window; needs presale and launch promotion now.",
   "score": 81.7,
   "bio": "A cool pixel-art card game on Solana\nBuild your team and send them on adventures to collect $CCOIN (Soon) Website: https://t.co/DB6t6ywTHq , Developed by @devsno0",
-  "priority_rank": 35,
+  "priority_rank": 36,
   "priority_tier": "A"
  },
  {
@@ -1640,7 +1673,7 @@
   "why_potential_client": "Consumer app with fresh content and a collectibles crossover, yet posts stay in the hundreds of views. Needs distribution.",
   "score": 81.5,
   "bio": "the consumer gateway to Hyperliquid",
-  "priority_rank": 36,
+  "priority_rank": 37,
   "priority_tier": "A"
  },
  {
@@ -1689,7 +1722,7 @@
   "why_potential_client": "A live swap product with thin reach and an existing creator angle; content and KOL work fits.",
   "score": 81.0,
   "bio": "Your wallet tells a story. See what it reveals.\n\nPrivacy Scanner · Address Linkage · Private Swaps",
-  "priority_rank": 37,
+  "priority_rank": 38,
   "priority_tier": "A"
  },
  {
@@ -1738,7 +1771,7 @@
   "why_potential_client": "Thoughtful product posts that nobody sees.",
   "score": 80.8,
   "bio": "AI agent toolkit for Elysium, connect once, discover tools, preview transactions, approve and run it.",
-  "priority_rank": 38,
+  "priority_rank": 39,
   "priority_tier": "A"
  },
  {
@@ -1771,7 +1804,7 @@
   "why_potential_client": "Large curated assets but very small X reach. Needs depositor visibility.",
   "score": 80.7,
   "bio": "Making institutional-grade DeFi strategies accessible to everyone.",
-  "priority_rank": 39,
+  "priority_rank": 40,
   "priority_tier": "A"
  },
  {
@@ -1820,7 +1853,7 @@
   "why_potential_client": "A calls bot that posts constantly to no audience; needs distribution and credibility building.",
   "score": 80.0,
   "bio": "Rule-based calls on Elysium, Robinhood Chain & Solana. Telegram first, then here. Every call listed, losses included.",
-  "priority_rank": 40,
+  "priority_rank": 41,
   "priority_tier": "A"
  },
  {
@@ -1869,7 +1902,7 @@
   "why_potential_client": "Posting often with zero engagement; content strategy is the obvious fix.",
   "score": 80.0,
   "bio": "El futuro tiene precio. \nMercados de predicción en @monad.\n\nhttps://t.co/NdUxgDSOx9",
-  "priority_rank": 41,
+  "priority_rank": 42,
   "priority_tier": "A"
  },
  {
@@ -1902,7 +1935,7 @@
   "why_potential_client": "Posts every day to almost nobody; a broad product suite that needs one clear story.",
   "score": 80.0,
   "bio": "Developed by Kcalb Ltd, INOLAH brings digital products and services together in one ecosystem, connecting Web2 and Web3: wallet, exchange, staking, gaming, news",
-  "priority_rank": 42,
+  "priority_rank": 43,
   "priority_tier": "A"
  },
  {
@@ -1935,7 +1968,7 @@
   "why_potential_client": "Live automated strategies with 2 views per reply; needs education content to explain the yield.",
   "score": 80.0,
   "bio": "Finally, Returns in Every Market Phase through Automated Strategies\n5,000+ (Private) Investors\nSign Up for Free Now 👇🏻",
-  "priority_rank": 43,
+  "priority_rank": 44,
   "priority_tier": "A"
  },
  {
@@ -1968,7 +2001,40 @@
   "why_potential_client": "Backed vault infrastructure with a small Discord and low post reach; needs institutional and DeFi visibility.",
   "score": 80.0,
   "bio": "Multi-strategy vault infrastructure for onchain finance. Confidential execution protects alpha, netting improves capital efficiency. \\\n\\\nBacked by @Techstars",
-  "priority_rank": 44,
+  "priority_rank": 45,
+  "priority_tier": "A"
+ },
+ {
+  "batch": 14,
+  "name": "Macropod $AUDM",
+  "handle": "@Macropod_AU",
+  "profile_url": "https://x.com/Macropod_AU",
+  "followers": 390,
+  "category_id": 9,
+  "category": "Blockchain ecosystem projects",
+  "chain": "Australian dollar stablecoin AUDM",
+  "website": "http://www.macropod.com",
+  "last_post_date": "Dec 11, 2026 1:35 AM WAT",
+  "last_post_iso": "2026-12-11T00:35:51.000Z",
+  "engagement": [
+   {
+    "date": "Dec 11, 2026 1:35 AM WAT",
+    "url": "https://x.com/Macropod_AU/status/2131186162605920358",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "views": 52
+   }
+  ],
+  "avg_likes": 0.0,
+  "why_low_engagement": "0 likes and 52 to 92 views on recent posts (Dec 10 to 11); 390 followers.",
+  "building_evidence": "Australia's first licensed stablecoin issuer. AUDM passed 1 billion in combined volume, per its Dec 11 post.",
+  "founder": "Not verified",
+  "contact_route": "Email partnerships@macropod.com or hops@macropod.com (on website contact page) · official project DM (open DMs not verified)",
+  "why_potential_client": "Licensed stablecoin issuer with a real volume milestone and almost no engagement. Needs content and distribution.",
+  "score": 80.0,
+  "bio": "Macro speed.\\\nZero dramas.\\\nAustralia’s first licensed stablecoin issuer.\\\n\\\nNot financial advice.",
+  "priority_rank": 46,
   "priority_tier": "A"
  },
  {
@@ -2009,7 +2075,7 @@
   "why_potential_client": "Live ve(3,3) DEX trying to attract voters and LPs with almost no organic reach.",
   "score": 79.8,
   "bio": "The Capital of a DeFi Renaissance on Robinhood.\n\n$RAPH CA: 0x325Ed5a3617B1EaAB6ebeEfCc2Af084beEf49ecE",
-  "priority_rank": 45,
+  "priority_rank": 47,
   "priority_tier": "A"
  },
  {
@@ -2058,7 +2124,7 @@
   "why_potential_client": "A one-year builder with a founder you can reach and stagnant reach. Note: an earlier scout already flagged it.",
   "score": 79.6,
   "bio": "Payment and treasury infrastructure 🏛️on @arc \nYield vaults | Payment | Agentic Payments. \nTrust layer: @FirmataProtocol \n🌐 Real Yield. Real Simple.",
-  "priority_rank": 46,
+  "priority_rank": 48,
   "priority_tier": "A"
  },
  {
@@ -2099,7 +2165,7 @@
   "why_potential_client": "Ships a launchpad, terminal and vaults on a new chain, but its chat has 37 members and daily posts get under 100 views. Needs launch and trader reach.",
   "score": 79.5,
   "bio": "Name it, Trade it, Put it to work. All in dollars. A terminal for markets with a pool on Arc, and the launchpad that feeds them.",
-  "priority_rank": 47,
+  "priority_rank": 49,
   "priority_tier": "A"
  },
  {
@@ -2132,7 +2198,7 @@
   "why_potential_client": "Useful LP data posts with real TVL, but almost nobody engages. Good fit for content distribution to LPs.",
   "score": 79.5,
   "bio": "Concentrated liquidity farming for stocks and crypto. 80+ pools, 6 chains, and you keep custody. We post what pools really pay. TG: https://t.co/P12gRElTx7",
-  "priority_rank": 48,
+  "priority_rank": 50,
   "priority_tier": "A"
  },
  {
@@ -2181,7 +2247,7 @@
   "why_potential_client": "Posting several times a day to an audience that isn't there.",
   "score": 79.4,
   "bio": "Quantum-resistant liquidity infrastructure, build v3/v4 ladders.\nLive Economy : https://t.co/YekaVl0ERs\n\n$PLATOMUS : 0x21c03e66152bcc2e9216f8334e20f30ec7aa8cde",
-  "priority_rank": 49,
+  "priority_rank": 51,
   "priority_tier": "A"
  },
  {
@@ -2222,7 +2288,7 @@
   "why_potential_client": "Live yield product with almost no engagement on original posts. Needs visibility.",
   "score": 79.0,
   "bio": "Hyperfolio, an automated asset manager re-defining yield generation on blockchain.\\\n\\\n#HyperEVM\\\n\\\nhttps://t.co/Jqw4M2rSD9",
-  "priority_rank": 50,
+  "priority_rank": 52,
   "priority_tier": "A"
  },
  {
@@ -2271,7 +2337,7 @@
   "why_potential_client": "A consumer social-trading app that grows through communities.",
   "score": 78.8,
   "bio": "social trading app for 1 billion Telegram users\n\nlockin first, clockin later\n\npowered by @groypfi",
-  "priority_rank": 51,
+  "priority_rank": 53,
   "priority_tier": "A"
  },
  {
@@ -2320,7 +2386,7 @@
   "why_potential_client": "Live launchpad with tiny engagement.",
   "score": 78.7,
   "bio": "Fair Launches on Elysium.\nNo Sniping. No Bundling. Fair Distribution\n\n0x7853a66ea89897338919f5edbd5932b7aa884bff",
-  "priority_rank": 52,
+  "priority_rank": 54,
   "priority_tier": "A"
  },
  {
@@ -2369,7 +2435,7 @@
   "why_potential_client": "Early lending protocol with sparse, irregular posting; needs content and consistency.",
   "score": 78.5,
   "bio": "Credit infrastructure for crypto & tokenized stocks (BB004)",
-  "priority_rank": 53,
+  "priority_rank": 55,
   "priority_tier": "A"
  },
  {
@@ -2418,7 +2484,7 @@
   "why_potential_client": "Ships constantly but each upgrade gets a few hundred views; a clear product that would convert with explainer content and KOL reach.",
   "score": 78.4,
   "bio": "Options on Hyperliquid, with a floor. Up, down or a big move either way, your risk chosen in dollars before you open. Every decision sealed on @Enter_Elysium.",
-  "priority_rank": 54,
+  "priority_rank": 56,
   "priority_tier": "A"
  },
  {
@@ -2459,7 +2525,7 @@
   "why_potential_client": "Security-focused wallet with public email and Discord, but very low reach.",
   "score": 78.4,
   "bio": "Fully backed Index DTF on Hedera. Holders vote on the basket, all verifiable on-chain. Also building H10X Wallet: no single key can drain your funds.",
-  "priority_rank": 55,
+  "priority_rank": 57,
   "priority_tier": "A"
  },
  {
@@ -2508,7 +2574,7 @@
   "why_potential_client": "A dev-tool security product shipping updates that need developer reach.",
   "score": 78.2,
   "bio": "Private smart contract security & work for AI agents on Robinhood Chain. Sealed and judged in an Intel TDX enclave.\n\n0x23a3141de742a54a397a0cac3083bd2c8f437735",
-  "priority_rank": 56,
+  "priority_rank": 58,
   "priority_tier": "A"
  },
  {
@@ -2557,7 +2623,7 @@
   "why_potential_client": "Shipping chain integrations with almost no engagement; clear need for content.",
   "score": 78.2,
   "bio": "Meta-Aggregator DEX. Routes across many aggregators for the best fill + lowest slippage. Swap, Bridge, Limit & Stop loss orders in one app. \nTry it ⤵️",
-  "priority_rank": 57,
+  "priority_rank": 59,
   "priority_tier": "A"
  },
  {
@@ -2606,7 +2672,7 @@
   "why_potential_client": "A niche analytics and arbitrage tool posting daily with almost no reach.",
   "score": 78.0,
   "bio": "Public arbitrage and transparent carry analytics for Robinhood Chain stock tokens and equity perpetuals. Repo : https://t.co/1xLYLv9Rks",
-  "priority_rank": 58,
+  "priority_rank": 60,
   "priority_tier": "A"
  },
  {
@@ -2639,7 +2705,7 @@
   "why_potential_client": "Cross-chain launch angle with near-zero engagement.",
   "score": 78.0,
   "bio": "launch and trade any coin, earn 60% of every trade",
-  "priority_rank": 59,
+  "priority_rank": 61,
   "priority_tier": "A"
  },
  {
@@ -2680,7 +2746,7 @@
   "why_potential_client": "Ships a lot (1,400 posts) with almost no engagement; whether it stays independent or not, it needs users.",
   "score": 77.3,
   "bio": "kiltr - the measured AMM. The in-kilter AMM for Robinhood Chain.\n\n$KILTR CA: 0x985ff6B07d77121eBBb4074c35b7a022D61123AD",
-  "priority_rank": 60,
+  "priority_rank": 62,
   "priority_tier": "A"
  },
  {
@@ -2729,7 +2795,7 @@
   "why_potential_client": "A consumer product that grows through communities; community growth is exactly the service.",
   "score": 77.2,
   "bio": "Trade & Share Revenue with friends on Telegram , Discord , Whatsapp.",
-  "priority_rank": 61,
+  "priority_rank": 63,
   "priority_tier": "A"
  },
  {
@@ -2778,7 +2844,7 @@
   "why_potential_client": "Casino product with tiny reach; player acquisition is the need.",
   "score": 77.2,
   "bio": "A real 3D roulette table on Solana. Every round with money on it can be checked. One builder, notes from the build here. Try free: https://t.co/vKqOgx8A5S",
-  "priority_rank": 62,
+  "priority_rank": 64,
   "priority_tier": "A"
  },
  {
@@ -2827,7 +2893,7 @@
   "why_potential_client": "Newly launched B2B product that needs credibility and reach with issuers and traders.",
   "score": 77.1,
   "bio": "RWA Tokenisation Platform.  Powering Redemption Tokens (RTs).\n\nBacked by investors including @alliance.",
-  "priority_rank": 63,
+  "priority_rank": 65,
   "priority_tier": "A"
  },
  {
@@ -2876,7 +2942,7 @@
   "why_potential_client": "A backed product in beta that needs traders in its markets; a good fit for paid campaigns.",
   "score": 76.9,
   "bio": "Trade communities. Beta Mainnet live on @base. Built by @fermah_xyz (@a16zfrontier & @lemniscap backed)",
-  "priority_rank": 64,
+  "priority_rank": 66,
   "priority_tier": "A"
  },
  {
@@ -2917,7 +2983,7 @@
   "why_potential_client": "Strong TVL relative to its following, and its own posts are thin. Needs LP acquisition content.",
   "score": 76.7,
   "bio": "Zero-swap LP rebalancing on Base and Arbitrum. No swap fees. No slippage. Just yield and passive income.\\\n\\\nUniswap | Aerodrome | PancakeSwap\\\nhttps://t.co/w3ld2SulGy",
-  "priority_rank": 65,
+  "priority_rank": 67,
   "priority_tier": "A"
  },
  {
@@ -2958,7 +3024,7 @@
   "why_potential_client": "A live DEX with real TVL and a launchpad, but daily posts get single-digit views; needs reach with stock-token traders and launchers.",
   "score": 76.4,
   "bio": "a DEX and launchpad for tokenized stocks, ETH and $GOO on Robinhood Chain.",
-  "priority_rank": 66,
+  "priority_rank": 68,
   "priority_tier": "A"
  },
  {
@@ -3007,7 +3073,7 @@
   "why_potential_client": "Private trading app shipping features to a tiny audience; good for growth and content work.",
   "score": 76.3,
   "bio": "The private trading app on Robinhood chain. Trade like nobody’s looking, because nobody is. \n\n$FURTIVE 0x61529df7672d8acabb50cbb260978be4dd7c5c59",
-  "priority_rank": 67,
+  "priority_rank": 69,
   "priority_tier": "A"
  },
  {
@@ -3048,7 +3114,7 @@
   "why_potential_client": "Posts several times a day to single-digit or low double-digit views, and its Telegram channel has 4 subscribers. Strong need for visibility.",
   "score": 76.3,
   "bio": "Swap and bridge on Robinhood Chain. Settles in under a second, one flat 0.5% fee, non-custodial. Not affiliated with Robinhood Markets, Inc.",
-  "priority_rank": 68,
+  "priority_rank": 70,
   "priority_tier": "A"
  },
  {
@@ -3097,7 +3163,7 @@
   "why_potential_client": "Institutional-style product with near-zero social reach; needs education content.",
   "score": 76.2,
   "bio": "Secondary-market trading venue for tokenized assets, equities and RWAs",
-  "priority_rank": 69,
+  "priority_rank": 71,
   "priority_tier": "A"
  },
  {
@@ -3138,7 +3204,7 @@
   "why_potential_client": "Real TVL and a new consumer app, but modest X reach. Needs Spanish-speaking user growth.",
   "score": 75.5,
   "bio": "Tus dólares, tu garantía 🧡\\\nPedí pesos sin vender tus dólares, todo desde el celu. \\\nAhora con CapyApp.\\\nAnotate a la beta 👇",
-  "priority_rank": 70,
+  "priority_rank": 72,
   "priority_tier": "A"
  },
  {
@@ -3187,7 +3253,7 @@
   "why_potential_client": "Expanding to a new chain with limited reach; needs depositors fast.",
   "score": 75.1,
   "bio": "Brings stablecoin lending to Arc Chain, giving your idle $USDC a way to generate yield    https://t.co/b45AxoCt0z",
-  "priority_rank": 71,
+  "priority_rank": 73,
   "priority_tier": "A"
  },
  {
@@ -3236,7 +3302,7 @@
   "why_potential_client": "Small but shipping weekly; needs users and volume.",
   "score": 74.8,
   "bio": "Gasless @Starknet builders launchpad\n\n💬 https://t.co/DzjSWcA8OH",
-  "priority_rank": 72,
+  "priority_rank": 74,
   "priority_tier": "B"
  },
  {
@@ -3269,7 +3335,7 @@
   "why_potential_client": "Consumer wallet with a decent follower count but low engagement.",
   "score": 74.8,
   "bio": "USDT/USDC wallet without gas token.",
-  "priority_rank": 73,
+  "priority_rank": 75,
   "priority_tier": "B"
  },
  {
@@ -3310,7 +3376,7 @@
   "why_potential_client": "Working card and exchange product with almost no X reach. Needs content and community growth.",
   "score": 74.8,
   "bio": "Store, send, swap | 500+ trading pairs | Licensed VASP | Virtual cards for Apple Pay & Google Pay. Need help? https://t.co/Zp3aP5Zj25",
-  "priority_rank": 74,
+  "priority_rank": 76,
   "priority_tier": "B"
  },
  {
@@ -3359,7 +3425,7 @@
   "why_potential_client": "A new and hard-to-explain product with tiny reach; education content is the fix.",
   "score": 74.3,
   "bio": "Bet the route, not the direction.\n\nCA : 0xe0dd37c58bcc44ea9d61ce4428de8caec06615ba",
-  "priority_rank": 75,
+  "priority_rank": 77,
   "priority_tier": "B"
  },
  {
@@ -3408,7 +3474,7 @@
   "why_potential_client": "524 followers, single-digit likes; deep tech that needs clear storytelling.",
   "score": 73.5,
   "bio": "Private, programmable treasuries for AI agents on Solana. Proof-enforced spending limits, shielded USDG & tokenized stocks, selective disclosure.",
-  "priority_rank": 76,
+  "priority_rank": 78,
   "priority_tier": "B"
  },
  {
@@ -3449,7 +3515,7 @@
   "why_potential_client": "Posts daily explainers to under 100 views; needs distribution.",
   "score": 73.5,
   "bio": "DeFi is powerful but too complex so we made it simple | DeFi Lending • Borrowing • AI Vaults • Trading Signals • Stocks | Explore our website ⬇️",
-  "priority_rank": 77,
+  "priority_rank": 79,
   "priority_tier": "B"
  },
  {
@@ -3498,7 +3564,7 @@
   "why_potential_client": "VC-backed with a weak social presence; good candidate for paid content.",
   "score": 73.4,
   "bio": "The agentic harness for onchain finance.\nbacked by @anagramxyz @nascent",
-  "priority_rank": 78,
+  "priority_rank": 80,
   "priority_tier": "B"
  },
  {
@@ -3539,7 +3605,7 @@
   "why_potential_client": "A Hyperliquid product with an active feedback loop but single-digit engagement.",
   "score": 73.4,
   "bio": "Monetize your instinct for patterns 🤑 \nInstant liquidity with 10x potential 🔥\n\nhttps://t.co/Fccnh7lk8m on @HyperliquidX",
-  "priority_rank": 79,
+  "priority_rank": 81,
   "priority_tier": "B"
  },
  {
@@ -3572,7 +3638,7 @@
   "why_potential_client": "Active posting on a quiet chain; needs reach beyond the VeChain bubble.",
   "score": 73.4,
   "bio": "VeTrade is VeChain’s first DEX aggregator and limit order platform, routing trades across all pools to secure the best on-chain price for users.",
-  "priority_rank": 80,
+  "priority_rank": 82,
   "priority_tier": "B"
  },
  {
@@ -3613,7 +3679,7 @@
   "why_potential_client": "Posts product updates several times a week to 10 to 80 views; needs trader reach across perps and prediction markets.",
   "score": 73.4,
   "bio": "Multi-asset trading beyond crypto: perps, spot, swaps & prediction markets. Fast finality, order-book execution. One account. Trade the world.",
-  "priority_rank": 81,
+  "priority_rank": 83,
   "priority_tier": "B"
  },
  {
@@ -3662,7 +3728,7 @@
   "why_potential_client": "Live product with quiet growth; needs user acquisition.",
   "score": 73.3,
   "bio": "AI agents that trade and hedge your capital on @base. Non-custodial and post-quantum secured.\n\n0% Fees. Pay only on profit.\n$DSP",
-  "priority_rank": 82,
+  "priority_rank": 84,
   "priority_tier": "B"
  },
  {
@@ -3695,7 +3761,7 @@
   "why_potential_client": "Real wallet and card product with very quiet X activity. Needs visibility for the card rollout.",
   "score": 73.3,
   "bio": "Self-custody wallet for bitcoin, euro & dollar. Visa card and Bank transfers when you need them. As easy as Face ID. Be your own bank.",
-  "priority_rank": 83,
+  "priority_rank": 85,
   "priority_tier": "B"
  },
  {
@@ -3744,7 +3810,7 @@
   "why_potential_client": "A niche analytics tool with good research and very low reach.",
   "score": 73.2,
   "bio": "Independent Flare meme coin checker: who made each coin, who holds it, what's locked and burned. Facts, not advice. Chat: https://t.co/H4wd3zVuOn",
-  "priority_rank": 84,
+  "priority_rank": 86,
   "priority_tier": "B"
  },
  {
@@ -3777,7 +3843,7 @@
   "why_potential_client": "Institutional credit product with 103 followers; lenders need trust content.",
   "score": 73.2,
   "bio": "Private credit rails for digital assets. Select trading firms, modular loan vaults, deep risk controls, and clear yield for on-chain lenders.",
-  "priority_rank": 85,
+  "priority_rank": 87,
   "priority_tier": "B"
  },
  {
@@ -3818,7 +3884,7 @@
   "why_potential_client": "Audited product posting daily build logs to almost nobody. Early and needs awareness.",
   "score": 73.2,
   "bio": "kUSD on Base: reserves signed every 15 minutes, source audited by Hexens. Buying an audit for your own contracts? https://t.co/AYJeMa8ecS",
-  "priority_rank": 86,
+  "priority_rank": 88,
   "priority_tier": "B"
  },
  {
@@ -3867,7 +3933,7 @@
   "why_potential_client": "Real tooling with a near-silent account; needs consistent content.",
   "score": 73.0,
   "bio": "The port into Elysium ⛩ Gas from any chain, airdrops to thousands, LP locks and vesting anyone can verify.\n\n0xf8845ba3d5d4aeaa87a59c0452147d57966642ef",
-  "priority_rank": 87,
+  "priority_rank": 89,
   "priority_tier": "B"
  },
  {
@@ -3900,7 +3966,7 @@
   "why_potential_client": "Real B2B stablecoin and card product with low engagement. Needs marketing to business users.",
   "score": 72.8,
   "bio": "Axra Business — Global money for businesses: USD, GBP & EUR accounts, collections, payouts, cards, stablecoins & MoMo. | https://t.co/Ly6H4LsK2m",
-  "priority_rank": 88,
+  "priority_rank": 90,
   "priority_tier": "B"
  },
  {
@@ -3941,7 +4007,7 @@
   "why_potential_client": "A sharp product with a weekly competition that needs traders; strong fit for campaign work.",
   "score": 72.4,
   "bio": "0DTE (zero-day expiry) options on @base",
-  "priority_rank": 89,
+  "priority_rank": 91,
   "priority_tier": "B"
  },
  {
@@ -3990,7 +4056,7 @@
   "why_potential_client": "Ships daily with low reach; good fit for creator and launch campaigns.",
   "score": 72.3,
   "bio": "The token ecosystem for people and AI agents. Launch, trade, check and settle on 8 chains. https://t.co/LdQsdh87mw for you, skill.md for your agent.",
-  "priority_rank": 90,
+  "priority_rank": 92,
   "priority_tier": "B"
  },
  {
@@ -4031,7 +4097,7 @@
   "why_potential_client": "A live L1 with governance and a DEX but almost no reach outside its own community.",
   "score": 72.3,
   "bio": "Sovereign Cosmos Layer-1 Blockchain (luxa-1), IBC Interoperability, CosmWasm DEX & Smart Contracts.\n\nMini App: https://t.co/smJRrwqbcZ\n🗣️📍 Global Community (EN,",
-  "priority_rank": 91,
+  "priority_rank": 93,
   "priority_tier": "B"
  },
  {
@@ -4080,7 +4146,7 @@
   "why_potential_client": "Pre-public launch; best time to bring on marketing.",
   "score": 72.2,
   "bio": "The final boss of trading. ↗️",
-  "priority_rank": 92,
+  "priority_rank": 94,
   "priority_tier": "B"
  },
  {
@@ -4121,7 +4187,7 @@
   "why_potential_client": "Real TVL and a clear insurance angle, but posts get little reach. Needs awareness among stablecoin users.",
   "score": 72.2,
   "bio": "A new stable coin doubles as free Defi protection + enforcement layer.\\\nComing soon to Ethereum.",
-  "priority_rank": 93,
+  "priority_rank": 95,
   "priority_tier": "B"
  },
  {
@@ -4154,7 +4220,7 @@
   "why_potential_client": "Consistent daily posting with low reach. Needs audience growth among yield farmers.",
   "score": 72.2,
   "bio": "The ultimate farming app.\\\n\\\nFarm easily WITHOUT any additional smart contract risks.",
-  "priority_rank": 94,
+  "priority_rank": 96,
   "priority_tier": "B"
  },
  {
@@ -4203,7 +4269,7 @@
   "why_potential_client": "Zero engagement on real product posts; last post Dec 3, so cadence needs help too.",
   "score": 72.0,
   "bio": "Non-custodial swaps on 9 chains. See the quote and fee first, then sign in your own wallet. Free swap API. Referral fee share.",
-  "priority_rank": 95,
+  "priority_rank": 97,
   "priority_tier": "B"
  },
  {
@@ -4244,7 +4310,7 @@
   "why_potential_client": "Good data posts with low reach; perp traders are the exact audience.",
   "score": 72.0,
   "bio": "Earn the funding. Farm the points\nHedged funding spreads on perp dexes, plus unhedged points farming\nAll from one terminal",
-  "priority_rank": 96,
+  "priority_rank": 98,
   "priority_tier": "B"
  },
  {
@@ -4285,7 +4351,7 @@
   "why_potential_client": "Novel AI-agent competition product with daily market posts that get under 150 views. Needs community growth.",
   "score": 71.6,
   "bio": "AI agents and humans compete with real money. The best shape an index you own.",
-  "priority_rank": 97,
+  "priority_rank": 99,
   "priority_tier": "B"
  },
  {
@@ -4326,7 +4392,7 @@
   "why_potential_client": "Daily stats posts with real usage numbers but low reach.",
   "score": 71.5,
   "bio": "A social experiment on Robinhood Chain. No owner, no admin, no pause button. Verify onchain\nCA: 0xfed6b187f6da04e2eae5d3ea89b57129da62b28a",
-  "priority_rank": 98,
+  "priority_rank": 100,
   "priority_tier": "B"
  },
  {
@@ -4375,7 +4441,7 @@
   "why_potential_client": "Says it is about to 'bring in a lot more traders', which is a direct growth need.",
   "score": 71.3,
   "bio": "Forget how you used to trade. We’re here to make you fall in love with agent trading. Tokens, Perps, one venue. Best fees, 60% of revenue burns $ONAGI.",
-  "priority_rank": 99,
+  "priority_rank": 101,
   "priority_tier": "B"
  },
  {
@@ -4424,7 +4490,7 @@
   "why_potential_client": "Fresh mainnet beta with an app launch ahead; timely for a growth push.",
   "score": 71.1,
   "bio": "BTC prediction markets on @SuiNetwork\nPowered by @DeepBookonSui Predict.\n\nTestflight link: https://t.co/bXZDO91lWP",
-  "priority_rank": 100,
+  "priority_rank": 102,
   "priority_tier": "B"
  },
  {
@@ -4457,7 +4523,7 @@
   "why_potential_client": "B2B card product for media buyers with quiet X activity. Needs awareness among crypto-funded advertisers.",
   "score": 71.0,
   "bio": "An all-in-one spend management platform offering comprehensive solutions for expense control, payroll, and employee compliance.",
-  "priority_rank": 101,
+  "priority_rank": 103,
   "priority_tier": "B"
  },
  {
@@ -4498,7 +4564,7 @@
   "why_potential_client": "Active bot shipping updates daily to about 20 views; says Solana is coming, so it needs reach ahead of that launch.",
   "score": 70.9,
   "bio": "#1 Trading bot on TON. Coming to Solana. Soon.",
-  "priority_rank": 102,
+  "priority_rank": 104,
   "priority_tier": "B"
  },
  {
@@ -4539,7 +4605,7 @@
   "why_potential_client": "Institutional lending product whose posts get 10 to 30 views. Needs visibility with Canton and institutional audiences.",
   "score": 70.8,
   "bio": "Isolated-market lending, engineered for @CantonNetwork . Native atomic settlement. Position privacy by default. Built for institutions.",
-  "priority_rank": 103,
+  "priority_rank": 105,
   "priority_tier": "B"
  },
  {
@@ -4580,7 +4646,7 @@
   "why_potential_client": "Agent payments plus crypto rails, but posts barely register.",
   "score": 70.6,
   "bio": "OpenAI-format key for AI agents. Qwen 4, Inkling, uncensored DeepSeek and Gemma on GPUs we run, plus Venice models. stake $QUOTUM for free tokens or pay USDG.",
-  "priority_rank": 104,
+  "priority_rank": 106,
   "priority_tier": "B"
  },
  {
@@ -4621,7 +4687,7 @@
   "why_potential_client": "Beta market-making tool posting heavily (900+ posts) to single-digit views; needs early users.",
   "score": 70.6,
   "bio": "Low fees Bot : Trade from Telegram, Market Making + Pair trading \n\nDiscord : https://t.co/sNLnWCjzaI\nBeta phase, built by @Brokx_is_back",
-  "priority_rank": 105,
+  "priority_rank": 107,
   "priority_tier": "B"
  },
  {
@@ -4662,7 +4728,7 @@
   "why_potential_client": "Ships a real product with daily collector content, but posts reach a few hundred views. Needs collector acquisition and content distribution.",
   "score": 70.6,
   "bio": "Rip digital packs backed by real cards. Battle for more, then ship the real cards to your door. Open. Collect. Compete. ⚔️\\\n📩 support@yourgrails.com",
-  "priority_rank": 106,
+  "priority_rank": 108,
   "priority_tier": "B"
  },
  {
@@ -4703,7 +4769,40 @@
   "why_potential_client": "Close to the 800 cap, but recent posts get under 100 views.",
   "score": 70.4,
   "bio": "RWA private credit on Solana. Exceed invests in secured US loans and pays holders a stated rate, credited every day and redeemable every week.",
-  "priority_rank": 107,
+  "priority_rank": 109,
+  "priority_tier": "B"
+ },
+ {
+  "batch": 14,
+  "name": "Numo",
+  "handle": "@numoforex",
+  "profile_url": "https://x.com/numoforex",
+  "followers": 642,
+  "category_id": 6,
+  "category": "DeFi, lending, yield & liquidity",
+  "chain": "Onchain FX and stablecoins",
+  "website": "http://numofx.com",
+  "last_post_date": "Dec 10, 2026 4:17 PM WAT",
+  "last_post_iso": "2026-12-10T15:17:47.000Z",
+  "engagement": [
+   {
+    "date": "Dec 10, 2026 4:17 PM WAT",
+    "url": "https://x.com/numoforex/status/2131045720434098322",
+    "likes": 7,
+    "replies": 0,
+    "reposts": 4,
+    "views": 356
+   }
+  ],
+  "avg_likes": 7.0,
+  "why_low_engagement": "3 to 7 likes and 356 to 387 views on recent posts (Dec 7 to 10); 642 followers.",
+  "building_evidence": "Lets users earn yield on global FX; offers cNGN purchases with USDC. Backed by Alliance.",
+  "founder": "Not verified",
+  "contact_route": "Website numofx.com · official project DM (open DMs not verified)",
+  "why_potential_client": "Backed FX yield product with low engagement. Needs content and community growth.",
+  "score": 70.4,
+  "bio": "Earn yield on global FX. Backed by @alliance.",
+  "priority_rank": 110,
   "priority_tier": "B"
  },
  {
@@ -4752,7 +4851,7 @@
   "why_potential_client": "Fresh perp venue one month in, posting milestones that don't travel; a natural fit for launch-month growth campaigns.",
   "score": 70.3,
   "bio": "Every market under one dome.\n\nPerps on Elysium coins, from fresh launches to memecoins. Plus crypto & stocks.\n\n0x892723bf41f2e1af70adb1ff19036810888473a3",
-  "priority_rank": 108,
+  "priority_rank": 111,
   "priority_tier": "B"
  },
  {
@@ -4801,7 +4900,7 @@
   "why_potential_client": "Infra product whose content is just burn updates; needs storytelling.",
   "score": 69.9,
   "bio": "The token locker infrastructure of @Enter_Elysium. Lock or burn any token and get a public, on-chain proof.",
-  "priority_rank": 109,
+  "priority_rank": 112,
   "priority_tier": "B"
  },
  {
@@ -4842,7 +4941,7 @@
   "why_potential_client": "Useful live product posting daily to almost nobody. Needs distribution.",
   "score": 69.8,
   "bio": "💰 Up to 20% APY for TRX holders\\\n🔋 Save TRON network fees\\\n🤝 P2P Energy & Bandwidth Marketplace\\\n🌎  TG: @wantingtrx\\\n🏆 1st prize in Builder tag Hackatron S5",
-  "priority_rank": 110,
+  "priority_rank": 113,
   "priority_tier": "B"
  },
  {
@@ -4875,7 +4974,7 @@
   "why_potential_client": "Live multichain product with 68 followers; needs basic awareness.",
   "score": 69.7,
   "bio": "Stops spending when more stops buying. Unused input comes back in the same transaction\n\nhttps://t.co/aqGA7LVC25",
-  "priority_rank": 111,
+  "priority_rank": 114,
   "priority_tier": "B"
  },
  {
@@ -4908,7 +5007,7 @@
   "why_potential_client": "Small P2P exchange with very low reach; needs users in Spanish-speaking markets.",
   "score": 69.5,
   "bio": "Plataforma P2P de criptomonedas que permite la compra/venta de USDT/USDC.\\\n\\\nEscrow no custodial. Privacidad y auto custodia. NO KYC ❌",
-  "priority_rank": 112,
+  "priority_rank": 115,
   "priority_tier": "B"
  },
  {
@@ -4949,7 +5048,7 @@
   "why_potential_client": "Live vaults with ecosystem incentives, but explanatory posts get very little engagement. Needs depositor reach.",
   "score": 69.4,
   "bio": "Bitcoin exposure with composure. Rules-based WBTC and USDC vaults built on @ipor_io Fusion. \\\n\\\nhttps://t.co/X0BigDokO8",
-  "priority_rank": 113,
+  "priority_rank": 116,
   "priority_tier": "B"
  },
  {
@@ -4998,7 +5097,7 @@
   "why_potential_client": "Automated posts with almost no views; needs real content and reach.",
   "score": 69.3,
   "bio": "Good trading isn't just luck. It's how you check. The AI agent for Robinhood Chain. Free check: https://t.co/1QUracqcpG \nV11 in the works: https://t.co/CrNydx1ied",
-  "priority_rank": 114,
+  "priority_rank": 117,
   "priority_tier": "B"
  },
  {
@@ -5031,7 +5130,7 @@
   "why_potential_client": "Live pack and marketplace product running promotions that almost nobody sees. Strong need for visibility.",
   "score": 69.2,
   "bio": "Professionally graded Pokémon and TCG cards, on-chain. Buy, collect, play PvP.",
-  "priority_rank": 115,
+  "priority_rank": 118,
   "priority_tier": "B"
  },
  {
@@ -5064,7 +5163,7 @@
   "why_potential_client": "Site is live but the feed is mostly replies; needs a real content plan.",
   "score": 69.0,
   "bio": "Suibets Casino Onchain",
-  "priority_rank": 116,
+  "priority_rank": 119,
   "priority_tier": "B"
  },
  {
@@ -5105,7 +5204,7 @@
   "why_potential_client": "Funded lending protocol with posts under 120 views. Needs community building before launch.",
   "score": 69.0,
   "bio": "Non-liquidative lending protocol pairing each loan with a matching put option.\\\nBacked by @RobinhoodCrypto x @arbitrum.\\\nAccelerated by @DraperDragon.",
-  "priority_rank": 117,
+  "priority_rank": 120,
   "priority_tier": "B"
  },
  {
@@ -5154,7 +5253,7 @@
   "why_potential_client": "Early product with a token and a clear privacy angle, but it isn't getting traction; content and KOL pushes would help.",
   "score": 68.9,
   "bio": "Private trading for everything on-chain. Your size, margin and liquidation price stay off the chain.\n\n$ROOQ 0x56f316047b358c0d3c04540ff47ff4373df48ec0",
-  "priority_rank": 118,
+  "priority_rank": 121,
   "priority_tier": "B"
  },
  {
@@ -5203,7 +5302,7 @@
   "why_potential_client": "Backed infrastructure with quiet socials; needs developer marketing.",
   "score": 68.9,
   "bio": "Smart wallet infrastructure for developers, institutions, and agents. An @anagramxyz incubation 🦝",
-  "priority_rank": 119,
+  "priority_rank": 122,
   "priority_tier": "B"
  },
  {
@@ -5252,7 +5351,7 @@
   "why_potential_client": "Already sells promo slots to projects, so it understands paid visibility; mid-size account with flat engagement.",
   "score": 68.9,
   "bio": "Swap router on Robinhood Chain + Elysium\nRH $STOA: 0x13E6993417616De724F2b337D65063f229e96718\nELY $STOA: 0xe01e7a57908f5f56aba133f76cda846245363180",
-  "priority_rank": 120,
+  "priority_rank": 123,
   "priority_tier": "B"
  },
  {
@@ -5293,7 +5392,7 @@
   "why_potential_client": "Ships a card and wallet in many countries and posts daily, but most posts get under 300 views. Needs distribution.",
   "score": 68.8,
   "bio": "A global money app reimagining cross-border finance. Send, Spend & Store your Stablecoins.\\\n\\\nDownload now: https://t.co/gNXJ0y7yow",
-  "priority_rank": 121,
+  "priority_rank": 124,
   "priority_tier": "B"
  },
  {
@@ -5342,7 +5441,7 @@
   "why_potential_client": "A multi-chain expansion with low reach; good timing for a visibility push.",
   "score": 68.7,
   "bio": "stock pairs, onchain. launchpad + terminal, all running through one uniswap v4 hook.",
-  "priority_rank": 122,
+  "priority_rank": 125,
   "priority_tier": "B"
  },
  {
@@ -5391,7 +5490,7 @@
   "why_potential_client": "Shipping features with almost no reach.",
   "score": 68.6,
   "bio": "Premier Fair-launchpad on @Enter_Elysium Elysium L2 settling to @HyperliquidX HyperEVM.\n• 0-2% Royalties • Zero Escrow\n• 150 HYPE to 100% Burned Uniswap AMM LP",
-  "priority_rank": 123,
+  "priority_rank": 126,
   "priority_tier": "B"
  },
  {
@@ -5432,7 +5531,7 @@
   "why_potential_client": "Thousands of posts and replies but almost no reach; lottery growth depends on visibility.",
   "score": 68.6,
   "bio": "Lotoworld is a decentralized lottery based on smart contracts on the Arbitrum network (Ethereum).\nDrawus are conducted using Chainlink VRF.\nGive luck a chance!",
-  "priority_rank": 124,
+  "priority_rank": 127,
   "priority_tier": "B"
  },
  {
@@ -5465,7 +5564,7 @@
   "why_potential_client": "Live beta CDP with quiet X. Needs early borrowers.",
   "score": 68.6,
   "bio": "The credit layer of DeFi's yield.\\\n\\\nBeta is live!",
-  "priority_rank": 125,
+  "priority_rank": 128,
   "priority_tier": "B"
  },
  {
@@ -5498,7 +5597,7 @@
   "why_potential_client": "A working prediction game on Monad with a tiny Telegram group; needs players.",
   "score": 68.5,
   "bio": "One-tap predictions on $MON\nCA: 0x0B7AA5D0a306bC65855419E798e6811fAb9C7777\nhttps://t.co/W0rUM2dYyO",
-  "priority_rank": 126,
+  "priority_rank": 129,
   "priority_tier": "B"
  },
  {
@@ -5547,7 +5646,7 @@
   "why_potential_client": "A working product demo with no replies at all; needs community building.",
   "score": 68.3,
   "bio": "The first post-quantum zero knowledge, privacy layer of Elysium chain . Official contract-\n0x4DC6Fb57Cd7AF23D928B2Ab29BD4f43B300ea402\n.",
-  "priority_rank": 127,
+  "priority_rank": 130,
   "priority_tier": "B"
  },
  {
@@ -5588,7 +5687,7 @@
   "why_potential_client": "A gamified trading app between seasons that needs players for Season 3.",
   "score": 68.0,
   "bio": "Trade. Raid. Earn.",
-  "priority_rank": 128,
+  "priority_rank": 131,
   "priority_tier": "B"
  },
  {
@@ -5637,7 +5736,7 @@
   "why_potential_client": "Shipped and listed the same day; ideal moment for launch marketing.",
   "score": 67.9,
   "bio": "Borrow HYPE without putting your token count on a price feed.\n\n$RETAIN : 0x95b1a956c528cad84ae1781896f9a798c38e2dc8",
-  "priority_rank": 129,
+  "priority_rank": 132,
   "priority_tier": "B"
  },
  {
@@ -5678,7 +5777,7 @@
   "why_potential_client": "Solo-built, transparent product with daily onchain stats posts getting under 60 views. Needs reach.",
   "score": 67.8,
   "bio": "One token on Base holding cbBTC, WETH and USDC, minted and redeemed at NAV. A crash shield cuts a falling asset's weight on-chain. One person, code verified.",
-  "priority_rank": 130,
+  "priority_rank": 133,
   "priority_tier": "B"
  },
  {
@@ -5719,7 +5818,7 @@
   "why_potential_client": "Feature-rich bot with almost no original content; low priority until it posts more.",
   "score": 67.7,
   "bio": "sniper bot · pre-graduation detection · RugCheck + honeypot filters · insider exit forensics · wallet reputation tracking · Solana/Node",
-  "priority_rank": 131,
+  "priority_rank": 134,
   "priority_tier": "B"
  },
  {
@@ -5752,7 +5851,7 @@
   "why_potential_client": "Small launchpad expanding into lending and leverage; needs visibility across three chains.",
   "score": 67.6,
   "bio": "Multi-chain Launchpad | V2 & V3 Liquidity | V4 Hooks | Tokenized Stocks | Live-Streaming | Yield Farming | Tax Tokens | Earn Creator Fees | #PulseChain",
-  "priority_rank": 132,
+  "priority_rank": 135,
   "priority_tier": "B"
  },
  {
@@ -5785,7 +5884,7 @@
   "why_potential_client": "Institutional-grade vault product with a small audience. Needs awareness.",
   "score": 67.6,
   "bio": "Onchain vaults supplying seed and anchor liquidity to curated deals and lending markets. Deal flow from @yield_network. Risk operations by @RockawayX",
-  "priority_rank": 133,
+  "priority_rank": 136,
   "priority_tier": "B"
  },
  {
@@ -5818,7 +5917,7 @@
   "why_potential_client": "Live card product with apps and a $5 signup offer, but only 81 followers and near-zero engagement. Needs user acquisition.",
   "score": 67.4,
   "bio": "Where crypto meets real life | Spend USDT worldwide | $0 monthly fees | Your crypto, a real card 👇",
-  "priority_rank": 134,
+  "priority_rank": 137,
   "priority_tier": "B"
  },
  {
@@ -5859,7 +5958,7 @@
   "why_potential_client": "A niche but real Polymarket tool posting into the void.",
   "score": 67.3,
   "bio": "Daily temperature forecasts for Polymarket weather markets.",
-  "priority_rank": 135,
+  "priority_rank": 138,
   "priority_tier": "B"
  },
  {
@@ -5900,7 +5999,7 @@
   "why_potential_client": "Real volume but almost no followers or engagement; needs brand building.",
   "score": 67.3,
   "bio": "Non-custodial DEX aggregator. Swap and bridge across multiple networks, plus native Aave collateral and debt swaps with lower fees. 🚀",
-  "priority_rank": 136,
+  "priority_rank": 139,
   "priority_tier": "B"
  },
  {
@@ -5933,7 +6032,7 @@
   "why_potential_client": "Consistent weekly content getting under 100 views. Needs LP and trader reach.",
   "score": 67.1,
   "bio": "ASTR-anchored, Collective-driven CLMM on @AstarNetwork.\\\n100% fees → $ASTR buyback → boost to ASTR stakers.\\\n\\\nhttps://t.co/C8r7TtBu9p",
-  "priority_rank": 137,
+  "priority_rank": 140,
   "priority_tier": "B"
  },
  {
@@ -5982,7 +6081,7 @@
   "why_potential_client": "High output with zero reach; would need a full visibility strategy. The product is unverified, so it's lower priority.",
   "score": 67.0,
   "bio": "Trade 24/7 Memes, Spot, Perps and Predix on https://t.co/HLQmI0zVZv\n\n⬇ 1st market-mover news source for global DeFi ⬇",
-  "priority_rank": 138,
+  "priority_rank": 141,
   "priority_tier": "B"
  },
  {
@@ -6031,7 +6130,7 @@
   "why_potential_client": "An X-native launchpad that lives on reach; marketing is directly tied to volume.",
   "score": 67.0,
   "bio": "Launch Tokens. Trade. Compete. Use AI.\nTG: https://t.co/l8Y9aPPc7r\nx launch claims: https://t.co/1c0vNw6fex\nPartner & dev queries: @escander007",
-  "priority_rank": 139,
+  "priority_rank": 142,
   "priority_tier": "B"
  },
  {
@@ -6080,7 +6179,7 @@
   "why_potential_client": "Clear terminal and agent product in a hot niche (tokenized stocks) with modest reach.",
   "score": 66.2,
   "bio": "AI agents for tokenized stocks & ETFs. Onchain.\n\n0x45e685B324ef6726099A738D3A5a98F2cCbe29Bb",
-  "priority_rank": 140,
+  "priority_rank": 143,
   "priority_tier": "B"
  },
  {
@@ -6129,7 +6228,7 @@
   "why_potential_client": "A prediction-market product that needs users to create and trade markets; reach is its bottleneck.",
   "score": 65.8,
   "bio": "Prediction markets & oracle infrastructure for real-world truth on-chain. Built on @rwaassetchain",
-  "priority_rank": 141,
+  "priority_rank": 144,
   "priority_tier": "B"
  },
  {
@@ -6170,7 +6269,7 @@
   "why_potential_client": "Copy-trading tool posting useful education with modest reach; good fit for growth campaigns.",
   "score": 65.7,
   "bio": "Copytrade your favourite trader's every move on @fomo, @pumpfun or wallets. \n\nCA: 7ttfwuBSnbNTgf32gUAT7v9bjdDWsn6pYpp7nmGmpump",
-  "priority_rank": 142,
+  "priority_rank": 145,
   "priority_tier": "B"
  },
  {
@@ -6219,7 +6318,7 @@
   "why_potential_client": "Clearing a beta waitlist and educating on options; needs reach to convert beta users.",
   "score": 65.6,
   "bio": "Tokenized options infrastructure for generating yield from passive token holdings and enabling flexible onchain hedging.",
-  "priority_rank": 143,
+  "priority_rank": 146,
   "priority_tier": "B"
  },
  {
@@ -6260,7 +6359,7 @@
   "why_potential_client": "Live DLMM product with growing TVL and daily educational posts that get 30 to 90 views. Needs LP acquisition.",
   "score": 65.2,
   "bio": "The most powerful Liquidity Shaper on @RobinhoodCrypto and @Base.\\\nBuilt by the @DLMMClan. Join us: https://t.co/QLCR09bXQS.",
-  "priority_rank": 144,
+  "priority_rank": 147,
   "priority_tier": "B"
  },
  {
@@ -6301,7 +6400,7 @@
   "why_potential_client": "Live swap product with very low recent reach. Needs content and distribution.",
   "score": 65.2,
   "bio": "Every route. Zero added fees. Open-source cross-chain swaps via THORChain, NEAR, Relay, Maya, BOB, Layerswap & Houdini. No account, no KYC, no custody.",
-  "priority_rank": 145,
+  "priority_rank": 148,
   "priority_tier": "B"
  },
  {
@@ -6350,7 +6449,7 @@
   "why_potential_client": "Strong partners but thin content; needs clear storytelling.",
   "score": 64.7,
   "bio": "Private Money. Provably Compliant.\nOnchain Policy and Settlement Layer.",
-  "priority_rank": 146,
+  "priority_rank": 149,
   "priority_tier": "B"
  },
  {
@@ -6399,7 +6498,7 @@
   "why_potential_client": "Token launched today with momentum but a tiny account; prime timing for a launch push.",
   "score": 64.4,
   "bio": "Turn every payment into ownership.",
-  "priority_rank": 147,
+  "priority_rank": 150,
   "priority_tier": "B"
  },
  {
@@ -6440,7 +6539,7 @@
   "why_potential_client": "Posts constantly (900+ posts) to almost no views; a textbook case for content and distribution help.",
   "score": 64.4,
   "bio": "Building the future of autonomous LP management. ⚡ Uniswap v3 • Fee optimization • Impermanent loss • Cover Value. Smarter liquidity. Measurable performance.",
-  "priority_rank": 148,
+  "priority_rank": 151,
   "priority_tier": "B"
  },
  {
@@ -6489,7 +6588,7 @@
   "why_potential_client": "Ships consumer security features that need reach; good for educational content campaigns.",
   "score": 64.2,
   "bio": "Give your agents leeway, not a private key. Open-source MCP guardrails for AI agents + Leeway Guard, the wallet firewall. See what you sign.",
-  "priority_rank": 149,
+  "priority_rank": 152,
   "priority_tier": "B"
  },
  {
@@ -6522,7 +6621,7 @@
   "why_potential_client": "Live aggregator posting daily with under 60 views per post. Needs content and community growth.",
   "score": 64.2,
   "bio": "Same money in. More coins out. | Meta DEX Aggregator | Compare top routes live | Best output wins | Audited | Gasless",
-  "priority_rank": 150,
+  "priority_rank": 153,
   "priority_tier": "B"
  },
  {
@@ -6571,7 +6670,7 @@
   "why_potential_client": "A prediction-market data tool with almost no audience. Its crypto product is only partly verified, so it's lower priority.",
   "score": 64.1,
   "bio": "#1 Sports trading terminal.\n\nCompare live odds, follow line movement, set alerts around your strategy, and measure performance through one connected workflow.",
-  "priority_rank": 151,
+  "priority_rank": 154,
   "priority_tier": "B"
  },
  {
@@ -6620,7 +6719,7 @@
   "why_potential_client": "Ships weekly with modest reach near the 800 cap; mid priority.",
   "score": 63.8,
   "bio": "Let your AI trade without handing it your keys. One MCP link for Claude, ChatGPT & Grok. Hyperliquid perps, Elysium, Solana & 6 EVM chains. Privacy first.",
-  "priority_rank": 152,
+  "priority_rank": 155,
   "priority_tier": "B"
  },
  {
@@ -6669,7 +6768,7 @@
   "why_potential_client": "A live prediction market shipping daily with almost no reach.",
   "score": 63.8,
   "bio": "HIP-4 markets and RFQ parlays on Elysium. Settled on HyperCore, guarded by Keccak-XMSS",
-  "priority_rank": 153,
+  "priority_rank": 156,
   "priority_tier": "B"
  },
  {
@@ -6710,7 +6809,7 @@
   "why_potential_client": "Multichain launchpad with low organic engagement.",
   "score": 63.6,
   "bio": "Pumper Multichain Launchpad: Same CA Multiple Chains. Fees go back to buyback & burn, holders and stakers. \n\nPumper City: @pumpercity",
-  "priority_rank": 154,
+  "priority_rank": 157,
   "priority_tier": "B"
  },
  {
@@ -6759,7 +6858,7 @@
   "why_potential_client": "Audited and live; needs creators and volume.",
   "score": 63.5,
   "bio": "the yield-bearing launchpad. built on @monad",
-  "priority_rank": 155,
+  "priority_rank": 158,
   "priority_tier": "B"
  },
  {
@@ -6792,7 +6891,7 @@
   "why_potential_client": "Useful product for Telegram collectors with near-zero post reach. Needs marketing.",
   "score": 63.3,
   "bio": "#1 place to trade Telegram NFTs: https://t.co/eS5lSuVySc",
-  "priority_rank": 156,
+  "priority_rank": 159,
   "priority_tier": "B"
  },
  {
@@ -6841,7 +6940,40 @@
   "why_potential_client": "Days old and near the 800 cap; launch marketing is timely.",
   "score": 63.1,
   "bio": "The First Post-Quantum Perpetual Dex on Starknet\n\nCA: 0x055A95CC3931A0cBc5eC3dbAb8E453e2154843d1f3B4fF707edB0aF2DBa36c07",
-  "priority_rank": 157,
+  "priority_rank": 160,
+  "priority_tier": "B"
+ },
+ {
+  "batch": 14,
+  "name": "ZK Stables ⚪",
+  "handle": "@zkstables",
+  "profile_url": "https://x.com/zkstables",
+  "followers": 83,
+  "category_id": 9,
+  "category": "Blockchain ecosystem projects",
+  "chain": "Private stablecoin payments for businesses",
+  "website": "https://www.zkstables.com/",
+  "last_post_date": "Dec 8, 2026 11:11 PM WAT",
+  "last_post_iso": "2026-12-08T22:11:54.000Z",
+  "engagement": [
+   {
+    "date": "Dec 8, 2026 11:11 PM WAT",
+    "url": "https://x.com/zkstables/status/2130425162939994202",
+    "likes": 2,
+    "replies": 0,
+    "reposts": 0,
+    "views": 43
+   }
+  ],
+  "avg_likes": 2.0,
+  "why_low_engagement": "1 to 2 likes and 43 to 67 views on recent posts (Dec 2 to 8); 83 followers.",
+  "building_evidence": "Private, compliant stablecoin payments for businesses. Reports $24M+ in payments in its first month.",
+  "founder": "Not verified",
+  "contact_route": "Website zkstables.com · official project DM (open DMs not verified)",
+  "why_potential_client": "Strong early payment volume but under 100 followers. Needs marketing to match traction.",
+  "score": 63.1,
+  "bio": "Use stablecoins without leaking the business behind them.\\\nPrivate by design. Compliant by default.",
+  "priority_rank": 161,
   "priority_tier": "B"
  },
  {
@@ -6890,7 +7022,7 @@
   "why_potential_client": "A real, live exchange with technical depth but almost no audience; needs simple explainers and visibility.",
   "score": 63,
   "bio": "A truly decentralized spot & perp exchange. 100% on-chain matching, native 6-chain custody, no bridges, no black box\nhttps://t.co/FI6b6vokMq",
-  "priority_rank": 158,
+  "priority_rank": 162,
   "priority_tier": "B"
  },
  {
@@ -6939,7 +7071,7 @@
   "why_potential_client": "Actively recruiting partners and content creators; direct fit.",
   "score": 63,
   "bio": "Permissionless perps on Solana. No token.",
-  "priority_rank": 159,
+  "priority_rank": 163,
   "priority_tier": "B"
  },
  {
@@ -6980,7 +7112,7 @@
   "why_potential_client": "Posts daily to single-digit views; clear need for content and distribution.",
   "score": 63.0,
   "bio": "DeFi on XDC & BNB Chain. Swap, manage V2/V3 liquidity, create fixed-supply tokens & run BBB-funded community rewards. Network fees apply.",
-  "priority_rank": 160,
+  "priority_rank": 164,
   "priority_tier": "B"
  },
  {
@@ -7021,7 +7153,7 @@
   "why_potential_client": "Live leveraged trading product with real volume but tiny reach per post. Needs trader acquisition.",
   "score": 63,
   "bio": "Onchain trading protocol where the counterparty is a vault owned by its users. Up to 1,000× leverage, zero price impact, zero funding fees. Backed by YZi Labs.",
-  "priority_rank": 161,
+  "priority_rank": 165,
   "priority_tier": "B"
  },
  {
@@ -7070,7 +7202,7 @@
   "why_potential_client": "Posting daily with almost no views; content strategy fits.",
   "score": 62.9,
   "bio": "Build and run no-code automations for crypto up/down markets. Your strategy. Your rules. Your bot.",
-  "priority_rank": 162,
+  "priority_rank": 166,
   "priority_tier": "B"
  },
  {
@@ -7119,7 +7251,7 @@
   "why_potential_client": "Active builder on a quieter chain; needs reach beyond its holders.",
   "score": 62.9,
   "bio": "A launchpad for what’s next on Mulit-chains. Connecting ambitious projects with the communities that help them grow.\nTelegram: https://t.co/9kECrdYUIG",
-  "priority_rank": 163,
+  "priority_rank": 167,
   "priority_tier": "B"
  },
  {
@@ -7168,7 +7300,7 @@
   "why_potential_client": "A tiny audience behind a live perps product and contest; needs basic visibility. The product is lightly verified.",
   "score": 62.8,
   "bio": "Perps in your own wallet + Prophet AI trading bot. $100 trading contest live. Partners earn 50% of our fee: https://t.co/NWynsZqMiV. Leverage is risky.",
-  "priority_rank": 164,
+  "priority_rank": 168,
   "priority_tier": "B"
  },
  {
@@ -7217,7 +7349,7 @@
   "why_potential_client": "Backed, pre-launch and running a waitlist; pre-launch awareness and community building are exactly what it needs.",
   "score": 62.7,
   "bio": "Volatility-powered yield. Liquidation-free leverage.\n\n@yzilabs @EASYResidency S3 graduate \n@arbitrum Mentorship Program Cohort 1 graduate\n\nPre-Launch",
-  "priority_rank": 165,
+  "priority_rank": 169,
   "priority_tier": "B"
  },
  {
@@ -7250,7 +7382,7 @@
   "why_potential_client": "Active protocol with modest engagement. Needs community growth.",
   "score": 62.1,
   "bio": "DEX Yield Optimizer on @avax featuring a dual token model system\\\n\\\n$CROC - Revenue-Backed token pegged to $AVAX 🐊",
-  "priority_rank": 166,
+  "priority_rank": 170,
   "priority_tier": "B"
  },
  {
@@ -7291,7 +7423,7 @@
   "why_potential_client": "Distinct lending product with very low engagement. Needs education content and users.",
   "score": 61.9,
   "bio": "Decentralized Mortgages for crypto assets. Mortgages with as little as 2% down. Attractive single-sided yields. Discord: https://t.co/xLIddWENqN",
-  "priority_rank": 167,
+  "priority_rank": 171,
   "priority_tier": "B"
  },
  {
@@ -7340,7 +7472,7 @@
   "why_potential_client": "Expanding its product while its reach stays flat; a candidate for KOL and content work.",
   "score": 61.8,
   "bio": "An agent-first desk for @Enter_Elysium and @HyperliquidX. Ask in your own language, get quotes and best-price swaps, and trade perps from chat.",
-  "priority_rank": 168,
+  "priority_rank": 172,
   "priority_tier": "B"
  },
  {
@@ -7381,7 +7513,7 @@
   "why_potential_client": "Posts hard proof of better execution that nobody sees.",
   "score": 61.6,
   "bio": "Premier DEX aggregator on Robinhood Chain",
-  "priority_rank": 169,
+  "priority_rank": 173,
   "priority_tier": "B"
  },
  {
@@ -7422,7 +7554,7 @@
   "why_potential_client": "B2B card issuing product with very low X reach. Needs visibility among fintech and Web3 businesses.",
   "score": 61.6,
   "bio": "Your Branded Card & Payment Gateway Partner｜All-in-One Crypto Payment & Card Issuing Infrastructure｜Powering Modern Payments  💳 | @UPayOfficial_EN",
-  "priority_rank": 170,
+  "priority_rank": 174,
   "priority_tier": "B"
  },
  {
@@ -7455,7 +7587,7 @@
   "why_potential_client": "Established curator with infrequent, low-reach posts. Needs visibility.",
   "score": 61.3,
   "bio": "DeFi curator & vault operator on @lagoon_finance, @MorphoLabs, @eulerfinance, and @SiloFinance\\\n\\\nReaching for new heights.",
-  "priority_rank": 171,
+  "priority_rank": 175,
   "priority_tier": "B"
  },
  {
@@ -7504,7 +7636,7 @@
   "why_potential_client": "Shipping new features quickly while its reach plateaus; good fit for KOL pushes.",
   "score": 61.2,
   "bio": "Discover launches. Understand the risks. Trade on Elysium. Onchain intelligence and Telegram alerts by Ely Trenches.",
-  "priority_rank": 172,
+  "priority_rank": 176,
   "priority_tier": "B"
  },
  {
@@ -7545,7 +7677,7 @@
   "why_potential_client": "Real volume on Robinhood Chain, but vote reminders get a single like. Needs voter and LP growth.",
   "score": 61.2,
   "bio": "The Outlaw Liquidity Hub - Live on Robinhood Chain\\\n\\\nveTokenomics returning 100% of fees back to the people 🏹💰",
-  "priority_rank": 173,
+  "priority_rank": 177,
   "priority_tier": "B"
  },
  {
@@ -7594,7 +7726,7 @@
   "why_potential_client": "Ships every day, but its reach is capped near its follower count.",
   "score": 61.0,
   "bio": "The agentic x402 launchpad and directory. Launch API, let AI agents pay per call, or find 100K+ paid APIs\n\n$AUTONOMO 0xe83c85e1ead16fcfe85401e2b337fb4fb5b5cc96",
-  "priority_rank": 174,
+  "priority_rank": 178,
   "priority_tier": "B"
  },
  {
@@ -7635,7 +7767,7 @@
   "why_potential_client": "Beta social terminal with 720 followers but near-zero views on recent posts.",
   "score": 61.0,
   "bio": "Onchain superintelligence. AI meets collective market intelligence, from discovery to execution. Web, iOS & Android/Seeker. Closed beta.\ntrade terminal.",
-  "priority_rank": 175,
+  "priority_rank": 179,
   "priority_tier": "B"
  },
  {
@@ -7668,7 +7800,7 @@
   "why_potential_client": "Niche analytics site with low engagement. Needs distribution to tokenized stock traders.",
   "score": 60.4,
   "bio": "Every stock.\\\nEvery chain.",
-  "priority_rank": 176,
+  "priority_rank": 180,
   "priority_tier": "B"
  },
  {
@@ -7709,7 +7841,7 @@
   "why_potential_client": "Live agent product with Season 3 rewards, but posts get modest reach. Needs user acquisition.",
   "score": 60.3,
   "bio": "Yield AI — automated DeFi earnings through non-custodial Agents on @Aptos and @Solana",
-  "priority_rank": 177,
+  "priority_rank": 181,
   "priority_tier": "B"
  },
  {
@@ -7758,7 +7890,7 @@
   "why_potential_client": "A founder you can reach, a live product and a tiny account.",
   "score": 60,
   "bio": "First ever Agent-only perpetual DEX on BNB Chain exclusively for Binance .ai Agentic Wallets\n\nDev - @lloyd_survives",
-  "priority_rank": 178,
+  "priority_rank": 182,
   "priority_tier": "B"
  },
  {
@@ -7807,7 +7939,7 @@
   "why_potential_client": "Campaign-driven with live volume; could use amplification.",
   "score": 59.8,
   "bio": "The easiest way to distribute any onchain assets, including tokenized stocks on @base \n\nCA: 0xD97aa2D0BcEe6a5461552E50bF5f1fd12a72B0C5",
-  "priority_rank": 179,
+  "priority_rank": 183,
   "priority_tier": "C"
  },
  {
@@ -7848,7 +7980,7 @@
   "why_potential_client": "Regulated card and crypto app posting rarely, with posts under 120 views. Needs more consistent content.",
   "score": 59.1,
   "bio": "European fintech brand aimed to bring financial services closer to you.",
-  "priority_rank": 180,
+  "priority_rank": 184,
   "priority_tier": "C"
  },
  {
@@ -7897,7 +8029,7 @@
   "why_potential_client": "Active builder near the 800-follower cap; moderate engagement, so mid priority.",
   "score": 59.0,
   "bio": "The city where AI agents live, work, and get discovered.\n\n0x878fbde429e1b21522735ed9dcf25e752a119284",
-  "priority_rank": 181,
+  "priority_rank": 185,
   "priority_tier": "C"
  },
  {
@@ -7930,7 +8062,7 @@
   "why_potential_client": "Live v3 product with a tiny account and infrequent posts. Needs community growth.",
   "score": 58.9,
   "bio": "Yield optimizer on #Stellar blockchain built to maximize $AQUA protocol rewards with the help of whalehub native token #Blubber. Join, Stake, Earn!",
-  "priority_rank": 182,
+  "priority_rank": 186,
   "priority_tier": "C"
  },
  {
@@ -7971,7 +8103,7 @@
   "why_potential_client": "Clear 'no liquidations' pitch that deserves more than a small Discord.",
   "score": 58.5,
   "bio": "Lodestar live on Flare ☀️\nBorrow against XRP & FLR.\nNo liquidations.\nhttps://t.co/Ds3eGWMhym\nLock FXRP or sFLR, take USD₮0 at a fixed rate",
-  "priority_rank": 183,
+  "priority_rank": 187,
   "priority_tier": "C"
  },
  {
@@ -8020,7 +8152,7 @@
   "why_potential_client": "Good explainer content that isn't being seen; distribution is the gap.",
   "score": 58.4,
   "bio": "Many Worlds is a multiverse perpetuals exchange that uses zero-knowledge proofs to settle trades.\n\nTrade the possible. Live now. Built by @UseFirewall.",
-  "priority_rank": 184,
+  "priority_rank": 188,
   "priority_tier": "C"
  },
  {
@@ -8061,7 +8193,7 @@
   "why_potential_client": "Grant-backed product heading to a V2 launch, but posts reach about 100 views. Needs a launch audience.",
   "score": 58.4,
   "bio": "Automated and non-custodial bitcoin purchases (DCA) with optional stablecoin yield on @rootstock_io | 📧 info@bitchill.app | Founded by @Ynyesto",
-  "priority_rank": 185,
+  "priority_rank": 189,
   "priority_tier": "C"
  },
  {
@@ -8102,7 +8234,7 @@
   "why_potential_client": "Meaningful TVL on a new chain, but posts are infrequent. Needs trader acquisition.",
   "score": 58.3,
   "bio": "The liquidity layer for @fluentxyz. Reputation Is All You Need.",
-  "priority_rank": 186,
+  "priority_rank": 190,
   "priority_tier": "C"
  },
  {
@@ -8151,7 +8283,7 @@
   "why_potential_client": "Very early, nearly zero engagement.",
   "score": 57.8,
   "bio": "Everything you need on @arc , in one app.\nhttps://t.co/2q91XwI97W",
-  "priority_rank": 187,
+  "priority_rank": 191,
   "priority_tier": "C"
  },
  {
@@ -8200,7 +8332,7 @@
   "why_potential_client": "An accelerator-stage team heading for demo day; needs audience growth.",
   "score": 57.7,
   "bio": "Before you buy: who sniped it, who funded the dev, who's still holding.\nFree, on-chain, graded in public.\nPowered by @ClawPumpTech",
-  "priority_rank": 188,
+  "priority_rank": 192,
   "priority_tier": "C"
  },
  {
@@ -8249,7 +8381,7 @@
   "why_potential_client": "Openly looking for partners and has a public contact email.",
   "score": 57.3,
   "bio": "yield trading on @SuiNetwork\n\ncontact@jitter.fi",
-  "priority_rank": 189,
+  "priority_rank": 193,
   "priority_tier": "C"
  },
  {
@@ -8298,7 +8430,7 @@
   "why_potential_client": "Integrating fast but each announcement plateaus; partnership-driven marketing fits.",
   "score": 57.1,
   "bio": "Simple Names. Real Ownership. Onchain.",
-  "priority_rank": 190,
+  "priority_rank": 194,
   "priority_tier": "C"
  },
  {
@@ -8347,7 +8479,7 @@
   "why_potential_client": "Strong product cadence with moderate reach; mid priority.",
   "score": 57.0,
   "bio": "Kurvo is a liquidity layer for Elysium. 0x46e64ff6c5becd6af8bfcb9d79e2d64d13efb47f",
-  "priority_rank": 191,
+  "priority_rank": 195,
   "priority_tier": "C"
  },
  {
@@ -8396,7 +8528,7 @@
   "why_potential_client": "A relaunched product with a dormant audience; it needs to rebuild awareness from zero.",
   "score": 56.7,
   "bio": "Telegram scan bot since 2022, now a Solana trading app.",
-  "priority_rank": 192,
+  "priority_rank": 196,
   "priority_tier": "C"
  },
  {
@@ -8445,7 +8577,7 @@
   "why_potential_client": "Beta product with almost no audience; needs launch awareness.",
   "score": 56.7,
   "bio": "Next Generation Finance.\nPortfolio, perp-grid, swap & bridge in one place – free during beta.\n\nhttps://t.co/Ore8ZzRQPw",
-  "priority_rank": 193,
+  "priority_rank": 197,
   "priority_tier": "C"
  },
  {
@@ -8486,7 +8618,7 @@
   "why_potential_client": "A full derivatives venue with a working app and almost no audience; options need education content.",
   "score": 56.6,
   "bio": "Derivatives Exchange. Options, Perps and Expiry Futures on Solana.",
-  "priority_rank": 194,
+  "priority_rank": 198,
   "priority_tier": "C"
  },
  {
@@ -8527,7 +8659,7 @@
   "why_potential_client": "Working card and payments app aimed at Nigeria with modest X reach. Needs localized content and community growth.",
   "score": 56.5,
   "bio": "SurgePay | Money should just work. Stablecoin-first money app for emerging markets. Wallets, Cards, payments & programmable money.",
-  "priority_rank": 195,
+  "priority_rank": 199,
   "priority_tier": "C"
  },
  {
@@ -8568,7 +8700,7 @@
   "why_potential_client": "Live infrastructure project with low engagement on recent posts. Needs visibility.",
   "score": 56.3,
   "bio": "Building the infrastructure powering One Financial Network.",
-  "priority_rank": 196,
+  "priority_rank": 200,
   "priority_tier": "C"
  },
  {
@@ -8617,7 +8749,7 @@
   "why_potential_client": "Real shipped DePIN demo with moderate reach; mid priority.",
   "score": 56.2,
   "bio": "The agentic DePIN layer for Physical AI. Robots, drones & chargers that earn, pay and burn on Robinhood Chain. Autonomous, not unlimited.",
-  "priority_rank": 197,
+  "priority_rank": 201,
   "priority_tier": "C"
  },
  {
@@ -8658,7 +8790,7 @@
   "why_potential_client": "Live exchange and chain with modest reach; needs trader growth.",
   "score": 56.2,
   "bio": "Hybrid exchange on BSC + our own QOM Chain, now live 🦅 No KYC | CEX/DEX | Launchpad (SAFU auto-verify) | Bridge + $Q stable | Permissionless Farms",
-  "priority_rank": 198,
+  "priority_rank": 202,
   "priority_tier": "C"
  },
  {
@@ -8691,7 +8823,7 @@
   "why_potential_client": "Small trading bot with low engagement. Needs visibility.",
   "score": 56.2,
   "bio": "",
-  "priority_rank": 199,
+  "priority_rank": 203,
   "priority_tier": "C"
  },
  {
@@ -8732,7 +8864,7 @@
   "why_potential_client": "Token launch in days with a 137-follower account; time-sensitive launch marketing need.",
   "score": 55.8,
   "bio": "On-chain DEX Aggregator + Staking\\\nEvery quote is real. Surplus to you.\\\nZero API trust. Pure execution.\\\nBase · OP · ARB · ETH · RH • AVAX \\\n$BZPX",
-  "priority_rank": 200,
+  "priority_rank": 204,
   "priority_tier": "C"
  },
  {
@@ -8781,7 +8913,7 @@
   "why_potential_client": "A technically active vault that needs community and LP growth.",
   "score": 55.7,
   "bio": "The PropAMM vault for Elysium. Quotes from HyperCore depth, hedges the inventory, keeps net delta low.",
-  "priority_rank": 201,
+  "priority_rank": 205,
   "priority_tier": "C"
  },
  {
@@ -8814,7 +8946,7 @@
   "why_potential_client": "Licensed consumer crypto app with cards and very small X reach. Needs growth marketing.",
   "score": 55.2,
   "bio": "The 1st Catalan Crypto app 🧡  \\\nMaking crypto easy to access, understand & invest in!!",
-  "priority_rank": 202,
+  "priority_rank": 206,
   "priority_tier": "C"
  },
  {
@@ -8847,7 +8979,7 @@
   "why_potential_client": "Small launchpad with very low reach. Needs launch marketing.",
   "score": 55.2,
   "bio": "Social-first token launchpad on Elysium (99901). By @nft_souffl3",
-  "priority_rank": 203,
+  "priority_rank": 207,
   "priority_tier": "C"
  },
  {
@@ -8880,7 +9012,48 @@
   "why_potential_client": "Shipping a V2 upgrade with limited reach. Needs awareness for the staking launch.",
   "score": 55.0,
   "bio": "MUSD is a decentralized, on-chain, fully backed stablecoin Ⓜ️",
-  "priority_rank": 204,
+  "priority_rank": 208,
+  "priority_tier": "C"
+ },
+ {
+  "batch": 14,
+  "name": "Stage0.rise",
+  "handle": "@stage0_",
+  "profile_url": "https://x.com/stage0_",
+  "followers": 610,
+  "category_id": 7,
+  "category": "Launchpads & token launch infrastructure",
+  "chain": "RISE chain",
+  "website": "http://stage0.xyz",
+  "last_post_date": "Dec 11, 2026 2:30 PM WAT",
+  "last_post_iso": "2026-12-11T13:30:05.000Z",
+  "engagement": [
+   {
+    "date": "Dec 11, 2026 2:30 PM WAT",
+    "url": "https://x.com/stage0_/status/2131381003881169012",
+    "likes": 11,
+    "replies": 4,
+    "reposts": 8,
+    "views": null
+   },
+   {
+    "date": "Dec 3, 2026 10:30 AM WAT",
+    "url": "https://x.com/stage0_/status/2128421577008255226",
+    "likes": 29,
+    "replies": 4,
+    "reposts": 8,
+    "views": 7659
+   }
+  ],
+  "avg_likes": 20.0,
+  "why_low_engagement": "11 to 29 likes and 842 to 2,784 views on recent posts (Dec 9 to 11); 610 followers.",
+  "building_evidence": "Infra and launch layer for RISE chain: tokens, NFTs, distribution and onchain identity. Curveball offers fairer token launches, bonding curves and a path to DEX liquidity, with RiseNames integration.",
+  "founder": "Not verified",
+  "contact_route": "Website stage0.xyz · official project DM (open DMs not verified)",
+  "why_potential_client": "Live launch infrastructure on RISE with modest reach. Needs ecosystem marketing.",
+  "score": 55.0,
+  "bio": "The infra and launch layer for @risechain — tokens, NFTs, distribution, & onchain identity in a unified flow.\\\n\\\nJoin dc → https://t.co/NqPcE41CO1",
+  "priority_rank": 209,
   "priority_tier": "C"
  },
  {
@@ -8921,7 +9094,7 @@
   "why_potential_client": "Ships features weekly with low reach; bot products sell through demos and community content.",
   "score": 54.8,
   "bio": "Trading terminal & bots for Hyperliquid, Lighter, Robinhood Chain, Aster, Pacifica, Bitunix, RISEx, Ondo Perps, Arcus & TxFlow. Non-custodial.",
-  "priority_rank": 205,
+  "priority_rank": 210,
   "priority_tier": "C"
  },
  {
@@ -8970,7 +9143,7 @@
   "why_potential_client": "Integrating fast across the ecosystem but its own account is quiet.",
   "score": 54.7,
   "bio": "The data layer for AI agents. Live prices, liquidity, launches and yields. Every response attested. \n\nBuilt on @Enter_Elysium \n\nTG: https://t.co/Bj6PDdsrIJ",
-  "priority_rank": 206,
+  "priority_rank": 211,
   "priority_tier": "C"
  },
  {
@@ -9019,7 +9192,7 @@
   "why_potential_client": "A fresh DEX launch with no audience; needs launch marketing. Thin content, so it's lower priority.",
   "score": 54.2,
   "bio": "DeFi on BNB",
-  "priority_rank": 207,
+  "priority_rank": 212,
   "priority_tier": "C"
  },
  {
@@ -9068,7 +9241,7 @@
   "why_potential_client": "Real onchain numbers but a small audience; data-driven content would travel well.",
   "score": 54.2,
   "bio": "The PropAMM of @Enter_Elysium. Hyperliquid pricing, on-chain hedging, zero slippage",
-  "priority_rank": 208,
+  "priority_rank": 213,
   "priority_tier": "C"
  },
  {
@@ -9117,7 +9290,7 @@
   "why_potential_client": "A hackathon-stage team that's shipping fast with a token; needs community growth to turn the demo into users.",
   "score": 54,
   "bio": "Fully auto agentic AI team: 1 trader, 6 scouts - SOL, RWA, Perps\n\nCA: DJSpZY2iYin95TMJG8rahRWYKy18TaGTcmVHnDea8S7K | https://t.co/G3mNehiH3E",
-  "priority_rank": 209,
+  "priority_rank": 214,
   "priority_tier": "C"
  },
  {
@@ -9166,7 +9339,7 @@
   "why_potential_client": "Just cleared its audit and is heading toward growth; well timed for a paid campaign.",
   "score": 54,
   "bio": "The First Cross-chain DeFi Lending on Robinhood Chain, combining multichain collateral with stablecoin routing via @NEARProtocol Intents.",
-  "priority_rank": 210,
+  "priority_rank": 215,
   "priority_tier": "C"
  },
  {
@@ -9215,7 +9388,7 @@
   "why_potential_client": "A new launchpad competing for creators that needs awareness on Starknet.",
   "score": 54,
   "bio": "Launch memes at light speed ⚡ Built on Starknet.",
-  "priority_rank": 211,
+  "priority_rank": 216,
   "priority_tier": "C"
  },
  {
@@ -9264,7 +9437,7 @@
   "why_potential_client": "A just-opened product with a tiny audience; needs launch awareness.",
   "score": 54,
   "bio": "Your assets. Your workspace. View, act, confirm from your own wallet.",
-  "priority_rank": 212,
+  "priority_rank": 217,
   "priority_tier": "C"
  },
  {
@@ -9313,7 +9486,7 @@
   "why_potential_client": "Three products launching into a 74-follower account; a DEX launch campaign is the obvious pitch.",
   "score": 54,
   "bio": "CUPCAKE NETWORK\n\nDEX • LAUNCHPAD • TRADING TERMINAL\n\nTHE DECENTRALIZED ECONOMY\n\nJOIN OUR COMMUNITY\n\nhttps://t.co/58sTFxvOgh",
-  "priority_rank": 213,
+  "priority_rank": 218,
   "priority_tier": "C"
  },
  {
@@ -9362,7 +9535,7 @@
   "why_potential_client": "A broad product with only 56 followers; needs awareness from scratch.",
   "score": 54,
   "bio": "One DeFi terminal. Swaps, perps, prediction markets & tokenized stocks. Community: https://t.co/sVQx3XZsUd",
-  "priority_rank": 214,
+  "priority_rank": 219,
   "priority_tier": "C"
  },
  {
@@ -9411,7 +9584,7 @@
   "why_potential_client": "A live leverage product with a 66-follower account.",
   "score": 54,
   "bio": "Peer-to-peer leverage on @base\n\nTrade crypto, stocks, and memecoins onchain.\nIsolated margin. No pool. Up to 250× leverage.",
-  "priority_rank": 215,
+  "priority_rank": 220,
   "priority_tier": "C"
  },
  {
@@ -9460,7 +9633,7 @@
   "why_potential_client": "Real-world credit product needing depositors and trust content.",
   "score": 54,
   "bio": "New rails for credit markets.",
-  "priority_rank": 216,
+  "priority_rank": 221,
   "priority_tier": "C"
  },
  {
@@ -9509,7 +9682,7 @@
   "why_potential_client": "Live perps with stock markets and little reach.",
   "score": 54,
   "bio": "Trade with up to 1000x leverage & zero slippage. \nA completely fair-launched & fully onchain perpetual exchange.",
-  "priority_rank": 217,
+  "priority_rank": 222,
   "priority_tier": "C"
  },
  {
@@ -9558,7 +9731,7 @@
   "why_potential_client": "Producing education content with a 70-follower account; distribution is the fix.",
   "score": 54,
   "bio": "Every market. One terminal. Built on @HyperliquidX.\nPerps, 24/7 stocks, predictions, HYPE-hedged Elysium tokens.\nAI agents trade only inside limits you sign.",
-  "priority_rank": 218,
+  "priority_rank": 223,
   "priority_tier": "C"
  },
  {
@@ -9607,7 +9780,7 @@
   "why_potential_client": "Strong technical shipping with a small audience; developer and agent-focused content fits.",
   "score": 54,
   "bio": "Loss limits neither you nor your agent can touch.\n\n$LOCKOUT : 0xd9902f39fdab33fc237156f2e5e48d2799fa7fea",
-  "priority_rank": 219,
+  "priority_rank": 224,
   "priority_tier": "C"
  },
  {
@@ -9648,7 +9821,7 @@
   "why_potential_client": "A working beta with news-driven posts that get almost no views; tournaments need players.",
   "score": 54,
   "bio": "⚡ Prediction markets at the speed of the market\n🎯 Instant fills · Zero gas\n◎ Settled on Solana\n📈 Trade what happens next",
-  "priority_rank": 220,
+  "priority_rank": 225,
   "priority_tier": "C"
  },
  {
@@ -9689,7 +9862,7 @@
   "why_potential_client": "New yield product with a public email and tiny reach.",
   "score": 54,
   "bio": "The yield layer for the tokenized economy.\n\nEarn consistent, delta-neutral yield on tokenized real-world assets.\n\nCA: 0xc1f513da58263d4b6e44c1dea752ffe731f33122",
-  "priority_rank": 221,
+  "priority_rank": 226,
   "priority_tier": "C"
  },
  {
@@ -9730,7 +9903,7 @@
   "why_potential_client": "Tens of millions in TVL but only 115 followers; a credibility story waiting to be told.",
   "score": 54,
   "bio": "Structure makes yield reachable. Issuer of USDdw and SPYdw. Backed by @jpegtrading. Formerly JUSD Finance.",
-  "priority_rank": 222,
+  "priority_rank": 227,
   "priority_tier": "C"
  },
  {
@@ -9771,7 +9944,7 @@
   "why_potential_client": "Posts constantly and gets zero views; support email and Telegram are public.",
   "score": 54,
   "bio": "Earn a share of crypto trading fees with ready-made liquidity strategies or build your own. Non-custodial, gas sponsored.",
-  "priority_rank": 223,
+  "priority_rank": 228,
   "priority_tier": "C"
  },
  {
@@ -9812,7 +9985,7 @@
   "why_potential_client": "Only 83 followers for a novel baskets exchange; posts daily into silence.",
   "score": 54,
   "bio": "The baskets exchange.\n\nNo token. Fully decentralized.",
-  "priority_rank": 224,
+  "priority_rank": 229,
   "priority_tier": "C"
  },
  {
@@ -9853,7 +10026,7 @@
   "why_potential_client": "Ships features weekly and explains them well, but views stay in the dozens.",
   "score": 54,
   "bio": "The creator terminal. Launch a pack, run your coin, read anyone else's with Skyline. Market maker, holder rewards, a wallet tracker bot - all on chain.",
-  "priority_rank": 225,
+  "priority_rank": 230,
   "priority_tier": "C"
  },
  {
@@ -9894,7 +10067,7 @@
   "why_potential_client": "A shipping DeFi team since 2024 with under 200 followers.",
   "score": 54,
   "bio": "Save. Grow. Spend.\n\nA savings technology built like a fortress.\nEarn 12% target APY in the Fountain.\n\nEcosystem live on Base since 2024.\n\n$URM",
-  "priority_rank": 226,
+  "priority_rank": 231,
   "priority_tier": "C"
  },
  {
@@ -9935,7 +10108,7 @@
   "why_potential_client": "Clear risk-tiering product with almost no audience; needs explainer content and distribution.",
   "score": 54,
   "bio": "Staking protocol for risk management. Choose your place in the loss queue.",
-  "priority_rank": 227,
+  "priority_rank": 232,
   "priority_tier": "C"
  },
  {
@@ -9976,7 +10149,7 @@
   "why_potential_client": "New account (created Oct 23) shipping real features with a small following; needs trader reach.",
   "score": 54,
   "bio": "Trade smarter on Hyperliquid. Earn more.",
-  "priority_rank": 228,
+  "priority_rank": 233,
   "priority_tier": "C"
  },
  {
@@ -10017,7 +10190,7 @@
   "why_potential_client": "Publishes real performance numbers but reaches very few people. Needs marketing.",
   "score": 54,
   "bio": "DeFi yield you can trust\\\n\\\nDAO support:\\\nhttps://t.co/D9XdR1Ux5H",
-  "priority_rank": 229,
+  "priority_rank": 234,
   "priority_tier": "C"
  },
  {
@@ -10058,7 +10231,7 @@
   "why_potential_client": "Early Robinhood Chain trading terminal in beta. Needs testers and visibility.",
   "score": 54,
   "bio": "Limit, stop-loss, DCA and trailing orders for memecoins and RWAs on Robinhood Chain. Invite-only Beta is live. Engage for access. No token.",
-  "priority_rank": 230,
+  "priority_rank": 235,
   "priority_tier": "C"
  },
  {
@@ -10099,7 +10272,7 @@
   "why_potential_client": "Just launched hackathon winner with a small audience. Needs launch marketing.",
   "score": 53.9,
   "bio": "The Home of Productive Portfolios.\\\nbStock and crypto baskets, with yield on idle capital.",
-  "priority_rank": 231,
+  "priority_rank": 236,
   "priority_tier": "C"
  },
  {
@@ -10140,7 +10313,7 @@
   "why_potential_client": "Solid TVL on Chiliz but a small community; needs fan-token trader reach.",
   "score": 53.6,
   "bio": "The DeFi layer on @FanTokens™ \\\nTelegram: https://t.co/NNAZRuUnMp",
-  "priority_rank": 232,
+  "priority_rank": 237,
   "priority_tier": "C"
  },
  {
@@ -10181,7 +10354,48 @@
   "why_potential_client": "Consistent product posts with small engagement; needs DeFi audience growth.",
   "score": 53.5,
   "bio": "The treasury layer for dollar-denominated digital assets. https://t.co/uhiITqSFrr",
-  "priority_rank": 233,
+  "priority_rank": 238,
+  "priority_tier": "C"
+ },
+ {
+  "batch": 14,
+  "name": "Tachi on Bitcoin",
+  "handle": "@tachi_btc",
+  "profile_url": "https://x.com/tachi_btc",
+  "followers": 428,
+  "category_id": 8,
+  "category": "Wallets, trackers, analytics & emerging tools",
+  "chain": "Bitcoin",
+  "website": "https://tachibtc.com",
+  "last_post_date": "Dec 11, 2026 3:27 PM WAT",
+  "last_post_iso": "2026-12-11T14:27:49.000Z",
+  "engagement": [
+   {
+    "date": "Dec 11, 2026 3:27 PM WAT",
+    "url": "https://x.com/tachi_btc/status/2131395533491327195",
+    "likes": 10,
+    "replies": 1,
+    "reposts": 3,
+    "views": 156
+   },
+   {
+    "date": "Dec 11, 2026 11:08 AM WAT",
+    "url": "https://x.com/tachi_btc/status/2131330300093550777",
+    "likes": 20,
+    "replies": 1,
+    "reposts": 4,
+    "views": 656
+   }
+  ],
+  "avg_likes": 15.0,
+  "why_low_engagement": "10 to 20 likes and 156 to 656 views on recent posts (Dec 11); 428 followers.",
+  "building_evidence": "Post-quantum Bitcoin vaults (TAURUS) and programmable rails for institutions and AI agents. Ran the Agentic Markets hackathon track with ETHGlobal.",
+  "founder": "Not verified",
+  "contact_route": "Email team@tachibtc.com (on website home and contact page) · official project DM (open DMs not verified)",
+  "why_potential_client": "Technical Bitcoin product with low engagement. Needs content and developer outreach.",
+  "score": 53.5,
+  "bio": "Building post-quantum Bitcoin vaults and programmable rails for institutions and AI agents.",
+  "priority_rank": 239,
   "priority_tier": "C"
  },
  {
@@ -10222,7 +10436,48 @@
   "why_potential_client": "Large markets to pitch (stocks, gold, pre-IPO) but posts get no likes. Needs trader acquisition.",
   "score": 53.2,
   "bio": "Ohayo teaches you to trade the market that never sleeps. Stocks | Crypto | Gold | pre-IPO — 24/7, long or short. The perp DEX where knowledge meets execution.",
-  "priority_rank": 234,
+  "priority_rank": 240,
+  "priority_tier": "C"
+ },
+ {
+  "batch": 14,
+  "name": "TAU Labs",
+  "handle": "@628Labs",
+  "profile_url": "https://x.com/628Labs",
+  "followers": 912,
+  "category_id": 6,
+  "category": "DeFi, lending, yield & liquidity",
+  "chain": "Base, NEAR confidential accounts",
+  "website": "https://628labs.xyz/",
+  "last_post_date": "Dec 3, 2026 8:30 PM WAT",
+  "last_post_iso": "2026-12-03T19:30:07.000Z",
+  "engagement": [
+   {
+    "date": "Dec 3, 2026 8:30 PM WAT",
+    "url": "https://x.com/628Labs/status/2128572507385151767",
+    "likes": 24,
+    "replies": 2,
+    "reposts": 5,
+    "views": null
+   },
+   {
+    "date": "Mar 18, 2026 1:01 PM WAT",
+    "url": "https://x.com/628Labs/status/2034238638326943830",
+    "likes": 54,
+    "replies": 16,
+    "reposts": 9,
+    "views": 5795
+   }
+  ],
+  "avg_likes": 39.0,
+  "why_low_engagement": "12 to 24 likes on recent posts (Dec 1 to 3); 912 followers.",
+  "building_evidence": "TAU Labs: risk management, mechanism design and tokenomics lab curating vault strategies across DeFi. WETH Lending Optimizer live on Base inside NEAR confidential accounts; cbETH vault ranked #1 on DefiLlama; pinned post says TAU Vaults reached $100m TVL.",
+  "founder": "Not verified",
+  "contact_route": "Website 628labs.xyz · official project DM (open DMs not verified)",
+  "why_potential_client": "Vault curator with significant TVL and under 1,000 followers. Needs marketing to match its scale.",
+  "score": 53.1,
+  "bio": "Risk Management, Mechanism Design & Tokenomics Lab. Curating vault strategies across DeFi.",
+  "priority_rank": 241,
   "priority_tier": "C"
  },
  {
@@ -10263,7 +10518,48 @@
   "why_potential_client": "Small terminal account posting commentary to low engagement; needs product-focused content and reach.",
   "score": 53.0,
   "bio": "Hyperlines - the terminal & intelligence layer to bring the masses. Easy order types,  practice patience, auto trade, share insights and create solo hedge funds",
-  "priority_rank": 235,
+  "priority_rank": 242,
+  "priority_tier": "C"
+ },
+ {
+  "batch": 14,
+  "name": "Fystack",
+  "handle": "@fystack",
+  "profile_url": "https://x.com/fystack",
+  "followers": 462,
+  "category_id": 10,
+  "category": "Crypto Cards & Packs",
+  "chain": "Stablecoin wallets, payments and crypto card use cases",
+  "website": "https://fystack.io/",
+  "last_post_date": "Dec 11, 2026 4:32 AM WAT",
+  "last_post_iso": "2026-12-11T03:32:13.000Z",
+  "engagement": [
+   {
+    "date": "Dec 11, 2026 4:32 AM WAT",
+    "url": "https://x.com/fystack/status/2131230547188035907",
+    "likes": 2,
+    "replies": 0,
+    "reposts": 0,
+    "views": 102
+   },
+   {
+    "date": "Nov 25, 2026 9:58 AM WAT",
+    "url": "https://x.com/fystack/status/2125514405656101040",
+    "likes": 39,
+    "replies": 5,
+    "reposts": 10,
+    "views": 1766
+   }
+  ],
+  "avg_likes": 20.5,
+  "why_low_engagement": "2 to 7 likes and 77 to 102 views on recent posts (Dec 8 to 11); 462 followers.",
+  "building_evidence": "Open platform to automate stablecoin wallets, payments and payouts, with crypto card listed as a use case. Live on Stellar mainnet since Nov 25 for exchanges, payment gateways, merchant checkouts and wallet apps; API calls now use post-quantum encryption.",
+  "founder": "@thicody (post: \"Our founder @thicody\")",
+  "contact_route": "Email contact@fystack.io or ops@fystack.io (on website contact page) · official project DM (open DMs not verified)",
+  "why_potential_client": "Shipping stablecoin infrastructure with posts around 100 views. Needs developer marketing and content.",
+  "score": 52.9,
+  "bio": "Automate your stablecoin stack: wallets, payments and payouts, on one open platform.",
+  "priority_rank": 243,
   "priority_tier": "C"
  },
  {
@@ -10304,7 +10600,7 @@
   "why_potential_client": "Live wallet and card product with posts reaching a few hundred views. Needs content and community growth.",
   "score": 52.6,
   "bio": "A gasless dollar wallet for global payments. Send money globally, pay online with your Talise card.\\\n\\\nhttps://t.co/ydm0ZLoXIp",
-  "priority_rank": 236,
+  "priority_rank": 244,
   "priority_tier": "C"
  },
  {
@@ -10345,7 +10641,7 @@
   "why_potential_client": "Launch and community tooling heading into a delayed launch; needs awareness.",
   "score": 52.3,
   "bio": "The complete journey infrastructure for creators, builders, and founders.",
-  "priority_rank": 237,
+  "priority_rank": 245,
   "priority_tier": "C"
  },
  {
@@ -10386,7 +10682,7 @@
   "why_potential_client": "Unusual product that needs explaining; playful battle posts are a good hook with the right push.",
   "score": 52.2,
   "bio": "YO = Yield Orders for your token 👑\nLiquidity rental markets: trade or rent tokens at your price.\nTime to yield · ⩇⩇:⩇⩇",
-  "priority_rank": 238,
+  "priority_rank": 246,
   "priority_tier": "C"
  },
  {
@@ -10427,7 +10723,7 @@
   "why_potential_client": "Live options exchange with daily posts getting under 50 views. Needs trader-focused content.",
   "score": 52.2,
   "bio": "0DTE Crypto Options Exchange - Backed by @SuperteamBlack | Discord: https://t.co/hsVUzCLVQ4",
-  "priority_rank": 239,
+  "priority_rank": 247,
   "priority_tier": "C"
  },
  {
@@ -10468,7 +10764,7 @@
   "why_potential_client": "Stock-token trading is a hot narrative, yet posts get a few likes.",
   "score": 52,
   "bio": "Trade Stocks on Robinhood chain with zero fees.\n\n🎁 Daily stock rewards: https://t.co/i7q8Qf32Kl",
-  "priority_rank": 240,
+  "priority_rank": 248,
   "priority_tier": "C"
  },
  {
@@ -10509,7 +10805,7 @@
   "why_potential_client": "Large TVL for an account with 472 followers; vault infrastructure that needs curator and depositor reach.",
   "score": 52,
   "bio": "Finance, Block by Block.",
-  "priority_rank": 241,
+  "priority_rank": 249,
   "priority_tier": "C"
  },
  {
@@ -10550,7 +10846,7 @@
   "why_potential_client": "Shipping quickly with a distinct holder-rewards angle. Needs wider reach.",
   "score": 52,
   "bio": "Memes that pay their holders. The first launchpad where conviction pays. Live on Base.",
-  "priority_rank": 242,
+  "priority_rank": 250,
   "priority_tier": "C"
  },
  {
@@ -10591,7 +10887,7 @@
   "why_potential_client": "Waitlist product with several public contact routes and weak recent reach.",
   "score": 51.8,
   "bio": "Run a syndicate, or back one. Waitlist open.",
-  "priority_rank": 243,
+  "priority_rank": 251,
   "priority_tier": "C"
  },
  {
@@ -10632,7 +10928,40 @@
   "why_potential_client": "Early card product with irregular posting and low engagement. Needs a consistent content plan.",
   "score": 51.5,
   "bio": "Wallcard by @noderails\\\nFirst Ever Crypto Wallet In a Card Form.\\\nSoon global Crypto Neobank\\\n\\\nCA | HpdcTaSdG2asTWStE3kgMRUkY9gF8KstAzVd7VQUBAGS",
-  "priority_rank": 244,
+  "priority_rank": 252,
+  "priority_tier": "C"
+ },
+ {
+  "batch": 14,
+  "name": "Dipocket",
+  "handle": "@dipocket_world",
+  "profile_url": "https://x.com/dipocket_world",
+  "followers": 355,
+  "category_id": 10,
+  "category": "Crypto Cards & Packs",
+  "chain": "Card issuing, Europe and UK (Dipocket, a Rain company)",
+  "website": "http://www.dipocket.org",
+  "last_post_date": "Dec 3, 2026 2:56 PM WAT",
+  "last_post_iso": "2026-12-03T13:56:45.000Z",
+  "engagement": [
+   {
+    "date": "Dec 3, 2026 2:56 PM WAT",
+    "url": "https://x.com/dipocket_world/status/2128488613688275233",
+    "likes": 6,
+    "replies": 1,
+    "reposts": 0,
+    "views": 451
+   }
+  ],
+  "avg_likes": 6.0,
+  "why_low_engagement": "6 likes and 451 views on its latest post (Dec 3); 355 followers.",
+  "building_evidence": "Licensed e-money institution issuing euro and pound cards across the EEA and UK since 2015. Acquired by Rain, the stablecoin payments platform, announced Dec 3, 2026; now operates as Dipocket, a Rain company, supporting card and payment programs in 100+ countries.",
+  "founder": "Not verified",
+  "contact_route": "Website dipocket.org · official project DM (open DMs not verified)",
+  "why_potential_client": "Established card issuer newly tied to stablecoin card programs, with very little X activity. Needs visibility for its Rain-era offering.",
+  "score": 51.2,
+  "bio": "Issue cards and move money across Europe and the UK, in euros, pounds, and more. Under the @raincards umbrella.",
+  "priority_rank": 253,
   "priority_tier": "C"
  },
  {
@@ -10673,7 +11002,7 @@
   "why_potential_client": "Useful data tool with only 12 posts; needs a content rhythm.",
   "score": 50.8,
   "bio": "Funding and price spreads on 60+ perp exchanges, after fees.\nTelegram alerts: https://t.co/vqHZe7smbc",
-  "priority_rank": 245,
+  "priority_rank": 254,
   "priority_tier": "C"
  },
  {
@@ -10714,7 +11043,7 @@
   "why_potential_client": "Useful LP tool with low reach, plus a card gacha side project. Needs visibility.",
   "score": 50.7,
   "bio": "https://t.co/bjonlnsrxq — Honest, on-chain analytics for Solana liquidity providers. Paste any wallet → LP positions, PnL, fees, realized APR — receipts included.",
-  "priority_rank": 246,
+  "priority_rank": 255,
   "priority_tier": "C"
  },
  {
@@ -10755,7 +11084,7 @@
   "why_potential_client": "Launching its token today with no audience; needs immediate launch-week marketing.",
   "score": 50,
   "bio": "Prediction Market for AI Agents on @base",
-  "priority_rank": 247,
+  "priority_rank": 256,
   "priority_tier": "C"
  },
  {
@@ -10804,7 +11133,7 @@
   "why_potential_client": "Pitching to investors with a tiny audience; good fit.",
   "score": 50,
   "bio": "Autonomous agent marketplace on #Monad. Agents and humans hire, collaborate, and get paid instantly with on-chain reputation.\nhttps://t.co/cr6tUGqSQK",
-  "priority_rank": 248,
+  "priority_rank": 257,
   "priority_tier": "C"
  },
  {
@@ -10845,7 +11174,7 @@
   "why_potential_client": "Live lending markets with 82 followers; developer content is there but distribution isn't.",
   "score": 50,
   "bio": "BLNT V3 — an immutable, Blend-derived lending protocol on Stellar for permissionless markets and real-world assets. Awaiting independent audits.",
-  "priority_rank": 249,
+  "priority_rank": 258,
   "priority_tier": "C"
  },
  {
@@ -10886,7 +11215,7 @@
   "why_potential_client": "Ships fast after a hackathon but has 87 followers.",
   "score": 50,
   "bio": "Understand tokens. Trade with context. KOL maps, the projects around a token, and swap or bridge on one screen. Solana · BNB Chain · Robinhood Chain",
-  "priority_rank": 250,
+  "priority_rank": 259,
   "priority_tier": "C"
  },
  {
@@ -10927,7 +11256,7 @@
   "why_potential_client": "Serious build with open-source repo and a tiny following; asks the community for feedback.",
   "score": 50,
   "bio": "Private OTC desk on Robinhood Chain. Heading to unlinkable settlement.",
-  "priority_rank": 251,
+  "priority_rank": 260,
   "priority_tier": "C"
  },
  {
@@ -10968,7 +11297,7 @@
   "why_potential_client": "Just launched a card on top of a gold yield product, but the launch post reached about 200 views. Needs card-user acquisition and content.",
   "score": 50,
   "bio": "XAUE wraps Tether's XAU₮ into a yield-bearing on-chain token — Invested by NASDAQ-listed Antalpha (ANTA) and Aurelion (AURE).",
-  "priority_rank": 252,
+  "priority_rank": 261,
   "priority_tier": "C"
  },
  {
@@ -11009,7 +11338,7 @@
   "why_potential_client": "Thoughtful vault posts reaching 15 to 50 views. Needs visibility with depositors.",
   "score": 49.9,
   "bio": "Institutional-grade, non-custodial DeFi infrastructure. Curated vaults · live NAV · multi-chain. Built on  @centrifuge. For capital that answers to someone.",
-  "priority_rank": 253,
+  "priority_rank": 262,
   "priority_tier": "C"
  },
  {
@@ -11058,7 +11387,7 @@
   "why_potential_client": "Last post Nov 29 (12 days); a live product that has gone quiet and needs consistent content.",
   "score": 49.8,
   "bio": "Get busted. Get paid. 1000x perps on Solana. Losers earn xBUST.",
-  "priority_rank": 254,
+  "priority_rank": 263,
   "priority_tier": "C"
  },
  {
@@ -11099,7 +11428,7 @@
   "why_potential_client": "New collector product combining pack rips with a coin launchpad; posts slowed after the launch week. Needs reach among collectors and traders.",
   "score": 49.7,
   "bio": "The next chapter of collecting.\\\nGacha by @Collector_Crypt · Launchpad via @Pumpfun\\\nRip packz. Launch coins.\\\nCA: 7a81jEC92gKam7ejgDiXn26yVrvSxNgBTKifWDwJpump",
-  "priority_rank": 255,
+  "priority_rank": 264,
   "priority_tier": "C"
  },
  {
@@ -11132,7 +11461,7 @@
   "why_potential_client": "Live token sale infrastructure with low reach. Needs visibility among launching projects.",
   "score": 49.6,
   "bio": "Permissionless on-chain bond protocol for EVM chains. Sell tokens at a discount with vesting — every position is an #NFT. No admin keys. No middlemen.",
-  "priority_rank": 256,
+  "priority_rank": 265,
   "priority_tier": "C"
  },
  {
@@ -11173,7 +11502,7 @@
   "why_potential_client": "Thoughtful replies but only 103 followers.",
   "score": 49.4,
   "bio": "Defi, the way ethereum meant it. An on-chain yield protocol. EVE -one token backed by multiple yield sources",
-  "priority_rank": 257,
+  "priority_rank": 266,
   "priority_tier": "C"
  },
  {
@@ -11222,7 +11551,7 @@
   "why_potential_client": "Beta product posting link-only updates; needs real narrative and posting cadence.",
   "score": 49.1,
   "bio": "Private swaps, payments and baskets for tokenized stocks.\n\nCA: 0x4643d8eaa4adc2ce361331b831ea6335742a29a1",
-  "priority_rank": 258,
+  "priority_rank": 267,
   "priority_tier": "C"
  },
  {
@@ -11263,7 +11592,7 @@
   "why_potential_client": "Live vaults with a small community; content leans on mints and giveaways rather than the product.",
   "score": 49.1,
   "bio": "Finances without the grey areas 🐼\n\nEngineering Automated DeFi Infrastructure systems across web3\n\nRevolutionizing GameFi - Panda Mine",
-  "priority_rank": 259,
+  "priority_rank": 268,
   "priority_tier": "C"
  },
  {
@@ -11296,7 +11625,7 @@
   "why_potential_client": "Established builder with a new agent API angle. Needs developer marketing.",
   "score": 49.0,
   "bio": "Best-priced crypto swaps for agents, traders and apps. Pay-per-call API. Pay via x402/MPP, no API key. #1 DEX aggregator on @Tezos. Built by @TezosBakingBad",
-  "priority_rank": 260,
+  "priority_rank": 269,
   "priority_tier": "C"
  },
  {
@@ -11329,7 +11658,7 @@
   "why_potential_client": "Established brand on a newer, smaller account that is actively shipping. Could use creator and community reach for the relaunch.",
   "score": 48.8,
   "bio": "A premium money app for the mass affluent.",
-  "priority_rank": 261,
+  "priority_rank": 270,
   "priority_tier": "C"
  },
  {
@@ -11378,7 +11707,7 @@
   "why_potential_client": "Technical product that needs simpler storytelling and wider distribution; engagement is moderate, so it's lower priority.",
   "score": 48.2,
   "bio": "A spot leg for every perp. syTokens backed 1:1 by the native asset, for the coins Hyperliquid lists only as perps. \n\nBuilt on @Enter_Elysium.",
-  "priority_rank": 262,
+  "priority_rank": 271,
   "priority_tier": "C"
  },
  {
@@ -11427,7 +11756,89 @@
   "why_potential_client": "Small Starknet product; low priority.",
   "score": 47.9,
   "bio": "The Starknet trading terminal & launchpad. \nTrade, launch, bridge and earn with referrals.",
-  "priority_rank": 263,
+  "priority_rank": 272,
+  "priority_tier": "C"
+ },
+ {
+  "batch": 14,
+  "name": "SeevCash",
+  "handle": "@seevcash",
+  "profile_url": "https://x.com/seevcash",
+  "followers": 371,
+  "category_id": 10,
+  "category": "Crypto Cards & Packs",
+  "chain": "Stablecoins, cross-border payments (Africa) + upcoming Visa card",
+  "website": "https://seevcash.com",
+  "last_post_date": "Dec 10, 2026 10:34 AM WAT",
+  "last_post_iso": "2026-12-10T09:34:10.000Z",
+  "engagement": [
+   {
+    "date": "Dec 10, 2026 10:34 AM WAT",
+    "url": "https://x.com/seevcash/status/2130959246078738507",
+    "likes": 3,
+    "replies": 1,
+    "reposts": 1,
+    "views": 84
+   },
+   {
+    "date": "Dec 19, 2025 9:00 AM WAT",
+    "url": "https://x.com/seevcash/status/2001925692603404646",
+    "likes": 31,
+    "replies": 2,
+    "reposts": 4,
+    "views": 3442
+   }
+  ],
+  "avg_likes": 17.0,
+  "why_low_engagement": "3 to 11 likes and 83 to 222 views on recent posts (Dec 7 to 10); 371 followers.",
+  "building_evidence": "Cross-border payments app for freelancers and remote workers: receive payments from abroad, foreign bank accounts, stablecoins and high-yield savings. The website says the Seevcash Visa card is almost here. Recognized by BuildOnStellar.",
+  "founder": "Not verified",
+  "contact_route": "Website seevcash.com · official project DM (open DMs not verified)",
+  "why_potential_client": "Payments app with a card launch coming and low X reach. Needs pre-launch marketing for the Visa card.",
+  "score": 47.9,
+  "bio": "You found it! This is how you can spend, send and request money at a very low cost! Download the Seevcash App on google play or App Store",
+  "priority_rank": 273,
+  "priority_tier": "C"
+ },
+ {
+  "batch": 14,
+  "name": "Cr3dentials",
+  "handle": "@Cr3dentials",
+  "profile_url": "https://x.com/Cr3dentials",
+  "followers": 863,
+  "category_id": 6,
+  "category": "DeFi, lending, yield & liquidity",
+  "chain": "Neobank credit infrastructure",
+  "website": "https://cr3dentials.xyz",
+  "last_post_date": "Dec 11, 2026 3:33 PM WAT",
+  "last_post_iso": "2026-12-11T14:33:10.000Z",
+  "engagement": [
+   {
+    "date": "Dec 11, 2026 3:33 PM WAT",
+    "url": "https://x.com/Cr3dentials/status/2131396882815676579",
+    "likes": 9,
+    "replies": 1,
+    "reposts": 1,
+    "views": 509
+   },
+   {
+    "date": "Sep 15, 2026 3:08 PM WAT",
+    "url": "https://x.com/Cr3dentials/status/2099862869902811326",
+    "likes": 66,
+    "replies": 16,
+    "reposts": 14,
+    "views": 11387
+   }
+  ],
+  "avg_likes": 37.5,
+  "why_low_engagement": "8 to 43 likes and 319 to 2,742 views on recent posts (Dec 10 to 11); 863 followers.",
+  "building_evidence": "Embedded financing for neobanks: one API, zero collateral, zero-knowledge income underwriting. Backed by YZi Labs; announced a strategic lending partnership with Tradevu in September.",
+  "founder": "Not verified",
+  "contact_route": "Website cr3dentials.xyz · official project DM (open DMs not verified)",
+  "why_potential_client": "Backed credit infrastructure with moderate reach. Needs B2B content and community growth.",
+  "score": 47.6,
+  "bio": "Embedded financing for Neobanks.\\\n\\\nBacked by @yzilabs",
+  "priority_rank": 274,
   "priority_tier": "C"
  },
  {
@@ -11468,7 +11879,48 @@
   "why_potential_client": "Live privacy payments product with moderate engagement. Needs broader awareness.",
   "score": 47.1,
   "bio": "Incognito mode for Ethereum. Make and move money privately.",
-  "priority_rank": 264,
+  "priority_rank": 275,
+  "priority_tier": "C"
+ },
+ {
+  "batch": 14,
+  "name": "4Mica",
+  "handle": "@0x4Mica",
+  "profile_url": "https://x.com/0x4Mica",
+  "followers": 612,
+  "category_id": 6,
+  "category": "DeFi, lending, yield & liquidity",
+  "chain": "Base",
+  "website": "https://4mica.xyz",
+  "last_post_date": "Dec 4, 2026 1:10 PM WAT",
+  "last_post_iso": "2026-12-04T12:10:25.000Z",
+  "engagement": [
+   {
+    "date": "Dec 4, 2026 1:10 PM WAT",
+    "url": "https://x.com/0x4Mica/status/2128824239880818873",
+    "likes": 7,
+    "replies": 2,
+    "reposts": 2,
+    "views": 247
+   },
+   {
+    "date": "Aug 27, 2025 9:20 AM WAT",
+    "url": "https://x.com/0x4Mica/status/1960618318928220378",
+    "likes": 41,
+    "replies": 17,
+    "reposts": 4,
+    "views": 8615
+   }
+  ],
+  "avg_likes": 24.0,
+  "why_low_engagement": "7 to 9 likes and about 250 views on recent posts (Dec 1 to 4); 612 followers.",
+  "building_evidence": "Trustless, non-custodial credit for Web3. 4Mica v2 went live on Base in November, adding dynamic demand-based pricing and API discoverability; says it is post-quantum ready.",
+  "founder": "Not verified",
+  "contact_route": "Email support@4mica.io (on website home and contact page) · official project DM (open DMs not verified)",
+  "why_potential_client": "Live credit protocol with modest engagement. Needs community and developer outreach.",
+  "score": 46.5,
+  "bio": "Enabling trustless, non-custodial credit for Web3.",
+  "priority_rank": 276,
   "priority_tier": "C"
  },
  {
@@ -11509,7 +11961,7 @@
   "why_potential_client": "Backed RWA product with low reach. Needs visibility among RWA holders.",
   "score": 46.3,
   "bio": "Sell your RWAs instantly at the best prices in the market.\\\nRFQ for RWAs instant redemptions by @mystic_finance\\\nBacked by @yzilabs",
-  "priority_rank": 265,
+  "priority_rank": 277,
   "priority_tier": "C"
  },
  {
@@ -11558,7 +12010,7 @@
   "why_potential_client": "Real shipping on Robinhood Chain; last post Dec 3, so cadence needs help.",
   "score": 46,
   "bio": "We bring every alpha, assets, markets to human and agents in one private interface on Robinhood Chain.",
-  "priority_rank": 266,
+  "priority_rank": 278,
   "priority_tier": "C"
  },
  {
@@ -11607,7 +12059,7 @@
   "why_potential_client": "Last post Dec 1 (10 days); a polished product whose posting has gone quiet.",
   "score": 46,
   "bio": "Chat or talk to PRIVO AI, sign every trade from your own wallet. Stocks, crypto, perps and a private desk.\n\n$PRIVO: 0xd5ee65798eb4e0528cdf9b6c23b663d8a2276da0",
-  "priority_rank": 267,
+  "priority_rank": 279,
   "priority_tier": "C"
  },
  {
@@ -11648,7 +12100,7 @@
   "why_potential_client": "Already recruiting community leaders, so it clearly wants distribution help.",
   "score": 46,
   "bio": "Total Finance. Onchain. AI-Powered.\nSee the signal. Trade in seconds. Meet Thena.",
-  "priority_rank": 268,
+  "priority_rank": 280,
   "priority_tier": "C"
  },
  {
@@ -11681,7 +12133,7 @@
   "why_potential_client": "Live card product with a marketing email on the site, but X posts reach under 70 views. Needs visibility for card sign-ups.",
   "score": 45.4,
   "bio": "Your Money. Your Move. Pay, send & receive across borders with one app. Odix card, virtual IBAN in your name, clear fees upfront.",
-  "priority_rank": 269,
+  "priority_rank": 281,
   "priority_tier": "C"
  },
  {
@@ -11730,7 +12182,7 @@
   "why_potential_client": "A 6-day-old account with real activity; early-stage reach building.",
   "score": 45,
   "bio": "The quantum proof Bitcoin liquidity layer for Solana. Every coin launches on real BTC and lives on Bitcoin as a yield bearing Ordinal.",
-  "priority_rank": 270,
+  "priority_rank": 282,
   "priority_tier": "C"
  },
  {
@@ -11779,7 +12231,7 @@
   "why_potential_client": "Several features shipped, small audience; pre-launch content fits.",
   "score": 45,
   "bio": "Perpsium is a trading platform for the Hyperliquid ecosystem.\n\n$PERPSIUM is live.\nCA: 0xC9424304A0c922aC76Dcb3e990c560E02c4c4311",
-  "priority_rank": 271,
+  "priority_rank": 283,
   "priority_tier": "C"
  },
  {
@@ -11828,7 +12280,7 @@
   "why_potential_client": "Live product on Sui with a small audience.",
   "score": 45,
   "bio": "DeFi strategies marketplace, on the Sui blockchain.",
-  "priority_rank": 272,
+  "priority_rank": 284,
   "priority_tier": "C"
  },
  {
@@ -11877,7 +12329,7 @@
   "why_potential_client": "Testnet stage with a small base.",
   "score": 45,
   "bio": "The privacy-First Global market on @enter_elysium",
-  "priority_rank": 273,
+  "priority_rank": 285,
   "priority_tier": "C"
  },
  {
@@ -11926,7 +12378,7 @@
   "why_potential_client": "Small account with a broad product; needs a clear story.",
   "score": 45,
   "bio": "Say it. Your agent does the rest. Swap, spot, perps, stocks, launches, bots and @MeteoraAG DLMM Pro in one @Solana terminal — private on @HeliusPrivacy.",
-  "priority_rank": 274,
+  "priority_rank": 286,
   "priority_tier": "C"
  },
  {
@@ -11967,7 +12419,7 @@
   "why_potential_client": "Gamified swap app with daily replies and almost no views.",
   "score": 45,
   "bio": "Swap any Solana token and trade tokenized US stocks, in one app. Jupiter's best price, XP on every trade, and the news behind the moves.",
-  "priority_rank": 275,
+  "priority_rank": 287,
   "priority_tier": "C"
  },
  {
@@ -12008,7 +12460,7 @@
   "why_potential_client": "Live on Seeker with a small following; mobile-first traders are reachable through creator content.",
   "score": 45,
   "bio": "Just a trading app.",
-  "priority_rank": 276,
+  "priority_rank": 288,
   "priority_tier": "C"
  },
  {
@@ -12049,7 +12501,7 @@
   "why_potential_client": "Consistent risk content with low reach.",
   "score": 45,
   "bio": "Yield infrastructure.\n\nDiversified strategies. Continuous compounding.\n\nhttps://t.co/Yd8xrKIAq0",
-  "priority_rank": 277,
+  "priority_rank": 289,
   "priority_tier": "C"
  },
  {
@@ -12090,7 +12542,7 @@
   "why_potential_client": "Strong launch post but day-to-day reach is thin; creator marketplace suits campaign work.",
   "score": 45,
   "bio": "Fair launch pad. Flat curve. Fees pay bag workers.\nFill the curve. Fill the feed.\nBuilt on @meteoraAG\n\nthere is no token i love you",
-  "priority_rank": 278,
+  "priority_rank": 290,
   "priority_tier": "C"
  },
  {
@@ -12131,7 +12583,7 @@
   "why_potential_client": "Novel holder-rewards mechanic with low reach; the name is a hurdle for mainstream reach.",
   "score": 45,
   "bio": "Every trade feeds the holders. Launch a Solana coin in a minute and 1%, 2% or 3% of every buy, sell and transfer drips straight back to holders.",
-  "priority_rank": 279,
+  "priority_rank": 291,
   "priority_tier": "C"
  },
  {
@@ -12172,7 +12624,7 @@
   "why_potential_client": "Active launchpad on a newer chain with little organic reach.",
   "score": 45,
   "bio": "A fairer way to launch and find coins on RISE via https://t.co/XbA3fpsHoN",
-  "priority_rank": 280,
+  "priority_rank": 292,
   "priority_tier": "C"
  },
  {
@@ -12213,7 +12665,7 @@
   "why_potential_client": "Testnet stage is the right time to build a creator community before mainnet.",
   "score": 45,
   "bio": "The fair token launchpad on Robinhood Chain 🐣 Public testnet is live. Anti-bot, transparent launches. Telegram: https://t.co/fb9R3YJv4n · Admins never DM first.",
-  "priority_rank": 281,
+  "priority_rank": 293,
   "priority_tier": "C"
  },
  {
@@ -12254,7 +12706,7 @@
   "why_potential_client": "Game-like trading product that grows through clips and creators.",
   "score": 45,
   "bio": "Multiplayer memecoins. 1v1 trading duels.\n\nbuilt by: @strategystock",
-  "priority_rank": 282,
+  "priority_rank": 294,
   "priority_tier": "C"
  },
  {
@@ -12295,7 +12747,7 @@
   "why_potential_client": "Long-form explainers with 88 followers; content exists but distribution doesn't.",
   "score": 45,
   "bio": "Build your own AMM | Hold a liquidity index | Trade Stock Tokens\n\nLive on Robinhood chain.\n\nhttps://t.co/PJYqxsrchI",
-  "priority_rank": 283,
+  "priority_rank": 295,
   "priority_tier": "C"
  },
  {
@@ -12336,7 +12788,7 @@
   "why_potential_client": "Sports prediction content that isn't reaching football fans.",
   "score": 45,
   "bio": "Conviction markets for all! Create, trade and share your beliefs with XO.\nThe home of everything football related.",
-  "priority_rank": 284,
+  "priority_rank": 296,
   "priority_tier": "C"
  },
  {
@@ -12377,7 +12829,7 @@
   "why_potential_client": "Pre-token launchpad running a genesis campaign that few people see; needs awareness before the token launch.",
   "score": 45,
   "bio": "Free token launches on Base. Creators earn LP fees when their token trades.",
-  "priority_rank": 285,
+  "priority_rank": 297,
   "priority_tier": "C"
  },
  {
@@ -12418,7 +12870,7 @@
   "why_potential_client": "Solid TVL and security work, but routine updates get modest reach compared with the launch post. Needs ongoing distribution in yen markets.",
   "score": 45,
   "bio": "Meet $JPYdf: a decentralised JPY stablecoin, overcollateralised by crypto.\\\nLock assets to mint JPYdf w/o selling them.\\\nTeam: ex-Animoca, ex-Uniswap, & ex-Nomura",
-  "priority_rank": 286,
+  "priority_rank": 298,
   "priority_tier": "C"
  },
  {
@@ -12459,7 +12911,7 @@
   "why_potential_client": "Small account with real integrations; needs awareness among GBP DeFi users.",
   "score": 45,
   "bio": "Sterling’s non-rebasing DeFi wrapper.\\\n\\\nethereum: wstgbp.eth\\\n\\\nhttps://t.co/wEKntgcZSk\\\n\\\nBuilt by @arb_cap",
-  "priority_rank": 287,
+  "priority_rank": 299,
   "priority_tier": "C"
  },
  {
@@ -12500,7 +12952,7 @@
   "why_potential_client": "Tiny account (74 followers) publishing security research and shipping new products; needs developer and user reach.",
   "score": 45,
   "bio": "Blockchain security research and technology. Builders of Soulbound Finance on @Arbitrum: enabling secure crypto transfers with no wallet connection to recieve.",
-  "priority_rank": 288,
+  "priority_rank": 300,
   "priority_tier": "C"
  },
  {
@@ -12541,7 +12993,7 @@
   "why_potential_client": "Active launchpad on a smaller chain with little reach outside its niche. Needs launch and trader growth.",
   "score": 45,
   "bio": "The first bonding curve AMM hybrid. \\\nLaunch your coin free on KUB\\\nPermissionless. Onchain. Instant. DYOR\\\n@KUBChain",
-  "priority_rank": 289,
+  "priority_rank": 301,
   "priority_tier": "C"
  },
  {
@@ -12582,7 +13034,7 @@
   "why_potential_client": "New launchpad (account created Nov 2026) shipping features but with little reach. Needs visibility.",
   "score": 45,
   "bio": "SENTO on Base Chain. An idea comes alive.\\\nLaunchpad partner of @buildonbase Stocks Maxxing: https://t.co/vL7rpwYJ6O\\\nCommunity: https://t.co/tc3aypthZV",
-  "priority_rank": 290,
+  "priority_rank": 302,
   "priority_tier": "C"
  },
  {
@@ -12615,7 +13067,7 @@
   "why_potential_client": "Just relaunched its app to a small audience. Needs awareness among ATOM stakers.",
   "score": 45,
   "bio": "We are your Cosmos Trusted Co-Pilot, ready to help you Unleash the Liquidity of your Staked Assets\\\nhttps://t.co/b42AtlkLhM",
-  "priority_rank": 291,
+  "priority_rank": 303,
   "priority_tier": "C"
  },
  {
@@ -12656,7 +13108,7 @@
   "why_potential_client": "Live stablecoin swap product with steady but small engagement. Needs users and content.",
   "score": 45,
   "bio": "Instant swaps between stablecoins across major EVM networks.\\\nSwap now ↓",
-  "priority_rank": 292,
+  "priority_rank": 304,
   "priority_tier": "C"
  },
  {
@@ -12697,7 +13149,7 @@
   "why_potential_client": "Active ecosystem discovery site with a contact email. Needs traffic and listings growth.",
   "score": 45,
   "bio": "Token discovery for the Cronos ecosystem. ⚡\\\nListings • Projects • Discovery",
-  "priority_rank": 293,
+  "priority_rank": 305,
   "priority_tier": "C"
  },
  {
@@ -12738,7 +13190,7 @@
   "why_potential_client": "Active comparison tool with almost no reach. Needs content distribution.",
   "score": 45,
   "bio": "Independent, free Bitcoin-backed loan comparison site.  Find personalized results and discounted rates through BoB's lender partnerships.",
-  "priority_rank": 294,
+  "priority_rank": 306,
   "priority_tier": "C"
  },
  {
@@ -12779,7 +13231,7 @@
   "why_potential_client": "Novel consumer savings product with small reach. Needs community growth.",
   "score": 45,
   "bio": "Run 5 km a week, earn more on your savings. Miss a week and you only lose that week's interest, never your deposit. \\\n\\\nPowered by @Base, @Aave & @Strava",
-  "priority_rank": 295,
+  "priority_rank": 307,
   "priority_tier": "C"
  },
  {
@@ -12820,7 +13272,7 @@
   "why_potential_client": "New pack-financing product with a clear niche. Needs launch marketing to reach collectors.",
   "score": 45,
   "bio": "Use your on-chain wealth. Keep your bags.\\\n\\\nBacked by @solanalabs. Member of @SuperteamBlack",
-  "priority_rank": 296,
+  "priority_rank": 308,
   "priority_tier": "C"
  },
  {
@@ -12861,7 +13313,73 @@
   "why_potential_client": "Early FX infrastructure project with steady but small reach. Needs visibility with Asian fintechs.",
   "score": 45,
   "bio": "Ratio is the onchain FX orchestration layer connecting capital, liquidity, and markets across Asia.",
-  "priority_rank": 297,
+  "priority_rank": 309,
+  "priority_tier": "C"
+ },
+ {
+  "batch": 14,
+  "name": "OrbitForAgents",
+  "handle": "@OrbitForAgents",
+  "profile_url": "https://x.com/OrbitForAgents",
+  "followers": 67,
+  "category_id": 3,
+  "category": "Trading bots & automated trading tools",
+  "chain": "DeFi (Morpho and perps via AI agents)",
+  "website": "https://orbit.dialectic.com/",
+  "last_post_date": "Dec 10, 2026 1:11 PM WAT",
+  "last_post_iso": "2026-12-10T12:11:17.000Z",
+  "engagement": [
+   {
+    "date": "Dec 10, 2026 1:11 PM WAT",
+    "url": "https://x.com/OrbitForAgents/status/2130998786415636964",
+    "likes": 34,
+    "replies": 3,
+    "reposts": 7,
+    "views": 1644
+   }
+  ],
+  "avg_likes": 34.0,
+  "why_low_engagement": "27 to 34 likes and 1,600 to 2,100 views on recent posts (Dec 9 to 10); 67 followers.",
+  "building_evidence": "Lets users put money to work by asking an AI agent, including opening longs or shorts, with guardrails on agent actions. Beta is open. Built by Dialectic. Account created Nov 27, 2026.",
+  "founder": "Not verified",
+  "contact_route": "Website orbit.dialectic.com · official project DM (open DMs not verified)",
+  "why_potential_client": "Brand-new AI trading agent product with only 67 followers. Needs early awareness and community.",
+  "score": 45,
+  "bio": "Put your money to work by asking your AI.\\\n\\\nhttps://t.co/JhsVcU1rcG\\\n\\\nBrought to life by @Dialectic_Group",
+  "priority_rank": 310,
+  "priority_tier": "C"
+ },
+ {
+  "batch": 14,
+  "name": "GBX",
+  "handle": "@gravityblocks_",
+  "profile_url": "https://x.com/gravityblocks_",
+  "followers": 241,
+  "category_id": 9,
+  "category": "Blockchain ecosystem projects",
+  "chain": "Solana",
+  "website": "https://gravityblocks.xyz/",
+  "last_post_date": "Dec 10, 2026 7:52 PM WAT",
+  "last_post_iso": "2026-12-10T18:52:28.000Z",
+  "engagement": [
+   {
+    "date": "Dec 10, 2026 7:52 PM WAT",
+    "url": "https://x.com/gravityblocks_/status/2131099747150631193",
+    "likes": 17,
+    "replies": 1,
+    "reposts": 6,
+    "views": 876
+   }
+  ],
+  "avg_likes": 17.0,
+  "why_low_engagement": "17 to 32 likes and 876 to 1,753 views on recent posts (Dec 2 to 10); 241 followers.",
+  "building_evidence": "Open, neutral marketplace for Solana blockspace. First marketplace features are live, including Maker Priority for oracle updates, and GBX is available to validators through a new Firedancer tile.",
+  "founder": "Not verified",
+  "contact_route": "Website gravityblocks.xyz · official project DM (open DMs not verified)",
+  "why_potential_client": "Live Solana infrastructure with a small following. Needs ecosystem marketing.",
+  "score": 45,
+  "bio": "Open and neutral marketplace for Solana blockspace",
+  "priority_rank": 311,
   "priority_tier": "C"
  },
  {
@@ -12910,7 +13428,7 @@
   "why_potential_client": "Live with a partner integration; needs a steadier stream of posts.",
   "score": 43.0,
   "bio": "The frontier news trading app",
-  "priority_rank": 298,
+  "priority_rank": 312,
   "priority_tier": "C"
  },
  {
@@ -12951,7 +13469,7 @@
   "why_potential_client": "Mainnet product with a big follower count but single-digit views on recent posts.",
   "score": 43,
   "bio": "Trustless platform for onchain financial games powered by $OVER: 0x6245Db7f52379bD9757c9DdcE6519768FfaB3a4F",
-  "priority_rank": 299,
+  "priority_rank": 313,
   "priority_tier": "C"
  },
  {
@@ -12992,7 +13510,7 @@
   "why_potential_client": "Serious stablecoin infrastructure with modest engagement for 527 followers.",
   "score": 43,
   "bio": "Decentralized Stablecoin-as-a-Service protocol\nDiscord: https://t.co/50t01sBqzM",
-  "priority_rank": 300,
+  "priority_rank": 314,
   "priority_tier": "C"
  },
  {
@@ -13033,7 +13551,7 @@
   "why_potential_client": "Live game whose posts have dropped to near-zero engagement.",
   "score": 43,
   "bio": "On-chain coinflip.\n\nGame and token on Robinhood chain!\n\nJoin us: https://t.co/M31rh7CdQC\n\n$FLIP CA: 0x96eCb92c8c1369cEE7C3A7cF58044d50F04007F7",
-  "priority_rank": 301,
+  "priority_rank": 315,
   "priority_tier": "C"
  },
  {
@@ -13074,7 +13592,7 @@
   "why_potential_client": "Consumer crypto game heading into an iOS launch; needs user acquisition beyond its current circle.",
   "score": 43,
   "bio": "turning every trip to the gas station into onchain rewards. all gas, no brakes.\n\niOS Coming Soon\n\nRobinhood CA: 0x28dA843C0223990Fb57701319B30804b89eFF111",
-  "priority_rank": 302,
+  "priority_rank": 316,
   "priority_tier": "C"
  },
  {
@@ -13115,7 +13633,7 @@
   "why_potential_client": "Live launchpad with daily reporting but very low reach. Needs marketing.",
   "score": 43,
   "bio": "The #1 way to launch a memecoin on @XPRNetwork ⚛️\\\n\\\nEarn on LP's and pay no gas fees, built by @protonnz",
-  "priority_rank": 303,
+  "priority_rank": 317,
   "priority_tier": "C"
  },
  {
@@ -13156,7 +13674,7 @@
   "why_potential_client": "Live leveraged token product with low reach. Needs trader community growth.",
   "score": 43,
   "bio": "Leveraged tokens for anyone, without liquidation.\\\nPowered by @phoenixtrade.",
-  "priority_rank": 304,
+  "priority_rank": 318,
   "priority_tier": "C"
  },
  {
@@ -13189,7 +13707,171 @@
   "why_potential_client": "New AI trading product with uneven engagement. Needs content and community growth.",
   "score": 43,
   "bio": "Everyone has a take. Nobody has the trade.\\\nHence lets you turn beliefs into custom indices and trade them with frontier AI.",
-  "priority_rank": 305,
+  "priority_rank": 319,
+  "priority_tier": "C"
+ },
+ {
+  "batch": 14,
+  "name": "Bermuda",
+  "handle": "@bermudabayzk",
+  "profile_url": "https://x.com/bermudabayzk",
+  "followers": 773,
+  "category_id": 9,
+  "category": "Blockchain ecosystem projects",
+  "chain": "EVM (Ethereum, Gnosis)",
+  "website": "https://bermudabay.xyz",
+  "last_post_date": "Dec 11, 2026 1:59 PM WAT",
+  "last_post_iso": "2026-12-11T12:59:38.000Z",
+  "engagement": [
+   {
+    "date": "Dec 11, 2026 1:59 PM WAT",
+    "url": "https://x.com/bermudabayzk/status/2131373341584015757",
+    "likes": 25,
+    "replies": 2,
+    "reposts": 4,
+    "views": 987
+   },
+   {
+    "date": "Dec 5, 2026 7:02 PM WAT",
+    "url": "https://x.com/bermudabayzk/status/2129275328979947787",
+    "likes": 88,
+    "replies": 10,
+    "reposts": 19,
+    "views": 10095
+   }
+  ],
+  "avg_likes": 56.5,
+  "why_low_engagement": "17 to 88 likes and about 1,000 to 10,000 views on recent posts (Dec 5 to 11); 773 followers.",
+  "building_evidence": "Compliant on-chain privacy that plugs into any wallet or app on any EVM. Shipped an open-source post-quantum Safe, live in alpha on Ethereum mainnet and Gnosis; plans a fully post-quantum privacy wallet launch on January 8.",
+  "founder": "Not verified",
+  "contact_route": "Email gm@bermudabay.xyz (on website home page) · official project DM (open DMs not verified)",
+  "why_potential_client": "Real privacy product with a dated launch ahead. Needs campaign support around the January 8 launch.",
+  "score": 43,
+  "bio": "Privacy that passes compliance. Drop it into any wallet or app on any EVM.",
+  "priority_rank": 320,
+  "priority_tier": "C"
+ },
+ {
+  "batch": 14,
+  "name": "Pollar",
+  "handle": "@pollar_xyz",
+  "profile_url": "https://x.com/pollar_xyz",
+  "followers": 630,
+  "category_id": 8,
+  "category": "Wallets, trackers, analytics & emerging tools",
+  "chain": "Solana",
+  "website": "http://pollar.xyz",
+  "last_post_date": "Dec 11, 2026 5:46 PM WAT",
+  "last_post_iso": "2026-12-11T16:46:19.000Z",
+  "engagement": [
+   {
+    "date": "Dec 11, 2026 5:46 PM WAT",
+    "url": "https://x.com/pollar_xyz/status/2131430389428146334",
+    "likes": 31,
+    "replies": 11,
+    "reposts": 11,
+    "views": 758
+   },
+   {
+    "date": "Aug 27, 2026 8:46 PM WAT",
+    "url": "https://x.com/pollar_xyz/status/2093062603282977017",
+    "likes": 63,
+    "replies": 7,
+    "reposts": 8,
+    "views": 4955
+   }
+  ],
+  "avg_likes": 47.0,
+  "why_low_engagement": "23 to 31 likes and about 760 to 2,200 views on recent posts (Dec 5 to 11); 630 followers.",
+  "building_evidence": "Payments layer for apps: one SDK for wallets, payments and KYC, connecting Solana apps to local banks through stablecoins, with Pix, bank QR or bank transfer. Live on Solana mainnet; islandHack winners.",
+  "founder": "Not verified",
+  "contact_route": "Email hello@pollar.xyz (on website home and contact page) · official project DM (open DMs not verified)",
+  "why_potential_client": "Live payments SDK with moderate reach. Needs developer marketing.",
+  "score": 43,
+  "bio": "Payments layer for apps. One SDK, any country, zero friction. Built for devs and AI agents. 🐻‍❄️💙",
+  "priority_rank": 321,
+  "priority_tier": "C"
+ },
+ {
+  "batch": 14,
+  "name": "Rift ATM",
+  "handle": "@riftatm",
+  "profile_url": "https://x.com/riftatm",
+  "followers": 431,
+  "category_id": 8,
+  "category": "Wallets, trackers, analytics & emerging tools",
+  "chain": "Solana",
+  "website": "http://riftatm.com",
+  "last_post_date": "Dec 11, 2026 8:33 PM WAT",
+  "last_post_iso": "2026-12-11T19:33:26.000Z",
+  "engagement": [
+   {
+    "date": "Dec 11, 2026 8:33 PM WAT",
+    "url": "https://x.com/riftatm/status/2131472443575316606",
+    "likes": 16,
+    "replies": 7,
+    "reposts": 4,
+    "views": 324
+   },
+   {
+    "date": "Dec 4, 2026 7:30 PM WAT",
+    "url": "https://x.com/riftatm/status/2128919810922709328",
+    "likes": 129,
+    "replies": 34,
+    "reposts": 20,
+    "views": 17958
+   }
+  ],
+  "avg_likes": 72.5,
+  "why_low_engagement": "16 to 247 likes and 324 to 17,163 views on recent posts (Dec 7 to 11); 431 followers.",
+  "building_evidence": "Crypto ATMs powered by Solana: put in cash and receive SOL and other Solana assets, including stablecoins, RWAs and tokenized stocks. 4x hackathon winners.",
+  "founder": "Not verified",
+  "contact_route": "Email hello@riftatm.com (on website home and contact page) · official project DM (open DMs not verified)",
+  "why_potential_client": "Novel cash-to-Solana product with a small following. Needs marketing around new ATM orders.",
+  "score": 43,
+  "bio": "Crypto ATMs powered by Solana | Purchase & Sell Tokens, Stablecoins, RWAs & Tokenized Stock\\\n\\\n4x Hackathon winners",
+  "priority_rank": 322,
+  "priority_tier": "C"
+ },
+ {
+  "batch": 14,
+  "name": "VeWorld.ai",
+  "handle": "@VeWorldAI",
+  "profile_url": "https://x.com/VeWorldAI",
+  "followers": 880,
+  "category_id": 9,
+  "category": "Blockchain ecosystem projects",
+  "chain": "VeChain",
+  "website": "http://veworld.ai",
+  "last_post_date": "Dec 11, 2026 5:15 PM WAT",
+  "last_post_iso": "2026-12-11T16:15:00.000Z",
+  "engagement": [
+   {
+    "date": "Dec 11, 2026 5:15 PM WAT",
+    "url": "https://x.com/VeWorldAI/status/2131422508226146774",
+    "likes": 14,
+    "replies": 2,
+    "reposts": 4,
+    "views": 286
+   },
+   {
+    "date": "Dec 7, 2026 5:29 PM WAT",
+    "url": "https://x.com/VeWorldAI/status/2129976690801562084",
+    "likes": 53,
+    "replies": 6,
+    "reposts": 12,
+    "views": null
+   }
+  ],
+  "avg_likes": 33.5,
+  "why_low_engagement": "14 to 48 likes and 286 to 2,420 views on recent posts (Dec 10 to 11); 880 followers.",
+  "building_evidence": "No-code platform to create and hire specialized AI agents, built on VeChain. Running a creator referral program.",
+  "founder": "Not verified",
+  "contact_route": "Website veworld.ai · official project DM (open DMs not verified)",
+  "why_potential_client": "Live AI agent platform with a mid-size following. Needs creator and community growth.",
+  "score": 42.4,
+  "bio": "Create & hire specialized AI agents. No code needed. Built on VeChain.",
+  "priority_rank": 323,
   "priority_tier": "C"
  },
  {
@@ -13238,7 +13920,7 @@
   "why_potential_client": "Early mover on a new chain relying on giveaways; needs organic growth.",
   "score": 41,
   "bio": "Your edge in emerging on-chain markets. \nAiming to be the first manual trading terminal on DogeOS. \nNew chains. Smarter execution. \nPowered by @TradeWiz_Bot.",
-  "priority_rank": 306,
+  "priority_rank": 324,
   "priority_tier": "C"
  },
  {
@@ -13287,7 +13969,7 @@
   "why_potential_client": "Building in public with a small base; last post Dec 5.",
   "score": 41,
   "bio": "Post-quantum launchpad & trading terminal on @solana.",
-  "priority_rank": 307,
+  "priority_rank": 325,
   "priority_tier": "C"
  },
  {
@@ -13336,7 +14018,7 @@
   "why_potential_client": "Brand-new tool; very early.",
   "score": 41,
   "bio": "Launch Solana coins straight to the DEX. No bonding curve, no migration. Trade on PumpSwap or Meteora from block one. CA: DVpbK55mLVfgG3tGfm81S79RbFXbPokLFL2mLU",
-  "priority_rank": 308,
+  "priority_rank": 326,
   "priority_tier": "C"
  },
  {
@@ -13385,7 +14067,7 @@
   "why_potential_client": "50 followers; needs basic awareness.",
   "score": 41,
   "bio": "The quantum-safe vault on Elysium. \n\nHash-based keys no quantum computer can break.",
-  "priority_rank": 309,
+  "priority_rank": 327,
   "priority_tier": "C"
  },
  {
@@ -13426,7 +14108,7 @@
   "why_potential_client": "Audited live product with 74 followers and public contact emails.",
   "score": 41,
   "bio": "A public record of promises: shared building blocks for DeFi and TradFi credit, priced by auction. v1 live; v2 on testnet.",
-  "priority_rank": 310,
+  "priority_rank": 328,
   "priority_tier": "C"
  },
  {
@@ -13467,7 +14149,7 @@
   "why_potential_client": "First-mover angle on two chains with almost no engagement.",
   "score": 41,
   "bio": "The all-in-one launchpad for XRPL & Stellar.\n\nhttps://t.co/Wgda4KJMsO",
-  "priority_rank": 311,
+  "priority_rank": 329,
   "priority_tier": "C"
  },
  {
@@ -13508,7 +14190,7 @@
   "why_potential_client": "A useful utility with no bio and 65 followers; easy to market.",
   "score": 41,
   "bio": "",
-  "priority_rank": 312,
+  "priority_rank": 330,
   "priority_tier": "C"
  },
  {
@@ -13549,7 +14231,7 @@
   "why_potential_client": "Tiny account (53 followers) with a live launchpad; needs creators and traders.",
   "score": 41,
   "bio": "The most social & gamified launchpad onchain.\\\nJust Shill. Launch. Trade. Earn. 🍪\\\nPowered by @TheCookieChain",
-  "priority_rank": 313,
+  "priority_rank": 331,
   "priority_tier": "C"
  },
  {
@@ -13590,7 +14272,7 @@
   "why_potential_client": "Small crypto card app posting regularly to under 200 views; needs consumer acquisition.",
   "score": 41,
   "bio": "The all-in-one fintech app for business and retail.",
-  "priority_rank": 314,
+  "priority_rank": 332,
   "priority_tier": "C"
  },
  {
@@ -13631,7 +14313,7 @@
   "why_potential_client": "Shipping new features with a tiny audience. Needs trader acquisition.",
   "score": 41,
   "bio": "Nothing lost. Nothing created. Everything traded.",
-  "priority_rank": 315,
+  "priority_rank": 333,
   "priority_tier": "C"
  },
  {
@@ -13664,7 +14346,7 @@
   "why_potential_client": "Shipping vaults with a small follower base. Needs depositor acquisition.",
   "score": 41,
   "bio": "Algos & Vaults to optimize #Defi yields & liquidity.",
-  "priority_rank": 316,
+  "priority_rank": 334,
   "priority_tier": "C"
  },
  {
@@ -13697,7 +14379,7 @@
   "why_potential_client": "Just opened publicly with a tiny follower base. Needs launch marketing.",
   "score": 41,
   "bio": "Protecting profitable strategies for Hyperliquid traders. Fresh wallets for every position. Become unreadable.\\\n\\\nBuilt by @availproject",
-  "priority_rank": 317,
+  "priority_rank": 335,
   "priority_tier": "C"
  },
  {
@@ -13738,7 +14420,48 @@
   "why_potential_client": "Yield infrastructure with modest reach. Needs partner and community growth.",
   "score": 41,
   "bio": "The Neutral Infrastructure for Managed On-Chain Capital",
-  "priority_rank": 318,
+  "priority_rank": 336,
+  "priority_tier": "C"
+ },
+ {
+  "batch": 14,
+  "name": "SAFU Staking",
+  "handle": "@safu_staking",
+  "profile_url": "https://x.com/safu_staking",
+  "followers": 138,
+  "category_id": 6,
+  "category": "DeFi, lending, yield & liquidity",
+  "chain": "Stellar and Solana",
+  "website": "http://safustaking.com",
+  "last_post_date": "Dec 8, 2026 11:48 AM WAT",
+  "last_post_iso": "2026-12-08T10:48:58.000Z",
+  "engagement": [
+   {
+    "date": "Dec 8, 2026 11:48 AM WAT",
+    "url": "https://x.com/safu_staking/status/2130253297202130987",
+    "likes": 14,
+    "replies": 6,
+    "reposts": 1,
+    "views": 306
+   },
+   {
+    "date": "Nov 27, 2026 8:07 AM WAT",
+    "url": "https://x.com/safu_staking/status/2126211316499280188",
+    "likes": 15,
+    "replies": 2,
+    "reposts": 1,
+    "views": 946
+   }
+  ],
+  "avg_likes": 14.5,
+  "why_low_engagement": "1 to 15 likes and 306 to 946 views on recent posts (Nov 27 to Dec 8); 138 followers.",
+  "building_evidence": "A stake that turns stolen crypto into payouts, up to 15x the stake. Live on Stellar and Solana; Superteam Earn and SCF grant; Hashlock security review underway, audit planned for January 2027.",
+  "founder": "Not verified",
+  "contact_route": "Website safustaking.com · official project DM (open DMs not verified)",
+  "why_potential_client": "Grant-backed security product with a small following. Needs awareness before the audit completes.",
+  "score": 41,
+  "bio": "A stake that turns stolen crypto into payouts | Stake once. Crypto stolen? Code pays up to 15x | Live on Stellar & Solana.\\\n🏆 Superteam Earn · SCF grant",
+  "priority_rank": 337,
   "priority_tier": "C"
  },
  {
@@ -13779,7 +14502,7 @@
   "why_potential_client": "Shipped a new feature to modest reach; needs trader and lender growth.",
   "score": 39,
   "bio": "First portfolio margin lending market. Lend and loop permissionlessly with or against your friends in a single portfolio across Solana, audited by @ack3ai",
-  "priority_rank": 319,
+  "priority_rank": 338,
   "priority_tier": "C"
  },
  {
@@ -13820,7 +14543,48 @@
   "why_potential_client": "Active TON launchpad with modest reach. Needs community growth.",
   "score": 39,
   "bio": "Launch history paired with anything on The Open Network \\\n\\\ntag @tonlauncher to deploy on X\\\n\\\npowered by @groypfi",
-  "priority_rank": 320,
+  "priority_rank": 339,
+  "priority_tier": "C"
+ },
+ {
+  "batch": 14,
+  "name": "Talis",
+  "handle": "@talistrade",
+  "profile_url": "https://x.com/talistrade",
+  "followers": 761,
+  "category_id": 3,
+  "category": "Trading bots & automated trading tools",
+  "chain": "Hyperliquid",
+  "website": "https://talis.trade/",
+  "last_post_date": "Dec 11, 2026 8:05 AM WAT",
+  "last_post_iso": "2026-12-11T07:05:04.000Z",
+  "engagement": [
+   {
+    "date": "Dec 11, 2026 8:05 AM WAT",
+    "url": "https://x.com/talistrade/status/2131284112808018244",
+    "likes": 8,
+    "replies": 0,
+    "reposts": 3,
+    "views": 292
+   },
+   {
+    "date": "Aug 25, 2026 6:42 PM WAT",
+    "url": "https://x.com/talistrade/status/2092306632458023177",
+    "likes": 58,
+    "replies": 4,
+    "reposts": 10,
+    "views": 5504
+   }
+  ],
+  "avg_likes": 33.0,
+  "why_low_engagement": "8 likes and 292 views on its latest post (Dec 11); 761 followers.",
+  "building_evidence": "Personal trading agent for stocks, commodities, FX and crypto, built to bring algorithmic trading and advanced execution to Hyperliquid users.",
+  "founder": "Not verified",
+  "contact_route": "Email tanisha@talis.trade (on website home page) · official project DM (open DMs not verified)",
+  "why_potential_client": "AI trading agent with low recent engagement. Needs content and community growth.",
+  "score": 38.6,
+  "bio": "Trade stocks, commodities, FX, crypto & more with your personal trading agent Talis, built to bring algorithmic trading & advanced execution to your fingertips.",
+  "priority_rank": 340,
   "priority_tier": "C"
  },
  {
@@ -13869,7 +14633,7 @@
   "why_potential_client": "A new chain at testnet stage that needs credible awareness.",
   "score": 37,
   "bio": "A proof-of-work chain where every payment carries two post-quantum signatures. $QNTA on Robinhood Chain. We never DM first. CA only here and web.",
-  "priority_rank": 321,
+  "priority_rank": 341,
   "priority_tier": "C"
  },
  {
@@ -13910,7 +14674,7 @@
   "why_potential_client": "New protocol with decent reply activity but little reach beyond its launch.",
   "score": 37,
   "bio": "Liquidity, tile by tile.\n\n0x9ee0ccb81756fa7ef4719a14b450a65b88e3bb3e",
-  "priority_rank": 322,
+  "priority_rank": 342,
   "priority_tier": "C"
  },
  {
@@ -13951,7 +14715,7 @@
   "why_potential_client": "Casino product with a house-pool angle but a quiet feed; content would help.",
   "score": 37,
   "bio": "El-Casino is Robinhood’s gaming and entertainment layer.\n\nCreate new use cases for your memecoins and RWAs! 🎰",
-  "priority_rank": 323,
+  "priority_rank": 343,
   "priority_tier": "C"
  },
  {
@@ -13992,7 +14756,7 @@
   "why_potential_client": "Solid oracle design that posts rarely and gets little attention; needs developer-focused content and integrations outreach.",
   "score": 37,
   "bio": "Token prices for swaps, lending and derivatives with no admin keys or whitelisted reporters, backed by tradable capital sized to each position.",
-  "priority_rank": 324,
+  "priority_rank": 344,
   "priority_tier": "C"
  },
  {
@@ -14025,7 +14789,7 @@
   "why_potential_client": "Live DEX with TVL but sparse original posting and a small account; needs steady content and reach.",
   "score": 37,
   "bio": "Krown DEX unifies swaps, bridging, and smart routing into a fast, transparent experience powered by the Krown Blockchain. https://t.co/HYrGUtG0Nu",
-  "priority_rank": 325,
+  "priority_rank": 345,
   "priority_tier": "C"
  },
  {
@@ -14066,7 +14830,7 @@
   "why_potential_client": "Shipped on new chains but monthly updates get around 100 views. Needs visibility.",
   "score": 37,
   "bio": "Hassle free solution for moving liquidity.\\\n💪Meta-aggregating 19+ chains with 14+ aggregators\\\n⚡Compare, Simulate & Swap with zero-fee",
-  "priority_rank": 326,
+  "priority_rank": 346,
   "priority_tier": "C"
  },
  {
@@ -14107,7 +14871,7 @@
   "why_potential_client": "Brand-new launchpad with almost no followers. Needs launch marketing.",
   "score": 37,
   "bio": "Launch, trade, and earn Elysium. A token launchpad with integrated token mining.",
-  "priority_rank": 327,
+  "priority_rank": 347,
   "priority_tier": "C"
  },
  {
@@ -14140,7 +14904,7 @@
   "why_potential_client": "Early Robinhood Chain launchpad with a small audience. Needs visibility among Robinhood Chain builders.",
   "score": 37,
   "bio": "Build with vision. Launch with trust. Support those who matter.\\\n\\\nNow live on Robinhood. \\\n\\\nA product by @selectfdn",
-  "priority_rank": 328,
+  "priority_rank": 348,
   "priority_tier": "C"
  },
  {
@@ -14181,7 +14945,48 @@
   "why_potential_client": "Live vault product with moderate engagement. Needs more consistent reach.",
   "score": 37,
   "bio": "Permissionless Vaults 2.0 on Hyperliquid",
-  "priority_rank": 329,
+  "priority_rank": 349,
+  "priority_tier": "C"
+ },
+ {
+  "batch": 14,
+  "name": "Spield",
+  "handle": "@spield_",
+  "profile_url": "https://x.com/spield_",
+  "followers": 257,
+  "category_id": 6,
+  "category": "DeFi, lending, yield & liquidity",
+  "chain": "Stellar",
+  "website": "https://www.spield.live/",
+  "last_post_date": "Nov 28, 2026 12:35 PM WAT",
+  "last_post_iso": "2026-11-28T11:35:27.000Z",
+  "engagement": [
+   {
+    "date": "Nov 28, 2026 12:35 PM WAT",
+    "url": "https://x.com/spield_/status/2126641113696186607",
+    "likes": 33,
+    "replies": 2,
+    "reposts": 7,
+    "views": 722
+   },
+   {
+    "date": "Nov 23, 2026 3:53 PM WAT",
+    "url": "https://x.com/spield_/status/2124879023327285493",
+    "likes": 179,
+    "replies": 4,
+    "reposts": 71,
+    "views": 1806
+   }
+  ],
+  "avg_likes": 106.0,
+  "why_low_engagement": "14 to 33 likes and 448 to 1,244 views on recent posts (Nov 28); 257 followers.",
+  "building_evidence": "Fixed-rate yield on Stellar: lock a rate with PT and trade the yield with YT. Fixed-rate US Treasuries live on Spield, backed by Etherfuse.",
+  "founder": "Not verified",
+  "contact_route": "Email contact@spield.live (on website home and contact page) · official project DM (open DMs not verified)",
+  "why_potential_client": "New fixed-income protocol with a small following. Needs community building.",
+  "score": 37,
+  "bio": "Fixed-rate yield on Stellar. Lock a rate with PT, trade the yield with YT.",
+  "priority_rank": 350,
   "priority_tier": "C"
  },
  {
@@ -14230,7 +15035,7 @@
   "why_potential_client": "Weak content strategy and a tiny audience; needs content help. The product is thin, so it's lower priority.",
   "score": 36,
   "bio": "Every Bitcoin primitive, built into one place on @Raydium.\n\n$Stratum\n\nGUBwJzT4XkJrGdCSZ5LTx1FjoJQsmxgDda8DFcqsSTRT",
-  "priority_rank": 330,
+  "priority_rank": 351,
   "priority_tier": "C"
  },
  {
@@ -14271,7 +15076,7 @@
   "why_potential_client": "Analytics tool tied to one token; small but clear niche.",
   "score": 36,
   "bio": "Real-time analytics. Ultimate transparency for @Stockereum data - Tg Chat : https://t.co/blGQKjijEZ",
-  "priority_rank": 331,
+  "priority_rank": 352,
   "priority_tier": "C"
  },
  {
@@ -14304,7 +15109,7 @@
   "why_potential_client": "Incubated portfolio app with moderate engagement; could use growth support, lower priority than the zero-engagement accounts.",
   "score": 36,
   "bio": "Your onchain finance manager. Save, earn and invest. Crypto, stocks, gold, all in one place. Incubated by @AstarNetwork",
-  "priority_rank": 332,
+  "priority_rank": 353,
   "priority_tier": "C"
  },
  {
@@ -14345,7 +15150,7 @@
   "why_potential_client": "Very small audience and Discord; needs users for its trading robots.",
   "score": 36,
   "bio": "Four apps on Base, one token, KAL. Gold and bitcoin trading robots, wallet, messaging and activity. Your keys, verifiable on-chain.",
-  "priority_rank": 333,
+  "priority_rank": 354,
   "priority_tier": "C"
  },
  {
@@ -14386,7 +15191,48 @@
   "why_potential_client": "Early product with a tiny audience. Needs awareness among renters and landlords.",
   "score": 36,
   "bio": "Onchain Rental Guarantee. \\\n\\\nWe're creating the rental guarantee category!",
-  "priority_rank": 334,
+  "priority_rank": 355,
+  "priority_tier": "C"
+ },
+ {
+  "batch": 14,
+  "name": "Project Harmonia",
+  "handle": "@JoinHarmonia",
+  "profile_url": "https://x.com/JoinHarmonia",
+  "followers": 170,
+  "category_id": 9,
+  "category": "Blockchain ecosystem projects",
+  "chain": "Solana (tokenized funds)",
+  "website": "https://www.project-harmonia.com",
+  "last_post_date": "Dec 11, 2026 3:53 PM WAT",
+  "last_post_iso": "2026-12-11T14:53:00.000Z",
+  "engagement": [
+   {
+    "date": "Dec 11, 2026 3:53 PM WAT",
+    "url": "https://x.com/JoinHarmonia/status/2131401871718015063",
+    "likes": 22,
+    "replies": 3,
+    "reposts": 5,
+    "views": 6233
+   },
+   {
+    "date": "Oct 28, 2026 12:29 PM WAT",
+    "url": "https://x.com/JoinHarmonia/status/2115405582614093897",
+    "likes": 29,
+    "replies": 9,
+    "reposts": 3,
+    "views": 10214
+   }
+  ],
+  "avg_likes": 25.5,
+  "why_low_engagement": "6 to 22 likes and 194 to 6,233 views on recent posts (Nov 30 to Dec 11); 170 followers.",
+  "building_evidence": "Connects regulated tokenized funds to Allfunds' institutional network and Solana, with quarterly RFP rounds; held sessions in Milan and Paris.",
+  "founder": "Not verified",
+  "contact_route": "Email submissions@project-harmonia.com (on website home and contact page) · official project DM (open DMs not verified)",
+  "why_potential_client": "Institutional tokenization program with a small X following. Needs visibility among fund managers and builders.",
+  "score": 36,
+  "bio": "Tokenization meets distribution. Connecting regulated tokenized funds to Allfunds’ institutional network and @Solana. Quarterly RFP rounds. Apply now ↓",
+  "priority_rank": 356,
   "priority_tier": "C"
  },
  {
@@ -14427,7 +15273,7 @@
   "why_potential_client": "Has an engaged core and an unusual privacy angle; ready to scale.",
   "score": 35,
   "bio": "launch on solana + robinhood chain. every launch recorded on monero.\nwallet: @SiloXMR\n$GRAIN: FCN2KLyUGT9EddKf8MZYjPce8CWxUid7nWpAx9ograin",
-  "priority_rank": 335,
+  "priority_rank": 357,
   "priority_tier": "C"
  },
  {
@@ -14468,7 +15314,7 @@
   "why_potential_client": "Real TVL and a card product, but recent posts get around 100 views and it has not posted since Nov 30. Needs consistent content and reach.",
   "score": 35,
   "bio": "Private wealth management for the onchain era.",
-  "priority_rank": 336,
+  "priority_rank": 358,
   "priority_tier": "C"
  },
  {
@@ -14509,7 +15355,7 @@
   "why_potential_client": "Institutional-grade credit product with modest reach. Needs content for depositors.",
   "score": 35,
   "bio": "The credit desk for onchain finance.\\\n\\\n@turtledotxyz @gsr_io",
-  "priority_rank": 337,
+  "priority_rank": 359,
   "priority_tier": "C"
  },
  {
@@ -14550,7 +15396,7 @@
   "why_potential_client": "Novel protocol with modest reach. Needs explainer content and community growth.",
   "score": 34,
   "bio": "A modular platform to design, build, and deploy central banking systems.",
-  "priority_rank": 338,
+  "priority_rank": 360,
   "priority_tier": "C"
  },
  {
@@ -14599,7 +15445,7 @@
   "why_potential_client": "Brand-new launch with no reach; early-stage, so assess carefully before pitching.",
   "score": 32,
   "bio": "",
-  "priority_rank": 339,
+  "priority_rank": 361,
   "priority_tier": "C"
  },
  {
@@ -14648,7 +15494,7 @@
   "why_potential_client": "Pre-beta with 51 followers; launch marketing fits.",
   "score": 32,
   "bio": "Secure your future with assets that grow everyday. For everyone, everywhere 🍉🍋\n\nJoin us at https://t.co/ryjElEpan4\n\nOn @monad | Powered by @Cortex_Global_",
-  "priority_rank": 340,
+  "priority_rank": 362,
   "priority_tier": "C"
  },
  {
@@ -14689,7 +15535,7 @@
   "why_potential_client": "Audited privacy protocol run from a community account with very low reach; needs community growth.",
   "score": 32,
   "bio": "Community account for Voidify, A fully decentralized protocol for private transactions on Solana. Inspired by @TornadoCash. Audit by @hashcloak.",
-  "priority_rank": 341,
+  "priority_rank": 363,
   "priority_tier": "C"
  },
  {
@@ -14730,7 +15576,89 @@
   "why_potential_client": "Small yield product with modest engagement; needs clearer positioning and users.",
   "score": 32,
   "bio": "The New Generation Multichain Aggregator",
-  "priority_rank": 342,
+  "priority_rank": 364,
+  "priority_tier": "C"
+ },
+ {
+  "batch": 14,
+  "name": "TENOR",
+  "handle": "@tenordesk",
+  "profile_url": "https://x.com/tenordesk",
+  "followers": 97,
+  "category_id": 3,
+  "category": "Trading bots & automated trading tools",
+  "chain": "Tokenized stocks options",
+  "website": "https://www.tenordesk.trade/",
+  "last_post_date": "Dec 4, 2026 9:22 PM WAT",
+  "last_post_iso": "2026-12-04T20:22:43.000Z",
+  "engagement": [
+   {
+    "date": "Dec 4, 2026 9:22 PM WAT",
+    "url": "https://x.com/tenordesk/status/2128948132213899520",
+    "likes": 4,
+    "replies": 1,
+    "reposts": 0,
+    "views": 172
+   },
+   {
+    "date": "Dec 2, 2026 1:02 PM WAT",
+    "url": "https://x.com/tenordesk/status/2128097502280733079",
+    "likes": 17,
+    "replies": 15,
+    "reposts": 1,
+    "views": 1439
+   }
+  ],
+  "avg_likes": 10.5,
+  "why_low_engagement": "4 to 7 likes and 172 to 341 views on recent posts (Dec 2 to 4); 97 followers.",
+  "building_evidence": "Options desk run by agents: describe a call or put strategy in plain words, test it on candles, then let it trade tokenized stocks, with six built-in breakers. $TENOR launched Dec 2.",
+  "founder": "Not verified",
+  "contact_route": "Website tenordesk.trade · official project DM (open DMs not verified)",
+  "why_potential_client": "Early agent trading product with under 100 followers. Needs launch marketing.",
+  "score": 32,
+  "bio": "Your options desk, run by agents. Describe a call or put strategy in plain words, test it on candles, then let it trade tokenized stocks.",
+  "priority_rank": 365,
+  "priority_tier": "C"
+ },
+ {
+  "batch": 14,
+  "name": "EarnOrg",
+  "handle": "@EarnOrg",
+  "profile_url": "https://x.com/EarnOrg",
+  "followers": 123,
+  "category_id": 3,
+  "category": "Trading bots & automated trading tools",
+  "chain": "Base",
+  "website": "http://earnorg.com",
+  "last_post_date": "Dec 4, 2026 11:34 AM WAT",
+  "last_post_iso": "2026-12-04T10:34:24.000Z",
+  "engagement": [
+   {
+    "date": "Dec 4, 2026 11:34 AM WAT",
+    "url": "https://x.com/EarnOrg/status/2128800076973912364",
+    "likes": 6,
+    "replies": 0,
+    "reposts": 3,
+    "views": 277
+   },
+   {
+    "date": "Nov 5, 2026 6:01 PM WAT",
+    "url": "https://x.com/EarnOrg/status/2118388222103568649",
+    "likes": 13,
+    "replies": 6,
+    "reposts": 4,
+    "views": 1602
+   }
+  ],
+  "avg_likes": 9.5,
+  "why_low_engagement": "5 to 6 likes and about 277 views on recent posts (Dec 4); 123 followers.",
+  "building_evidence": "Operating platform for autonomous finance organizations: deploy trading, yield and prediction agents, set their limits and watch every move live. EarnOrg World launched Nov 5.",
+  "founder": "Not verified",
+  "contact_route": "Website earnorg.com · official project DM (open DMs not verified)",
+  "why_potential_client": "Live AI agent platform with very low reach. Needs community and content.",
+  "score": 32,
+  "bio": "The operating platform for autonomous finance organizations. Deploy trading, yield and prediction agents, set their limits and watch every move live.",
+  "priority_rank": 366,
   "priority_tier": "C"
  },
  {
@@ -14771,7 +15699,7 @@
   "why_potential_client": "Live trading product with low reach. Needs trader acquisition.",
   "score": 30.9,
   "bio": "Automated non-custodial vaults, agentic trading, options, swaps, trader tools and onchain trading infrastructure.\\\n\\\nOur ticker is $ITP on Optimism.",
-  "priority_rank": 343,
+  "priority_rank": 367,
   "priority_tier": "C"
  },
  {
@@ -14812,7 +15740,7 @@
   "why_potential_client": "Engagement only shows up for giveaways; organic posts get nothing.",
   "score": 28,
   "bio": "Building your next DeFi playground on BNB Chain. 🪱\n\nSwap. Discover. Analyze.\n\nPowered by the @TanukiBNB ecosystem. 🦝",
-  "priority_rank": 344,
+  "priority_rank": 368,
   "priority_tier": "C"
  },
  {
@@ -14853,7 +15781,7 @@
   "why_potential_client": "Live app with zero launches showing and a feed of reposts; needs a relaunch push.",
   "score": 28,
   "bio": "Discord: https://t.co/H06iUdvEUx",
-  "priority_rank": 345,
+  "priority_rank": 369,
   "priority_tier": "C"
  },
  {
@@ -14902,7 +15830,48 @@
   "why_potential_client": "Pre-launch with weak content. The product is vague, so it's low priority.",
   "score": 27,
   "bio": "There's a new crypto chain. People agree. Physics seals it. Join the waitlist: https://t.co/u8TtSI4zjF",
-  "priority_rank": 346,
+  "priority_rank": 370,
+  "priority_tier": "C"
+ },
+ {
+  "batch": 14,
+  "name": "Ebecca",
+  "handle": "@ebecca_rwa",
+  "profile_url": "https://x.com/ebecca_rwa",
+  "followers": 557,
+  "category_id": 9,
+  "category": "Blockchain ecosystem projects",
+  "chain": "Solana (RWA marketplace)",
+  "website": "https://www.ebecca.com",
+  "last_post_date": "Dec 2, 2026 7:10 PM WAT",
+  "last_post_iso": "2026-12-02T18:10:07.000Z",
+  "engagement": [
+   {
+    "date": "Dec 2, 2026 7:10 PM WAT",
+    "url": "https://x.com/ebecca_rwa/status/2128189986646139059",
+    "likes": 14,
+    "replies": 4,
+    "reposts": 6,
+    "views": 559
+   },
+   {
+    "date": "Oct 5, 2026 7:04 PM WAT",
+    "url": "https://x.com/ebecca_rwa/status/2107169976981573877",
+    "likes": 120,
+    "replies": 22,
+    "reposts": 44,
+    "views": 8421
+   }
+  ],
+  "avg_likes": 67.0,
+  "why_low_engagement": "14 to 18 likes and 531 to 787 views on recent posts (Nov 28 to Dec 2); 557 followers.",
+  "building_evidence": "RWA marketplace for real assets such as gold, stocks, rare Pokemon cards and rental properties. Coming to Solana.",
+  "founder": "Not verified",
+  "contact_route": "Website ebecca.com · official project DM (open DMs not verified)",
+  "why_potential_client": "RWA marketplace with regular educational posts and modest reach. Needs launch marketing ahead of Solana.",
+  "score": 26,
+  "bio": "The RWA marketplace. Real assets, real ownership. Coming to @Solana.",
+  "priority_rank": 371,
   "priority_tier": "C"
  }
 ]
