@@ -1,0 +1,4 @@
+node_modules
+dist
+public/meta.json
+.DS_Store
