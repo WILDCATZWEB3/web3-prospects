@@ -1,0 +1,10 @@
+/* shared page tabs: Web3 Projects <-> Memecoins */
+.pagenav { display: flex; gap: 22px; }
+.pagenav a {
+  display: inline-block; padding: 8px 0 9px; margin-bottom: -1px;
+  border-bottom: 2px solid transparent; font-size: 13px; font-weight: 500; color: var(--ink-3);
+}
+.pagenav a:hover { color: var(--ink); text-decoration: none; }
+.pagenav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--ink); }
+.pagenav a:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+@media (max-width: 860px) { .pagenav { gap: 16px; overflow-x: auto; } .pagenav a { white-space: nowrap; } }

@@ -1,4 +1,5 @@
 import './style.css';
+import './pagenav.css';
 
 const CATEGORIES = [
   [1, 'Perps & derivatives', 'Perpetual futures & derivatives exchanges'],
@@ -10,6 +11,7 @@ const CATEGORIES = [
   [7, 'Launchpads', 'Launchpads & token launch infrastructure'],
   [8, 'Wallets & analytics', 'Wallets, trackers, analytics & emerging tools'],
   [9, 'Ecosystem', 'Blockchain ecosystem projects'],
+  [10, 'Cards & Packs', 'Crypto Cards & Packs'],
 ];
 
 // Chain strings are free text, so the filter groups them by keyword.
@@ -37,7 +39,7 @@ const els = {
 
 let DATA = [];
 let META = null;
-const state = { cat: 0, q: '', chain: '', tier: '', batch: '', fmin: 50, fmax: 800, sort: 'rank' };
+const state = { cat: 0, q: '', chain: '', tier: '', batch: '', fmin: 50, fmax: 999, sort: 'rank' };
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const fmt = (n) => (typeof n === 'number' ? n.toLocaleString('en-US') : esc(n));
@@ -113,7 +115,7 @@ function renderStats() {
   if (META && META.built_at) {
     updated = new Date(META.built_at).toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: 'Africa/Lagos' }) + ' WAT';
   }
-  const s = [[fmt(DATA.length), 'Verified prospects'], [fmt(tierA), 'Tier A'], [`${cats}/9`, 'Categories'], [fmt(batches), 'Batches'], [esc(updated), 'Last updated']];
+  const s = [[fmt(DATA.length), 'Verified prospects'], [fmt(tierA), 'Tier A'], [`${cats}/${CATEGORIES.length}`, 'Categories'], [fmt(batches), 'Batches'], [esc(updated), 'Last updated']];
   els.stats.innerHTML = s.map(([v, l]) => `<div class="stat"><b>${v}</b><span>${l}</span></div>`).join('');
 }
 
@@ -271,9 +273,9 @@ function initControls() {
     render();
   });
   els.reset.addEventListener('click', () => {
-    Object.assign(state, { cat: 0, q: '', chain: '', tier: '', batch: '', fmin: 50, fmax: 800, sort: 'rank' });
+    Object.assign(state, { cat: 0, q: '', chain: '', tier: '', batch: '', fmin: 50, fmax: 999, sort: 'rank' });
     els.q.value = ''; els.chain.value = ''; els.tier.value = ''; els.batch.value = ''; els.sort.value = 'rank';
-    els.fmin.value = 50; els.fmax.value = 800;
+    els.fmin.value = 50; els.fmax.value = 999;
     render();
   });
   els.cats.addEventListener('click', (e) => {
