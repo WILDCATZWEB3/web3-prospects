@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Memecoins ($3k–$10k) · Web3 Prospecting Desk</title>
+  <meta name="description" content="Memecoins with a $3k–$10k market cap, their X and Telegram links, and live market caps from DexScreener." />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%231a1a17'/%3E%3Cpath d='M4 11V5h3.2a2 2 0 010 4H4' stroke='%23f7f5f0' stroke-width='1.6' fill='none'/%3E%3C/svg%3E" />
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-row">
+      <div class="brand">
+        <h1>Memecoins ($3k–$10k)</h1>
+        <span class="sub">Low-cap memecoins with X or Telegram · live market caps from DexScreener</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="export" type="button">Export CSV</button>
+        <button class="btn icon" id="theme" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.75a6.25 6.25 0 010 12.5z" fill="currentColor"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="wrap stats" id="stats" aria-live="polite"></div>
+    <nav class="wrap pagenav" aria-label="Site pages">
+      <a href="./index.html">Web3 Projects</a>
+      <a href="./memecoins.html" aria-current="page">Memecoins ($3k–$10k)</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="livebar" aria-label="Live updates">
+      <div class="live-state">
+        <span class="dot" id="live-dot" aria-hidden="true"></span>
+        <span id="live-status">Loading live data…</span>
+        <span class="muted" id="live-next"></span>
+      </div>
+      <div class="live-actions">
+        <label class="auto"><input type="checkbox" id="auto" checked /> Auto-refresh every 30s</label>
+        <button class="btn" id="refresh" type="button">Refresh Live</button>
+        <button class="btn primary" id="scan" type="button">Scan New from DexScreener</button>
+      </div>
+    </section>
+    <p class="scan-note" id="scan-note" hidden></p>
+
+    <section class="filters" aria-label="Filters">
+      <label class="f f-search">
+        <span>Search</span>
+        <input id="q" type="search" placeholder="Name, symbol, contract, X or Telegram" autocomplete="off" />
+      </label>
+      <label class="f"><span>Chain</span><select id="chain"></select></label>
+      <label class="f"><span>Sort</span>
+        <select id="sort">
+          <option value="mcap-desc">Live mcap, high to low</option>
+          <option value="mcap-asc">Live mcap, low to high</option>
+          <option value="vol-desc">24h volume, high to low</option>
+          <option value="chg-desc">24h change, high to low</option>
+          <option value="chg-asc">24h change, low to high</option>
+          <option value="liq-desc">Liquidity, high to low</option>
+        </select>
+      </label>
+      <label class="toggle"><input type="checkbox" id="inrange" /> In $3k–$10k only</label>
+      <label class="toggle"><input type="checkbox" id="both" /> Has X &amp; TG</label>
+      <button class="btn ghost" id="reset" type="button">Reset</button>
+    </section>
+
+    <div class="result-line"><span id="count"></span></div>
+
+    <div class="table-wrap">
+      <table class="grid mgrid" id="grid">
+        <thead>
+          <tr>
+            <th class="c-rank">#</th>
+            <th>Token</th>
+            <th>Chain</th>
+            <th class="num">Live mcap</th>
+            <th>Status</th>
+            <th class="num">24h</th>
+            <th class="num">Liquidity</th>
+            <th class="num">24h vol</th>
+            <th>Socials</th>
+            <th>Contract</th>
+            <th>Links</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <ul class="cards" id="cards"></ul>
+    <p class="empty" id="empty" hidden>No memecoins match these filters.</p>
+  </main>
+
+  <footer class="wrap foot">
+    <span>Market caps, price change, liquidity and volume come live from the public DexScreener API and refresh every 30 seconds. X, Telegram and website links are the ones each token lists on DexScreener. Memecoins at this size are extremely risky; nothing here is financial advice.</span>
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script type="module" src="/src/memecoins.js"></script>
+</body>
+</html>

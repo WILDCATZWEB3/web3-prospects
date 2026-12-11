@@ -1,2 +1,14 @@
 import { defineConfig } from 'vite';
-export default defineConfig({ build: { outDir: 'dist', target: 'es2019' } });
+import { resolve } from 'node:path';
+export default defineConfig({
+  build: {
+    outDir: 'dist',
+    target: 'es2019',
+    rollupOptions: {
+      input: {
+        main: resolve(import.meta.dirname, 'index.html'),
+        memecoins: resolve(import.meta.dirname, 'memecoins.html'),
+      },
+    },
+  },
+});
