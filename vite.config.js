@@ -8,6 +8,8 @@ export default defineConfig({
       input: {
         main: resolve(import.meta.dirname, 'index.html'),
         memecoins: resolve(import.meta.dirname, 'memecoins.html'),
+        goldai: resolve(import.meta.dirname, 'gold-ai.html'),
+        affiliates: resolve(import.meta.dirname, 'affiliates.html'),
       },
     },
   },

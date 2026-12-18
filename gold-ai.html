@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gold Tick AI Projects · Web3 Prospecting Desk</title>
+  <meta name="description" content="Early AI projects on X with a gold verification tick and under 1,000 followers." />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%231a1a17'/%3E%3Cpath d='M4 11V5h3.2a2 2 0 010 4H4' stroke='%23f7f5f0' stroke-width='1.6' fill='none'/%3E%3C/svg%3E" />
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body data-section="gold">
+  <header class="top">
+    <div class="wrap top-row">
+      <div class="brand">
+        <h1>Gold Tick AI Projects</h1>
+        <span class="sub">Early AI projects with an X gold tick · 50–999 followers · posted in the last 14 days</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="export" type="button">Export CSV</button>
+        <button class="btn icon" id="theme" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.75a6.25 6.25 0 010 12.5z" fill="currentColor"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="wrap stats" id="stats" aria-live="polite"></div>
+    <nav class="wrap pagenav" aria-label="Site pages">
+      <a href="./index.html">Web3 Projects</a>
+      <a href="./memecoins.html">Memecoins ($3k–$10k)</a>
+      <a href="./gold-ai.html" aria-current="page">Gold Tick AI Projects</a>
+      <a href="./affiliates.html">Potential Affiliate</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <nav class="cats" id="cats" aria-label="Categories"></nav>
+
+    <section class="filters" aria-label="Filters">
+      <label class="f f-search">
+        <span>Search</span>
+        <input id="q" type="search" placeholder="Name, handle, bio, category or website" autocomplete="off" />
+      </label>
+      <label class="f"><span>Sort</span>
+        <select id="sort"><option value="fasc">Followers, low to high</option><option value="fdesc">Followers, high to low</option><option value="recent">Most recent post</option><option value="name">Name</option></select>
+      </label>
+      <button class="btn ghost" id="reset" type="button">Reset</button>
+    </section>
+
+    <div class="result-line"><span id="count"></span></div>
+
+    <div class="table-wrap">
+      <table class="grid" id="grid">
+        <thead>
+          <tr>
+            <th class="c-rank">#</th>
+            <th>Project</th>
+            <th class="num">Followers</th>
+            
+            <th>Category</th>
+            <th>Website</th>
+            <th>Last post</th>
+            <th class="num" title="Likes on recent posts">Likes</th>
+            <th class="c-copy"><span class="sr">Copy handle</span></th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <ul class="cards" id="cards"></ul>
+    <p class="empty" id="empty" hidden>No projects match these filters.</p>
+  </main>
+
+  <footer class="wrap foot">
+    <span>Data from public X profiles, checked Dec 18, 2026. Fields marked “Not verified” could not be confirmed.</span>
+  </footer>
+
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="d-title" hidden>
+    <div class="d-head">
+      <div>
+        <div class="d-kicker" id="d-kicker"></div>
+        <h2 id="d-title"></h2>
+      </div>
+      <button class="btn icon" id="d-close" type="button" aria-label="Close">
+        <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="1.5"/></svg>
+      </button>
+    </div>
+    <div class="d-body" id="d-body"></div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script type="module" src="/src/sections.js"></script>
+</body>
+</html>

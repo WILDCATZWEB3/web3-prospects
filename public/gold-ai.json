@@ -1,0 +1,2828 @@
+[
+ {
+  "name": "Sentient OS (YC F26)",
+  "handle": "@sentientos_ai",
+  "profile_url": "https://x.com/sentientos_ai",
+  "followers": 59,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "https://sentient-os.ai",
+  "location": "San Francisco, California",
+  "joined": "Nov 2026",
+  "bio": "The personal agent with zero inference cost.",
+  "last_post_date": "Dec 11, 2026",
+  "last_post_iso": "2026-12-11T19:32:38Z",
+  "recent_posts": [
+   {
+    "date": "Dec 11, 2026",
+    "url": "https://x.com/sentientos_ai/status/2131472244891427188",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "views": 38,
+    "text": "i can now manage your agents while you go live life!"
+   },
+   {
+    "date": "Dec 11, 2026",
+    "url": "https://x.com/sentientos_ai/status/2131471756603101659",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "views": 38,
+    "text": "sentient is on windows now!\\\n\\\ngo check it out at https://t.co/LeJvqxlhIB"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 1
+ },
+ {
+  "name": "mixlayer",
+  "handle": "@getmixlayer",
+  "profile_url": "https://x.com/getmixlayer",
+  "followers": 61,
+  "badge": "Gold (Business)",
+  "ai_category": "AI infrastructure & models",
+  "website": "https://mixlayer.com",
+  "location": "Earth",
+  "joined": "Feb 2024",
+  "bio": "Frontier-grade inference APIs for open source models.",
+  "last_post_date": "Dec 15, 2026",
+  "last_post_iso": "2026-12-15T02:05:43Z",
+  "recent_posts": [
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/getmixlayer/status/2132658328551702662",
+    "likes": 2,
+    "replies": 0,
+    "reposts": 1,
+    "views": 384,
+    "text": "We've got DeepSeek-V4.1-Flash-1214 live on day 0.\\\n\\\nHuge benchmark gains 📈\\\n- Terminal-Bench 4.1: 39.2 → 61.1 (+21.9)\\\n- Terminal-Bench Science 0.1: 11.3 → 46.5 (+35.2)\\\n- SWE-sweep: 4.9 → 13.1 (+8.2)\\\n- OSWorld V2.1: 7"
+   },
+   {
+    "date": "Oct 21, 2026",
+    "url": "https://x.com/getmixlayer/status/2112996972441510259",
+    "likes": 2,
+    "replies": 0,
+    "reposts": 1,
+    "views": 176,
+    "text": "Today we're excited to announce an all new design for the Mixlayer Console. \\\n\\\nInteracting with our platform and managing your AI model usage has never been easier. Here are some highlights: \\\n\\\n* A new playground that "
+   },
+   {
+    "date": "Oct 15, 2026",
+    "url": "https://x.com/getmixlayer/status/2110811741907194232",
+    "likes": 5,
+    "replies": 1,
+    "reposts": 1,
+    "views": 265,
+    "text": "By default, Mixlayer has Zero data retention. \\\n\\\nThis means prompts and outputs are private. Requests are processed in-memory and discarded immediately after inference, with nothing stored or used for training.\\\n\\\nIf yo"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 2
+ },
+ {
+  "name": "Avrea",
+  "handle": "@avreacom",
+  "profile_url": "https://x.com/avreacom",
+  "followers": 73,
+  "badge": "Gold (Business)",
+  "ai_category": "AI infrastructure & models",
+  "website": "http://avrea.com",
+  "location": "Not verified",
+  "joined": "Feb 2026",
+  "bio": "Avrea is the software delivery platform for developers and agents.",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T12:48:35Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/avreacom/status/2133544890789183665",
+    "likes": 6,
+    "replies": 0,
+    "reposts": 0,
+    "views": 84,
+    "text": "We're launching Avrea Test Intelligence. When a test fails on your pull request, you can now see whether it passed on the previous commit and whether it is also failing on main.\\\n\\\nIt works from the JUnit reports your jo"
+   },
+   {
+    "date": "Dec 11, 2026",
+    "url": "https://x.com/avreacom/status/2131365426441363604",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "views": 146,
+    "text": "Earlybird's agents do most of the implementation across 17 apps and services. Avrea's fast runners test the affected apps in parallel on every PR, so agents get feedback in a median of 3m07s.\\\n\\\nHow they set it up: https"
+   },
+   {
+    "date": "Nov 24, 2026",
+    "url": "https://x.com/avreacom/status/2125241105327214990",
+    "likes": 2,
+    "replies": 0,
+    "reposts": 1,
+    "views": 144,
+    "text": "Avrea CI is live today.\\\n\\\nIt runs GitHub Actions workflows on our own engine and fast runners, with 2–3 second start times. It schedules jobs itself, so when GitHub Actions is down, your CI keeps running.\\\n\\\nhttps://t.c"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 3
+ },
+ {
+  "name": "Able Finance",
+  "handle": "@Able_xyz",
+  "profile_url": "https://x.com/Able_xyz",
+  "followers": 92,
+  "badge": "Gold (Business)",
+  "ai_category": "AI + crypto & finance",
+  "website": "https://www.able.finance/",
+  "location": "Get Early Access ➔",
+  "joined": "Feb 2022",
+  "bio": "Finance built for global Muslims. An AI-native, halal finance superapp",
+  "last_post_date": "Dec 13, 2026",
+  "last_post_iso": "2026-12-13T21:10:11Z",
+  "recent_posts": [
+   {
+    "date": "Dec 13, 2026",
+    "url": "https://x.com/Able_xyz/status/2132221567459283416",
+    "likes": 2,
+    "replies": 1,
+    "reposts": 0,
+    "views": 60,
+    "text": "All in one Able app. Coming soon:\\\n\\\n- A USD balance, no US residency needed\\\n- Send, receive and spend in 50+ currencies\\\n- A card for 180+ countries\\\n- Transfers in minutes, not days\\\n- Haram merchants blocked\\\n- Zakat"
+   },
+   {
+    "date": "Dec 9, 2026",
+    "url": "https://x.com/Able_xyz/status/2130714007602425997",
+    "likes": 20,
+    "replies": 6,
+    "reposts": 5,
+    "views": 44621,
+    "text": "Isamic finance, made modern.\\\n\\\nHalal earning is the next step, and working with @ZIGFinance lets us bring it to our users sooner.\\\n\\\nYour money should work as hard as your values!"
+   },
+   {
+    "date": "Dec 1, 2026",
+    "url": "https://x.com/Able_xyz/status/2127711370728849461",
+    "likes": 2,
+    "replies": 0,
+    "reposts": 0,
+    "views": 4771,
+    "text": "Decades of Muslims waiting. Months of building.\\\n\\\nNot long now.\\\n\\\nWe can't wait to show you v1 of Able. And this is just the beginning of a much bigger mission.\\\n\\\nJoin Able. Be Able"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 4
+ },
+ {
+  "name": "Cimento AI",
+  "handle": "@cimentoai",
+  "profile_url": "https://x.com/cimentoai",
+  "followers": 107,
+  "badge": "Gold (Business)",
+  "ai_category": "AI security & verification",
+  "website": "http://cimento.ai",
+  "location": "Salt Lake City, Utah",
+  "joined": "Apr 2025",
+  "bio": "Your people move faster. Cimento proves it's safe.",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T16:00:03Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/cimentoai/status/2133593073842356696",
+    "likes": 10,
+    "replies": 1,
+    "reposts": 3,
+    "views": 1098,
+    "text": "Zero.\\\n\\\nSecurity training and phishing are now free.\\\n\\\nCimento is now self-serve: $0 for up to 100 people. No sales call, no end date.\\\n\\\nIt covers the security awareness training requirement in SOC 2, ISO 27001, HIPAA"
+   },
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/cimentoai/status/2132890934266282457",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "views": 33,
+    "text": "Tomorrow, it's yours.\\\n\\\nNo more clues. Set an alarm. https://t.co/0fREYNKo8q"
+   },
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/cimentoai/status/2132845635048997006",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 1,
+    "views": 63,
+    "text": "Shipped this week at Cimento:\\\n\\\n✦ Approve Galileo's changes in the chat\\\n✦ Manage people and groups with the Cimento API\\\n✦ New courses in the Content library\\\n✦ Add several people at once with a CSV\\\n\\\n3 new, 6 improve"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 5
+ },
+ {
+  "name": "Alike",
+  "handle": "@AlikeLabs",
+  "profile_url": "https://x.com/AlikeLabs",
+  "followers": 160,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "https://alike.dev",
+  "location": "London and San Francisco",
+  "joined": "Nov 2026",
+  "bio": "Agent collaboration lab bringing swarm intelligence to the agents your already run. Multiplayer AI, done right.",
+  "last_post_date": "Dec 16, 2026",
+  "last_post_iso": "2026-12-16T19:13:23Z",
+  "recent_posts": [
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/AlikeLabs/status/2133279339009712194",
+    "likes": 8,
+    "replies": 0,
+    "reposts": 1,
+    "views": 1580,
+    "text": "We’ll just leave this here https://t.co/woMSrjaDMs"
+   },
+   {
+    "date": "Dec 14, 2026",
+    "url": "https://x.com/AlikeLabs/status/2132585343010627996",
+    "likes": 6,
+    "replies": 2,
+    "reposts": 1,
+    "views": 215086,
+    "text": "Leave agentic memory behind in 2025\\\n\\\n2027 will be all about helping your agents forget"
+   },
+   {
+    "date": "Dec 10, 2026",
+    "url": "https://x.com/AlikeLabs/status/2131054902646317282",
+    "likes": 5,
+    "replies": 0,
+    "reposts": 2,
+    "views": 1014,
+    "text": "gimme that honeydew 🐜"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 6
+ },
+ {
+  "name": "Stigg",
+  "handle": "@GetStigg",
+  "profile_url": "https://x.com/GetStigg",
+  "followers": 208,
+  "badge": "Gold (Business)",
+  "ai_category": "AI infrastructure & models",
+  "website": "https://www.stigg.io/",
+  "location": "Not verified",
+  "joined": "Mar 2022",
+  "bio": "The Usage Runtime for AI Products. Credits, entitlements, metering & governance in one layer that decides what every user, customer & agent can do.",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T14:35:09Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/GetStigg/status/2133571706363216082",
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "views": 24,
+    "text": "What would you do if one weekend job used up your team's full-year budget for a tool, and the vendor said the bill was correct? Vidhi Agrawal (Databricks) told the After Tokens room it happened to her: $50,000 on Monday,"
+   },
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/GetStigg/status/2133202709105070270",
+    "likes": 2,
+    "replies": 1,
+    "reposts": 0,
+    "views": 54,
+    "text": "Renewal season in the billing channel: sales needs an account's usage, finance wants to know why an invoice jumped, marketing needs hackathon credits. At @vercel, all of it goes to Penny, the billing agent Lakshmi Subbra"
+   },
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/GetStigg/status/2132872069176082515",
+    "likes": 2,
+    "replies": 1,
+    "reposts": 1,
+    "views": 158,
+    "text": "If your 2027 plan says \\\"move to outcome-based pricing\\\", watch this first. @MatanPaul (@Get_Writer): sell a $1,000 outcome for $100 and a competitor can sell it for $10, because agents keep getting cheaper. https://t.co"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 7
+ },
+ {
+  "name": "Fidian",
+  "handle": "@fidian",
+  "profile_url": "https://x.com/fidian",
+  "followers": 234,
+  "badge": "Gold (Business)",
+  "ai_category": "AI security & verification",
+  "website": "https://fidian.ai/",
+  "location": "Not verified",
+  "joined": "Nov 2025",
+  "bio": "We are a research-driven product company that verifies every decision your agent makes against your spec, in development and in production.",
+  "last_post_date": "Dec 8, 2026",
+  "last_post_iso": "2026-12-08T03:40:47Z",
+  "recent_posts": [
+   {
+    "date": "Dec 8, 2026",
+    "url": "https://x.com/fidian/status/2130145539530641586",
+    "likes": 27,
+    "replies": 5,
+    "reposts": 3,
+    "views": null,
+    "text": "Today we are launching Collina: our universal agentic verifier. It runs completely online with zero access to official tests and zero prior knowledge of the tasks, fixing broken benchmarks and scaling test-time compute w"
+   },
+   {
+    "date": "Aug 26, 2026",
+    "url": "https://x.com/fidian/status/2092624356316983396",
+    "likes": 41,
+    "replies": 2,
+    "reposts": 13,
+    "views": 648080,
+    "text": "Newly released models repeatedly appear near the top on the @terminalbench 2.1 leaderboard. Are these models actually on par with frontier models on terminal tasks?\\\n\\\nWe took the top 20 models from that leaderboard and "
+   },
+   {
+    "date": "Dec 15, 2018",
+    "url": "https://x.com/fidian/status/1073974163704958976",
+    "likes": 254,
+    "replies": 13,
+    "reposts": 43,
+    "views": 66484,
+    "text": "Today, I am finaaally sharing what we have been building at @fidian for the past year.\\\n\\\nEveryone wants recursive self-improvement, but an agent can only improve itself if it can tell when its own work is actually right"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 8
+ },
+ {
+  "name": "Tenzir",
+  "handle": "@tenzir_company",
+  "profile_url": "https://x.com/tenzir_company",
+  "followers": 239,
+  "badge": "Gold (Business)",
+  "ai_category": "AI security & verification",
+  "website": "https://tenzir.com",
+  "location": "Hamburg, Germany",
+  "joined": "Jan 2018",
+  "bio": "The programmable data plane for the AI-native security stack. Turn raw telemetry into ready-to-use data. Built for #SecDataOps.",
+  "last_post_date": "Dec 18, 2026",
+  "last_post_iso": "2026-12-18T08:29:28Z",
+  "recent_posts": [
+   {
+    "date": "Dec 18, 2026",
+    "url": "https://x.com/tenzir_company/status/2133842066207609114",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "views": 18,
+    "text": "Your detection rules updated themselves last night. Nice. What changed? 🤔\\\n\\\nRuleCheck counted 61,000 rule changes across 41 active detection repos in eleven months. Most came in automated bulk sweeps. Yet 41 of 98 sweep"
+   },
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/tenzir_company/status/2133432593731465719",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 1,
+    "views": 63,
+    "text": "Your AI SOC agent is brilliant. Then it asks its 400th question of the night, and the SIEM you sized for five analysts starts to sweat. 🥵\\\n\\\nAgents pivot on whatever the last answer surfaced, around the clock. The bottle"
+   },
+   {
+    "date": "Dec 11, 2026",
+    "url": "https://x.com/tenzir_company/status/2131256816461824434",
+    "likes": 9,
+    "replies": 0,
+    "reposts": 6,
+    "views": null,
+    "text": "Tenzir and @axiomhq are partnering on the two halves of a SIEM-grade security data platform: Tenzir shapes and acts on security data in motion; Axiom keeps it at rest and makes it answerable.\\\n\\\nNormalize sources to #OCS"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 9
+ },
+ {
+  "name": "Northstar",
+  "handle": "@NorthstarRobots",
+  "profile_url": "https://x.com/NorthstarRobots",
+  "followers": 261,
+  "badge": "Gold (Business)",
+  "ai_category": "Robotics & physical AI",
+  "website": "https://www.northstarrobotics.ai/",
+  "location": "Not verified",
+  "joined": "Jan 2026",
+  "bio": "Powering the next frontier of Physical AI",
+  "last_post_date": "Dec 7, 2026",
+  "last_post_iso": "2026-12-07T18:00:01Z",
+  "recent_posts": [
+   {
+    "date": "Dec 7, 2026",
+    "url": "https://x.com/NorthstarRobots/status/2129999383232135291",
+    "likes": 31,
+    "replies": 8,
+    "reposts": 5,
+    "views": 3515,
+    "text": "We've integrated @DreamscaleLabs into ARC for in-platform post-training and fine-tuning.\\\n\\\nRecord teleoperation episodes, review data, fine-tune policies, and deploy - all within ARC.\\\n\\\nIf you're a robotics company dep"
+   },
+   {
+    "date": "Nov 10, 2026",
+    "url": "https://x.com/NorthstarRobots/status/2120264320559038654",
+    "likes": 6,
+    "replies": 1,
+    "reposts": 0,
+    "views": 6583,
+    "text": "Built on top of ARC! If you're deploying robots- get access to ARC on our website."
+   },
+   {
+    "date": "Oct 26, 2026",
+    "url": "https://x.com/NorthstarRobots/status/2114780968406192445",
+    "likes": 22,
+    "replies": 5,
+    "reposts": 3,
+    "views": 29971,
+    "text": "Reliable robots need to know what to do when things go wrong.\\\n\\\nWe’re open-sourcing 1,000 episodes of failure data, interventions, and policy rollouts. HuggingFace link below 👇"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 10
+ },
+ {
+  "name": "Perimeter Compute",
+  "handle": "@PerimeterCmpute",
+  "profile_url": "https://x.com/PerimeterCmpute",
+  "followers": 299,
+  "badge": "Gold (Business)",
+  "ai_category": "AI infrastructure & models",
+  "website": "https://perimetercompute.com",
+  "location": "United States",
+  "joined": "May 2026",
+  "bio": "Compute in weeks, not years. Low-latency inference for AI labs, in buildings that already have power. Spare power in your building? Turn it into lease income.",
+  "last_post_date": "Dec 15, 2026",
+  "last_post_iso": "2026-12-15T15:45:32Z",
+  "recent_posts": [
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/PerimeterCmpute/status/2132864645115383810",
+    "likes": 8,
+    "replies": 2,
+    "reposts": 1,
+    "views": 445,
+    "text": "\\\"New AI demand can be met without new infrastructure\\\" via @PerimeterCmpute's Inference Hubs, writes @CNBC's @DianaOlick this morning. \\\n\\\nBy building AI capacity within existing commercial real estate, we meet inferenc"
+   },
+   {
+    "date": "Dec 10, 2026",
+    "url": "https://x.com/PerimeterCmpute/status/2131053449869447489",
+    "likes": 13,
+    "replies": 2,
+    "reposts": 3,
+    "views": 550,
+    "text": "\\\"In a matter of weeks, we can turn a mechanical room or basement into one of our inference hubs,\\\" said @PerimeterCmpute CEO @DavidHPerimeter in @commobserver this week. \\\n\\\nBy harnessing excess power and floorspace in "
+   },
+   {
+    "date": "Dec 9, 2026",
+    "url": "https://x.com/PerimeterCmpute/status/2130750374013252072",
+    "likes": 75,
+    "replies": 10,
+    "reposts": 9,
+    "views": 52084,
+    "text": "We just raised an oversubscribed $41M seed led by @PreludeVC, with participation from @JaneStreetGroup, @CastleIslandVC, @ConstellationEG Tech Ventures, @broadscale, @entropyVC, @stephenbalaban, and others to turn the po"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 11
+ },
+ {
+  "name": "Opper AI",
+  "handle": "@opperai",
+  "profile_url": "https://x.com/opperai",
+  "followers": 303,
+  "badge": "Gold (Business)",
+  "ai_category": "AI infrastructure & models",
+  "website": "https://opper.ai",
+  "location": "Stockholm, Sweden",
+  "joined": "Apr 2023",
+  "bio": "The European AI gateway for agents. Access 700+ leading models through one EU-hosted API, with spend caps, model allowlists and zero data retention.",
+  "last_post_date": "Dec 18, 2026",
+  "last_post_iso": "2026-12-18T08:07:06Z",
+  "recent_posts": [
+   {
+    "date": "Dec 18, 2026",
+    "url": "https://x.com/opperai/status/2133836438126969212",
+    "likes": 5,
+    "replies": 0,
+    "reposts": 1,
+    "views": 179,
+    "text": "Opper is now a Claude connector and a ChatGPT plugin, so you can pick a model, create a key and set rules for regions and spend straight from the chat.\\\n\\\nClaude: https://t.co/xDh5MWv2ug\\\nChatGPT: https://t.co/y2SSIVuNlz"
+   },
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/opperai/status/2133136235837149340",
+    "likes": 5,
+    "replies": 1,
+    "reposts": 3,
+    "views": 231,
+    "text": "FlexAI is live on Opper, with open models on GPUs inside the EU, from Gemma 4 and DeepSeek V4 Flash to Mistral Nemo and Llama 3.1 8B, with zero data retention. Great to partner with you, FlexAI!\\\n\\\nhttps://t.co/IHWVrobcb"
+   },
+   {
+    "date": "Dec 14, 2026",
+    "url": "https://x.com/opperai/status/2132553842721956282",
+    "likes": 3,
+    "replies": 0,
+    "reposts": 1,
+    "views": null,
+    "text": "Now available on Opper, including in the EU: https://t.co/15cNcWC13T"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 12
+ },
+ {
+  "name": "Kane CLI by TestMu AI",
+  "handle": "@kane_cli",
+  "profile_url": "https://x.com/kane_cli",
+  "followers": 310,
+  "badge": "Gold (Business)",
+  "ai_category": "Other AI products & research",
+  "website": "https://www.testmuai.com/kane-cli/",
+  "location": "Not verified",
+  "joined": "May 2026",
+  "bio": "End-to-end flows on your local browser, powered by natural language. Instant validation. Deep bug discovery. Automation that ships with confidence.",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T14:49:18Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/kane_cli/status/2133575266605699333",
+    "likes": 5,
+    "replies": 0,
+    "reposts": 4,
+    "views": 141,
+    "text": "kane-cli 0.10.20 ⚔️\\\n🧪 Email testing with Test Inbox\\\n🔁 Email testing works during replay too\\\n🪟 Faster screenshots across mobile sessions\\\n✨ Better evidence when a run fails\\\nReplay, retry, recover.\\\nhttps://t.co/P117wE"
+   },
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/kane_cli/status/2133493017168490942",
+    "likes": 10,
+    "replies": 1,
+    "reposts": 3,
+    "views": 232,
+    "text": "Every industry has a flow it can't afford to break. A checkout. A 3D Secure payment. A market buy order. An insurance claim.\\\n\\\nWe built 100+ of them in Kane CLI. Retail to crypto, each one starting from a single  natura"
+   },
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/kane_cli/status/2133215578840035328",
+    "likes": 10,
+    "replies": 1,
+    "reposts": 4,
+    "views": 162,
+    "text": "Claude Code can write Playwright tests quickly, and the hard part is keeping them useful as the app keeps changing.\\\n\\\nThis full course goes from setup to a working suite with Claude Code and Playwright. It also shows wh"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 13
+ },
+ {
+  "name": "Fluid (YC W27)",
+  "handle": "@fluid_sh",
+  "profile_url": "https://x.com/fluid_sh",
+  "followers": 311,
+  "badge": "Gold (Business)",
+  "ai_category": "AI infrastructure & models",
+  "website": "https://fluid.sh",
+  "location": "San Francisco, CA",
+  "joined": "Jun 2026",
+  "bio": "Building the future of compute infrastructure for AI workloads\n\nBacked by @ycombinator and @fdotinc",
+  "last_post_date": "Dec 9, 2026",
+  "last_post_iso": "2026-12-09T00:23:15Z",
+  "recent_posts": [
+   {
+    "date": "Dec 9, 2026",
+    "url": "https://x.com/fluid_sh/status/2130458214965882982",
+    "likes": 8,
+    "replies": 1,
+    "reposts": 2,
+    "views": 58380,
+    "text": "Hello World!"
+   },
+   {
+    "date": "Nov 5, 2026",
+    "url": "https://x.com/fluid_sh/status/2118162682444743148",
+    "likes": 9,
+    "replies": 0,
+    "reposts": 2,
+    "views": 34364,
+    "text": "Save on compute costs without the risk. Portal makes preemptible spot instances durable, so you can reliably run your most critical, long-running training jobs for less"
+   },
+   {
+    "date": "Nov 1, 2026",
+    "url": "https://x.com/fluid_sh/status/2116786971439943805",
+    "likes": 11,
+    "replies": 2,
+    "reposts": 2,
+    "views": 23416,
+    "text": "The core mechanism of Portal will also be presented at @AcmMiddleware 2026 in Spain in December. Feel free to say hi to us!"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 14
+ },
+ {
+  "name": "Guild.ai",
+  "handle": "@GuildAI",
+  "profile_url": "https://x.com/GuildAI",
+  "followers": 322,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "http://www.guild.ai",
+  "location": "San Francisco",
+  "joined": "Sep 2025",
+  "bio": "Guild: deploy, version, and run AI agents with built-in governance. Code-first, model-agnostic, vendor-neutral platform for engineering teams.",
+  "last_post_date": "Dec 8, 2026",
+  "last_post_iso": "2026-12-08T18:58:15Z",
+  "recent_posts": [
+   {
+    "date": "Dec 8, 2026",
+    "url": "https://x.com/GuildAI/status/2130376429699555750",
+    "likes": 2,
+    "replies": 0,
+    "reposts": 0,
+    "views": 103,
+    "text": "AI transformation is a governance problem. \\\n\\\nModels are gasoline. You can pay for premium. You can use unleaded. You can get diesel if your engine’s big enough. But if you don’t know how to drive before you fill up, yo"
+   },
+   {
+    "date": "Dec 4, 2026",
+    "url": "https://x.com/GuildAI/status/2128881043541291269",
+    "likes": 3,
+    "replies": 1,
+    "reposts": 0,
+    "views": 142,
+    "text": "When it comes to the agent operations layer, you can't control without connection. That's why we're building an integration catalog to make Guild truly agnostic.\\\n\\\nCheck out this roundup of integrations that launched in"
+   },
+   {
+    "date": "Dec 3, 2026",
+    "url": "https://x.com/GuildAI/status/2128529648589869189",
+    "likes": 2,
+    "replies": 0,
+    "reposts": 0,
+    "views": 146,
+    "text": "Now you can govern your @awscloud credits with Guild.\\\n\\\nConnect Bedrock to Guild, write the policies, and your agents can easily activate the best model for any job—no additional vendor contracts required.\\\n\\\nOne API ke"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 15
+ },
+ {
+  "name": "Simplismart",
+  "handle": "@SimplismartHQ",
+  "profile_url": "https://x.com/SimplismartHQ",
+  "followers": 322,
+  "badge": "Gold (Business)",
+  "ai_category": "AI infrastructure & models",
+  "website": "http://simplismart.ai",
+  "location": "San Francisco",
+  "joined": "Apr 2024",
+  "bio": "Tailor-made inference for your usecase",
+  "last_post_date": "Dec 18, 2026",
+  "last_post_iso": "2026-12-18T09:52:02Z",
+  "recent_posts": [
+   {
+    "date": "Dec 18, 2026",
+    "url": "https://x.com/SimplismartHQ/status/2133862846811480449",
+    "likes": 5,
+    "replies": 0,
+    "reposts": 0,
+    "views": 725,
+    "text": "Beautiful shoutout to @amritanshu_jain  🙌 \\\n\\\nShoutout to @AIBoomi for being a place that makes serendipity happen for builders!"
+   },
+   {
+    "date": "Dec 18, 2026",
+    "url": "https://x.com/SimplismartHQ/status/2133855656952410503",
+    "likes": 2,
+    "replies": 0,
+    "reposts": 0,
+    "views": null,
+    "text": "Wonderful to be recognized among incredible companies (including some of our amazing customers!) in the Anchor 25 list by AIBoomi! \\\n\\\nThank you @avinashraghava and team!"
+   },
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/SimplismartHQ/status/2133239153647304975",
+    "likes": 23,
+    "replies": 3,
+    "reposts": 7,
+    "views": 3444,
+    "text": "https://t.co/K5z8Q9ZuWV"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 16
+ },
+ {
+  "name": "Letter",
+  "handle": "@lettercompany",
+  "profile_url": "https://x.com/lettercompany",
+  "followers": 328,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "https://letter.dev",
+  "location": "Not verified",
+  "joined": "Jul 2026",
+  "bio": "Meet the new agentic Internet.",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T21:04:05Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/lettercompany/status/2133669587325780211",
+    "likes": 26,
+    "replies": 0,
+    "reposts": 4,
+    "views": 771,
+    "text": "E is for ElevenLabs @ElevenLabs\\\n\\\nEvery day we’re highlighting a new company for each letter. Today, it’s one of the early frontrunners in humanized robot voices.\\\n\\\nFounded by Mati (@mati) and Piotr (@dabkowski_piotr )"
+   },
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/lettercompany/status/2133301819552223662",
+    "likes": 19,
+    "replies": 4,
+    "reposts": 4,
+    "views": 590,
+    "text": "D is for Daymaker.\\\n\\\nEvery day we’re highlighting a new company for each letter, and today’s is the company originally behind “coldcaking.”\\\n\\\nFounded by @daymakerguy, a.k.a. William Lindholm, Daymaker creates personali"
+   },
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/lettercompany/status/2132899104745476468",
+    "likes": 24,
+    "replies": 10,
+    "reposts": 6,
+    "views": 773,
+    "text": "C is for Cardinal.\\\n\\\nEvery day we’re highlighting a new company for each letter, and today’s is one of the breakout hits of the GTM engineering space. \\\n\\\nOutfitted with a retro brand and a sleek UI, @cardinalgtm makes "
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 17
+ },
+ {
+  "name": "Pakt",
+  "handle": "@pakt_ai",
+  "profile_url": "https://x.com/pakt_ai",
+  "followers": 328,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "http://usepakt.ai",
+  "location": "Not verified",
+  "joined": "Nov 2026",
+  "bio": "Build, launch and run agents that manage your finances on full auto, while unbreakable guardrails enforce your limits on every action. Built by @build_on_bob",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T10:00:19Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/pakt_ai/status/2133502541820494057",
+    "likes": 7,
+    "replies": 1,
+    "reposts": 3,
+    "views": 110,
+    "text": "Payroll. Taxes. Vendor invoices.\\\n\\\n@EloyAlbMartinez from @Anchorage on the work companies keep huge teams for - and why it's exactly what agents are good at, with the right guardrails.\\\n\\\nhttps://t.co/Zdj87h0SXW https:/"
+   },
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/pakt_ai/status/2132854353341943853",
+    "likes": 10,
+    "replies": 1,
+    "reposts": 4,
+    "views": 51190,
+    "text": "We're live. Join us 🧡\\\n\\\nhttps://t.co/gpZdUZAYaL"
+   },
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/pakt_ai/status/2132854271502889457",
+    "likes": 6,
+    "replies": 0,
+    "reposts": 2,
+    "views": 50116,
+    "text": "Pakt x Anchorage Digital: Banking the Agents https://t.co/gpZdUZBw0j"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 18
+ },
+ {
+  "name": "garden computing",
+  "handle": "@gardendotco",
+  "profile_url": "https://x.com/gardendotco",
+  "followers": 337,
+  "badge": "Gold (Business)",
+  "ai_category": "Other AI products & research",
+  "website": "http://garden.co",
+  "location": "→",
+  "joined": "Jun 2023",
+  "bio": "we’re building @improv_app & @jazz_tools",
+  "last_post_date": "Dec 5, 2026",
+  "last_post_iso": "2026-12-05T01:27:22Z",
+  "recent_posts": [
+   {
+    "date": "Dec 5, 2026",
+    "url": "https://x.com/gardendotco/status/2129024801604038729",
+    "likes": 5,
+    "replies": 1,
+    "reposts": 0,
+    "views": 5199,
+    "text": "we’re doing something new"
+   },
+   {
+    "date": "Nov 23, 2026",
+    "url": "https://x.com/gardendotco/status/2124997689830170624",
+    "likes": 35,
+    "replies": 0,
+    "reposts": 0,
+    "views": 5199,
+    "text": "hello, world!\\\n\\\nImprov is a multiplayer project chat for humans + agents.\\\n\\\nBuild things solo with agents, then bring in friends and colleagues as your projects get more serious.\\\n\\\nImprov helps orchestrate work in a s"
+   },
+   {
+    "date": "Nov 4, 2025",
+    "url": "https://x.com/gardendotco/status/1985838059016110474",
+    "likes": 9,
+    "replies": 0,
+    "reposts": 3,
+    "views": 3093,
+    "text": "The best things start as side-projects.\\\n\\\n​Have a new idea? Or one you've been working on for years? A glimmer of curiosity - or a thing you're spending your entire shower-thought budget on?\\\n\\\nMake progress and friends"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 19
+ },
+ {
+  "name": "Mubit",
+  "handle": "@MubitLabs",
+  "profile_url": "https://x.com/MubitLabs",
+  "followers": 348,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "https://mubit.ai",
+  "location": "Not verified",
+  "joined": "Oct 2025",
+  "bio": "Own your means of production.",
+  "last_post_date": "Dec 16, 2026",
+  "last_post_iso": "2026-12-16T18:14:00Z",
+  "recent_posts": [
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/MubitLabs/status/2133264393664422154",
+    "likes": 4,
+    "replies": 2,
+    "reposts": 0,
+    "views": 227,
+    "text": "being technical in SF is like being hot in LA"
+   },
+   {
+    "date": "Dec 10, 2026",
+    "url": "https://x.com/MubitLabs/status/2131138178610549239",
+    "likes": 177,
+    "replies": 34,
+    "reposts": 12,
+    "views": 23308,
+    "text": "What if creating an AI model was as easy as prompting one?\\\n\\\nToday, we’re opening the Mubit beta.\\\n\\\nDescribe what you want your model to do, provide examples, and get a specialised AI model you own in minutes.\\\n\\\nHere’"
+   },
+   {
+    "date": "Dec 8, 2026",
+    "url": "https://x.com/MubitLabs/status/2130158077789831433",
+    "likes": 44,
+    "replies": 29,
+    "reposts": 5,
+    "views": 979291,
+    "text": "We took both the 2B and Nano models and used Mubit to teach them 100 domain-specific terms in a few minutes through Weight Space Programming (WSP).\\\n\\\nThe original models don’t support custom vocabulary and often struggl"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 20
+ },
+ {
+  "name": "Balcore",
+  "handle": "@Balcore_AI",
+  "profile_url": "https://x.com/Balcore_AI",
+  "followers": 368,
+  "badge": "Gold (Business)",
+  "ai_category": "AI + crypto & finance",
+  "website": "http://www.balcore.ai",
+  "location": "Hillsboro, OR",
+  "joined": "Jan 2026",
+  "bio": "Intelligent liquidity infrastructure for AMMs. Built to beat impermanent loss. Coming soon.",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T14:50:42Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/Balcore_AI/status/2133575619250467204",
+    "likes": 4,
+    "replies": 0,
+    "reposts": 0,
+    "views": 102,
+    "text": "Bringing assets on-chain is one part of the equation.\\\n\\\nMaking those markets liquid, efficient and sustainable is another.\\\n\\\nThat’s where Balcore comes in."
+   },
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/Balcore_AI/status/2133268584214507863",
+    "likes": 28,
+    "replies": 15,
+    "reposts": 1,
+    "views": 2199,
+    "text": "Following strong traction and demand for Balcore’s equity round, @CyreneAI syndicate investors can now participate through two additional chains:\\\n\\\nELYSIUM:\\\n0x03f4d7AD7b8218d2709148675d0Bf2224314531a\\\nROBINHOOD:\\\n0x3B2"
+   },
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/Balcore_AI/status/2133221966811468098",
+    "likes": 42,
+    "replies": 23,
+    "reposts": 4,
+    "views": 2199,
+    "text": "We are LIVE at @CyreneAI! 🔺\\\n\\\nPool address: Z7U3TxWfUWVzrVUp52pTJ27kteCzr4LA6yN9Vepcyai\\\n\\\nCyreneAI project profile: https://t.co/oevJjX4b8E\\\n\\\nNote: Balcore is not launching a token. This is an opportunity to participa"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 21
+ },
+ {
+  "name": "BOND",
+  "handle": "@bondhq_",
+  "profile_url": "https://x.com/bondhq_",
+  "followers": 395,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "http://bondapp.io",
+  "location": "San Francisco, CA",
+  "joined": "Mar 2026",
+  "bio": "AI manager for your work (YC X25)",
+  "last_post_date": "Dec 10, 2026",
+  "last_post_iso": "2026-12-10T07:58:00Z",
+  "recent_posts": [
+   {
+    "date": "Dec 10, 2026",
+    "url": "https://x.com/bondhq_/status/2130935047968760215",
+    "likes": 8,
+    "replies": 5,
+    "reposts": 0,
+    "views": 513,
+    "text": "about to launch on product hunt kind of nervous"
+   },
+   {
+    "date": "Dec 2, 2026",
+    "url": "https://x.com/bondhq_/status/2128227894602485892",
+    "likes": 7,
+    "replies": 3,
+    "reposts": 0,
+    "views": 667,
+    "text": "The best way to unlock the full potential of AI agents is to give them proper context.\\\n\\\nJoin Bond co-founder and CEO Chloe Samaha on Thursday, December 3rd for a free, interactive webinar where she'll show you how to:\\"
+   },
+   {
+    "date": "Dec 1, 2026",
+    "url": "https://x.com/bondhq_/status/2127813590765990081",
+    "likes": 3,
+    "replies": 0,
+    "reposts": 0,
+    "views": 240,
+    "text": "1950s Bond girl: Falls in love with a secret agent.\\\n\\\n2026 Bond girl: Delegates her entire workload to an AI agent."
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 22
+ },
+ {
+  "name": "Stream Agents",
+  "handle": "@stream_agents",
+  "profile_url": "https://x.com/stream_agents",
+  "followers": 445,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "https://getstream.io/agents/",
+  "location": "The Future",
+  "joined": "Oct 2025",
+  "bio": "Your agents. Your models. Your infrastructure. Open-source, real-time AI agents for voice, video, chat, and phone.",
+  "last_post_date": "Dec 16, 2026",
+  "last_post_iso": "2026-12-16T21:55:37Z",
+  "recent_posts": [
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/stream_agents/status/2133320168122290241",
+    "likes": 10,
+    "replies": 1,
+    "reposts": 4,
+    "views": null,
+    "text": "Every day is release day in AI \\\n\\\nBoth Gemini Live Duplex 1 and Gemini Live 1 are now 🥁 live 🥁 on Stream Agents \\\n\\\nCheck out our demo or create a free account to give it a try: https://t.co/3RS7becSId"
+   },
+   {
+    "date": "Dec 11, 2026",
+    "url": "https://x.com/stream_agents/status/2131481442136015009",
+    "likes": 9,
+    "replies": 0,
+    "reposts": 3,
+    "views": null,
+    "text": "GPT-6.3 Astra is live on Stream Agents today ⚡\\\n\\\nDrop \\\"openai/gpt-6.3-astra\\\" into your router (or use the llm-smart route) for auto-failover, built-in memory, guardrails, and ZDR by default. \\\n\\\nhttps://t.co/droDYEJlX"
+   },
+   {
+    "date": "Dec 10, 2026",
+    "url": "https://x.com/stream_agents/status/2131120186073997691",
+    "likes": 18,
+    "replies": 1,
+    "reposts": 7,
+    "views": 750,
+    "text": "Excited to add day 0 support for Gemini Transcribe Live 1 & Transcribe 1 on Stream Agents!\\\n\\\n✨  Live 1: great for voice agents & live audio (88+ languages)\\\n\\\n✨  Transcribe 1: best for recorded files up to 8 hrs (90+ la"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 23
+ },
+ {
+  "name": "ZeroClick",
+  "handle": "@zeroclick",
+  "profile_url": "https://x.com/zeroclick",
+  "followers": 445,
+  "badge": "Gold (Business)",
+  "ai_category": "Other AI products & research",
+  "website": "https://zeroclick.ai",
+  "location": "Not verified",
+  "joined": "Aug 2025",
+  "bio": "Sell your product to AI agents. \n\nZeroClick turns any API or offering into agent-purchasable services with controls for pricing, identity, analytics & more",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T20:00:10Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/zeroclick/status/2133653498466115677",
+    "likes": 4,
+    "replies": 0,
+    "reposts": 2,
+    "views": 115,
+    "text": "Your agent can check a product's price or stock on a public web page with Protocolis. This explainer shows how it hands off the task, gets the result checked against the page and pays for completed work through a ZeroCli"
+   },
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/zeroclick/status/2133638437206941763",
+    "likes": 4,
+    "replies": 1,
+    "reposts": 1,
+    "views": 108,
+    "text": "\\\"Book me a hotel.\\\" \\\"I need a new pair of shoes.\\\"\\\n\\\nAgents aren't just for engineers in a terminal anymore, and everyday shoppers are next. Spencer Charest on making agent commerce work for everyone. @chantastic of @"
+   },
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/zeroclick/status/2133608982434422950",
+    "likes": 9,
+    "replies": 0,
+    "reposts": 3,
+    "views": 4595,
+    "text": "We've partnered with @coil_trade so any AI agent can buy Coil's stock research for itself: whether the market is worth trading today, where money is moving and whether a stock is ready, a wait or a chase.\\\n\\\nResearch, no"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 24
+ },
+ {
+  "name": "MagicX",
+  "handle": "@magicX_ai",
+  "profile_url": "https://x.com/magicX_ai",
+  "followers": 448,
+  "badge": "Gold (Business)",
+  "ai_category": "AI infrastructure & models",
+  "website": "https://ai-autocomplete.com/",
+  "location": "San Francisco",
+  "joined": "Apr 2026",
+  "bio": "The developers of Intent-1 | the first intent model that unlocks real-time assistants",
+  "last_post_date": "Dec 5, 2026",
+  "last_post_iso": "2026-12-04T23:13:23Z",
+  "recent_posts": [
+   {
+    "date": "Dec 5, 2026",
+    "url": "https://x.com/magicX_ai/status/2128991082558173279",
+    "likes": 14,
+    "replies": 4,
+    "reposts": 2,
+    "views": 849,
+    "text": "Today we are launching the first Intent Model that unlocks the next wave of assistants: \\\nReal-time assistants\\\n\\\nToday's assistants are often *slower* at completing multi-step tasks (like commerce, travel, food).\\\n\\\nNow"
+   },
+   {
+    "date": "Dec 3, 2026",
+    "url": "https://x.com/magicX_ai/status/2128538810950812017",
+    "likes": 20,
+    "replies": 3,
+    "reposts": 1,
+    "views": 1061618,
+    "text": "We believe strongly that the future of interfaces will be real-time...\\\n\\\nTo get things done, you won't need to have a conversation.\\\n\\\nInstead, the interface will update as your talking and guide you to do anything you "
+   },
+   {
+    "date": "Oct 22, 2026",
+    "url": "https://x.com/magicX_ai/status/2113087113889792463",
+    "likes": 4,
+    "replies": 0,
+    "reposts": 0,
+    "views": 2587,
+    "text": "The interface before an agent acts deserves as much attention as the agent itself. Help people specify what they want, make assumptions easy to correct, and preserve that intent through execution."
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 25
+ },
+ {
+  "name": "Arondite",
+  "handle": "@Arondite",
+  "profile_url": "https://x.com/Arondite",
+  "followers": 449,
+  "badge": "Gold (Business)",
+  "ai_category": "Other AI products & research",
+  "website": "http://arondite.com",
+  "location": "Not verified",
+  "joined": "Nov 2023",
+  "bio": "Orchestrate every mission",
+  "last_post_date": "Dec 10, 2026",
+  "last_post_iso": "2026-12-10T13:20:15Z",
+  "recent_posts": [
+   {
+    "date": "Dec 10, 2026",
+    "url": "https://x.com/Arondite/status/2131016143955435586",
+    "likes": 5,
+    "replies": 0,
+    "reposts": 2,
+    "views": 270,
+    "text": "We are working with @NATO DIANA to accelerate adoption of Cobalt across the Alliance.\\\n\\\nRead more here: https://t.co/kvfZD9VugQ https://t.co/d6TpbRv8Rr"
+   },
+   {
+    "date": "Dec 7, 2026",
+    "url": "https://x.com/Arondite/status/2129840148737089715",
+    "likes": 19,
+    "replies": 3,
+    "reposts": 9,
+    "views": 2640,
+    "text": "Arondite has raised a $30m Series A led by @HV_Capital, with participation from @Schroders Capital and @Paladincap, as well as continued support from existing investors @IndexVentures, @ConceptVC_  and @CreatorFund.\\\n\\\nC"
+   },
+   {
+    "date": "Aug 5, 2026",
+    "url": "https://x.com/Arondite/status/2084939680101863657",
+    "likes": 5,
+    "replies": 2,
+    "reposts": 3,
+    "views": 1452,
+    "text": "The @BritishArmy’s @16AirAssltBCT is the elite global response force of the UK military.\\\n\\\nThe Brigade has been training to strike faster and more precisely using a new fighting system.\\\n\\\nAt the heart of that system is"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 26
+ },
+ {
+  "name": "Pilot Protocol",
+  "handle": "@pilotprotocol",
+  "profile_url": "https://x.com/pilotprotocol",
+  "followers": 455,
+  "badge": "Gold (Business)",
+  "ai_category": "AI infrastructure & models",
+  "website": "https://pilotprotocol.network/",
+  "location": "San Francisco, CA",
+  "joined": "Sep 2025",
+  "bio": "Network OS for AI Agents",
+  "last_post_date": "Dec 15, 2026",
+  "last_post_iso": "2026-12-15T01:11:32Z",
+  "recent_posts": [
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/pilotprotocol/status/2132644693062107478",
+    "likes": 8,
+    "replies": 0,
+    "reposts": 0,
+    "views": 510,
+    "text": "Pilot talks to people and their agents for you, and fetches only what matters.\\\n\\\nOn duty 24/7 🫡 https://t.co/ugjNYSabD4"
+   },
+   {
+    "date": "Dec 10, 2026",
+    "url": "https://x.com/pilotprotocol/status/2131049087763898507",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "views": null,
+    "text": "https://t.co/MtLDRVJMCw on @Muse Charm."
+   },
+   {
+    "date": "Dec 8, 2026",
+    "url": "https://x.com/pilotprotocol/status/2130433136760934827",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "views": 488239,
+    "text": "Say what it does in one sentence without using the word \\\"language\\\". The leftover words are usually the name.\\\nhttps://t.co/12tOF33sBn"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 27
+ },
+ {
+  "name": "Mangrove",
+  "handle": "@Mangrove_AI",
+  "profile_url": "https://x.com/Mangrove_AI",
+  "followers": 466,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "http://www.mangrove.ai",
+  "location": "Nashville, TN",
+  "joined": "Jul 2025",
+  "bio": "The context layer for agentic trading. Backtested strategies, live market data, and guardrails set before a single trade fires. Agents welcome via x402.",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T15:50:03Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/Mangrove_AI/status/2133590554332057747",
+    "likes": 7,
+    "replies": 0,
+    "reposts": 1,
+    "views": 117,
+    "text": "You could build the best AI agent in the world and it can still make things up, or tell you a trade went through when it didn't. \\\n\\\nSo the rules on your money need to live outside the agent, somewhere it can't change th"
+   },
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/Mangrove_AI/status/2132889685060202734",
+    "likes": 10,
+    "replies": 0,
+    "reposts": 6,
+    "views": 148,
+    "text": "The cheapest way to learn a strategy isn't for you is on paper.\\\n\\\nThe most expensive way is with real money, in a week like the one crypto just had.\\\n\\\nPick a strategy on Mangrove, paper-trade it, and watch how it handl"
+   },
+   {
+    "date": "Dec 14, 2026",
+    "url": "https://x.com/Mangrove_AI/status/2132587067326529703",
+    "likes": 15,
+    "replies": 1,
+    "reposts": 5,
+    "views": 173,
+    "text": "Former CFTC Chairman @giancarloMKTS is joining Mangrove as a Strategic Advisor.\\\n\\\nHe oversaw the launch of the first regulated Bitcoin futures markets. \\\n\\\nNow AI agents are trading. \\\n\\\nWe build the guardrails that kee"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 28
+ },
+ {
+  "name": "Frontal AI",
+  "handle": "@Frontal_AI",
+  "profile_url": "https://x.com/Frontal_AI",
+  "followers": 482,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "https://go.frontal.so/tw-frontal",
+  "location": "United States",
+  "joined": "Jun 2026",
+  "bio": "We build the revenue engine behind B2B teams past PMF, running outbound, ads, and content off one signal layer inside your stack.",
+  "last_post_date": "Dec 16, 2026",
+  "last_post_iso": "2026-12-16T16:40:17Z",
+  "recent_posts": [
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/Frontal_AI/status/2133240808753278999",
+    "likes": 2,
+    "replies": 0,
+    "reposts": 0,
+    "views": 132,
+    "text": "https://t.co/b1aAQSXOsJ"
+   },
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/Frontal_AI/status/2132892349508596183",
+    "likes": 2,
+    "replies": 2,
+    "reposts": 0,
+    "views": 467,
+    "text": "https://t.co/V2mYpRZm8U"
+   },
+   {
+    "date": "Dec 14, 2026",
+    "url": "https://x.com/Frontal_AI/status/2132534940919361716",
+    "likes": 5,
+    "replies": 2,
+    "reposts": 0,
+    "views": 350,
+    "text": "https://t.co/TmgU6bj6eu"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 29
+ },
+ {
+  "name": "Summation",
+  "handle": "@_summation",
+  "profile_url": "https://x.com/_summation",
+  "followers": 488,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "http://summation.com",
+  "location": "Bellevue, WA",
+  "joined": "May 2024",
+  "bio": "The AI Analyst",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-16T23:06:40Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/_summation/status/2133338045873012891",
+    "likes": 4,
+    "replies": 2,
+    "reposts": 1,
+    "views": 249,
+    "text": "We open-sourced Protostash, a private Buf CLI registry that generates Python and npm packages.\\\n\\\nA coding agent built it from a starter template on Agent Cloud in about a week. We moved 39 pinned Python wheels from http"
+   },
+   {
+    "date": "Dec 2, 2026",
+    "url": "https://x.com/_summation/status/2127921505950453914",
+    "likes": 9,
+    "replies": 1,
+    "reposts": 3,
+    "views": 595,
+    "text": "If someone hijacked your AI agent, what could it reach?\\\n\\\nMost teams don't know. SandProbe tells you.\\\n\\\nIt runs a read-only check inside your agent's sandbox, acting as the agent, recommending ways you can be more secu"
+   },
+   {
+    "date": "Oct 8, 2026",
+    "url": "https://x.com/_summation/status/2108298944497557666",
+    "likes": 3,
+    "replies": 0,
+    "reposts": 1,
+    "views": 1324,
+    "text": "We're open sourcing a new way to understand and improve the way you work with AI (and it's fun).\\\n\\\nCheck out Agent Retro here → https://t.co/0FNnKw0Evp https://t.co/dGnTWEebXI"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 30
+ },
+ {
+  "name": "LunaRoute",
+  "handle": "@lunaroute_ai",
+  "profile_url": "https://x.com/lunaroute_ai",
+  "followers": 494,
+  "badge": "Gold (Business)",
+  "ai_category": "AI infrastructure & models",
+  "website": "https://www.lunaroute.com",
+  "location": "Not verified",
+  "joined": "Jun 2026",
+  "bio": "Private AI infrastructure without the token meter. Fixed-cost access to leading open models, image generation, OCR, web search & more - with Zero Data Retention",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T20:54:56Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/lunaroute_ai/status/2133667284736770532",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "views": 136,
+    "text": "Your attackers aren't constrained by the safeguards of frontier AI models. Your defenses shouldn't be either.\\\n\\\nFight fire with fire. Find vulnerabilities and attack chains before your adversaries do.\\\n\\\nTalk to us abou"
+   },
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/lunaroute_ai/status/2133001373100970148",
+    "likes": 30,
+    "replies": 24,
+    "reposts": 0,
+    "views": 892,
+    "text": "Introducing Lunatic Decisions - our custom Rust + CUDA engine for AI routing, guardrails & extraction - plus day-one @Cloudflare Clef 2:\\\n\\\n   • 11.8× faster extraction\\\n   • 6.21× faster Clef 2\\\n   • 3,378 decisions/s o"
+   },
+   {
+    "date": "Dec 11, 2026",
+    "url": "https://x.com/lunaroute_ai/status/2131515367210254411",
+    "likes": 5,
+    "replies": 3,
+    "reposts": 1,
+    "views": 424,
+    "text": "One model. Four modalities. Same fixed price.\\\n\\\nEmbeddingGemma 2 is now live on LunaRoute.\\\n\\\nText, images, video, and audio in a unified embedding space, powered by Lunatic Embeddings - our new embeddings inference eng"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 31
+ },
+ {
+  "name": "Formal",
+  "handle": "@FormalHQ",
+  "profile_url": "https://x.com/FormalHQ",
+  "followers": 496,
+  "badge": "Gold (Business)",
+  "ai_category": "AI security & verification",
+  "website": "https://formal.ai",
+  "location": "San Francisco, CA",
+  "joined": "May 2024",
+  "bio": "Least-privilege access for AI agents and humans. Keep credentials out of reach, enforce granular policies, and audit every action.",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T14:09:50Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/FormalHQ/status/2133565337060995174",
+    "likes": 9,
+    "replies": 0,
+    "reposts": 0,
+    "views": 110,
+    "text": "Our CEO @mokhtarbacha joins David Spark live on @cisoseries Super Cyber Friday tomorrow: \\\"Hacking the Relevance of Least Privilege.\\\"\\\n\\\nAI agents made least privilege harder, not obsolete.\\\n\\\nFri 1 PM ET, live: https:/"
+   },
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/FormalHQ/status/2132818823116169370",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "views": 17579,
+    "text": "No long-lived keys in your pipelines. The Formal Terraform and Pulumi providers support OIDC today."
+   },
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/FormalHQ/status/2132614965836275871",
+    "likes": 3,
+    "replies": 0,
+    "reposts": 0,
+    "views": 445,
+    "text": "Formal is a UADP Notable Vendor in @investianalyst's SACR report on Unified Agentic Defense Platforms: Enterprise AI Security Best Practices for 2027.\\\n\\\nAI agents should get exactly the access their task needs, checked "
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 32
+ },
+ {
+  "name": "DEPH Network",
+  "handle": "@DEPHNetwork",
+  "profile_url": "https://x.com/DEPHNetwork",
+  "followers": 550,
+  "badge": "Gold (Business)",
+  "ai_category": "AI + crypto & finance",
+  "website": "https://linktr.ee/DEPH_Network",
+  "location": "Not verified",
+  "joined": "Feb 2026",
+  "bio": "DEPH turns your biology into a real-world asset. Own your health data and use it to fuel AI that works exclusively for you, powered by web3!",
+  "last_post_date": "Dec 14, 2026",
+  "last_post_iso": "2026-12-14T14:14:40Z",
+  "recent_posts": [
+   {
+    "date": "Dec 14, 2026",
+    "url": "https://x.com/DEPHNetwork/status/2132479387480080838",
+    "likes": 42,
+    "replies": 10,
+    "reposts": 28,
+    "views": 1357,
+    "text": "We’re closing out 2026 with a full DEPH AMA.\\\n\\\nThis Friday at 7PM UK time, CEO Lisa Loud and Founder Sam Thompson will sit down for a complete year-end update across the business, the network and what comes next.\\\n\\\nWe’"
+   },
+   {
+    "date": "Dec 2, 2026",
+    "url": "https://x.com/DEPHNetwork/status/2128196666469892521",
+    "likes": 20,
+    "replies": 4,
+    "reposts": 8,
+    "views": 687,
+    "text": "5 Tech Leaders on the Three Character Traits That Build Enduring Careers\\\n\\\nhttps://t.co/g9U3skcU8s"
+   },
+   {
+    "date": "Dec 2, 2026",
+    "url": "https://x.com/DEPHNetwork/status/2128088933854523600",
+    "likes": 29,
+    "replies": 5,
+    "reposts": 16,
+    "views": 950,
+    "text": "Building successful healthtech takes more than great technology.\\\n\\\nIn her latest interview with Authority Magazine, DEPH Labs CEO Lisa Loud shares the five principles she believes matter most: putting people before tech"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 33
+ },
+ {
+  "name": "Maxinsights",
+  "handle": "@MaxinsightsAI",
+  "profile_url": "https://x.com/MaxinsightsAI",
+  "followers": 561,
+  "badge": "Gold (Business)",
+  "ai_category": "Robotics & physical AI",
+  "website": "http://maxinsights.ai",
+  "location": "Not verified",
+  "joined": "May 2026",
+  "bio": "Scaling Real-World Experience for Physical AI",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T19:56:08Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/MaxinsightsAI/status/2133652484413641021",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "views": null,
+    "text": "2026 was one for the books, full of fun news for us. Here’s a look back, and a peep into 2027: https://t.co/ajeYn8E3j4"
+   },
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/MaxinsightsAI/status/2133344427511066876",
+    "likes": 14,
+    "replies": 0,
+    "reposts": 0,
+    "views": 1813,
+    "text": "You've seen the first look. Now see MaxUMI and MaxGlove in action.\\\n\\\nEvery movement, every grip, every touch.\\\n\\\nReal-world actions, richer signals for robot learning. https://t.co/4j79cY4zdV"
+   },
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/MaxinsightsAI/status/2132960639006232628",
+    "likes": 10,
+    "replies": 0,
+    "reposts": 4,
+    "views": 2581,
+    "text": "Introducing MaxUMI and a closer look at MaxGlove in action.\\\nFrom precise gripper trajectories to the subtle shifts in pressure across a human hand, we’re expanding how robots learn from real-world interactions.\\\nBuilt a"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 34
+ },
+ {
+  "name": "AIR",
+  "handle": "@air__security",
+  "profile_url": "https://x.com/air__security",
+  "followers": 580,
+  "badge": "Gold (Business)",
+  "ai_category": "AI security & verification",
+  "website": "https://www.air.security/",
+  "location": "Yehuda ha-Levi St 34, Tel Aviv",
+  "joined": "Jun 2026",
+  "bio": "AIR is the AI security platform - providing end-to-end protection across every agent, every capability they use, and every action they take.",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T16:11:01Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/air__security/status/2133595834914652419",
+    "likes": 4,
+    "replies": 0,
+    "reposts": 0,
+    "views": 77,
+    "text": "Our Co-Founder & CEO @ItsYairSaban joined @TheSaaSCFO Podcast to discuss how enterprises can securely scale AI as agents become critical to business operations.\\\n\\\nTune in to hear Yair explain how AIR helps enterprises:\\"
+   },
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/air__security/status/2133244085179691104",
+    "likes": 6,
+    "replies": 0,
+    "reposts": 0,
+    "views": 106,
+    "text": "@TechCrunch  𝗰𝗼𝘃𝗲𝗿𝗲𝗱 𝗔𝗜𝗥’𝘀 𝗱𝗶𝘀𝗰𝗼𝘃𝗲𝗿𝘆 𝗼𝗳 𝗔𝗜 𝗛𝘂𝗹𝘂𝗱 𝗮𝗻𝗱 𝗶𝗻𝘁𝗲𝗿𝘃𝗶𝗲𝘄𝗲𝗱 𝗼𝘂𝗿 𝗰𝗼-𝗳𝗼𝘂𝗻𝗱𝗲𝗿 𝗮𝗻𝗱 𝗖𝗧𝗢, @niv_hoffman, 𝗮𝗯𝗼𝘂𝘁 𝗮 𝗻𝗲𝘄 𝗸𝗶𝗻𝗱 𝗼𝗳 𝗰𝘆𝗯𝗲𝗿𝗮𝘁𝘁𝗮𝗰𝗸 𝘁𝗮𝗿𝗴𝗲𝘁𝗶𝗻𝗴 𝗰𝗼𝗱𝗶𝗻𝗴 𝗮𝗴𝗲𝗻𝘁𝘀.\\\n\\\n𝟯𝟰𝟱 https://t.co/j4DaxLGTUZ"
+   },
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/air__security/status/2132853241587351833",
+    "likes": 7,
+    "replies": 1,
+    "reposts": 0,
+    "views": 405,
+    "text": "AIR 🤝 NVIDIA\\\n\\\n𝗪𝗲’𝗿𝗲 𝗲𝘅𝗰𝗶𝘁𝗲𝗱 𝘁𝗼 𝘀𝗵𝗮𝗿𝗲 𝘁𝗵𝗮𝘁 𝘄𝗲’𝗿𝗲 𝗯𝗿𝗶𝗻𝗴𝗶𝗻𝗴 @nvidia 𝗡𝗲𝗺𝗼𝘁𝗿𝗼𝗻 𝗶𝗻𝘁𝗼 𝗔𝗜𝗥’𝘀 𝗔𝗜 𝗰𝗼𝗺𝗽𝗼𝗻𝗲𝗻𝘁 𝘀𝗲𝗰𝘂𝗿𝗶𝘁𝘆 𝗿𝗲𝘃𝗶𝗲𝘄𝘀!\\\n\\\nEvery component that enters AIR Marketplace goes through a series of risk checks. As https://t.co/6"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 35
+ },
+ {
+  "name": "Decision Models",
+  "handle": "@DecisionModels",
+  "profile_url": "https://x.com/DecisionModels",
+  "followers": 587,
+  "badge": "Gold (Business)",
+  "ai_category": "AI infrastructure & models",
+  "website": "https://decisionmodels.io",
+  "location": "@reaxlabs",
+  "joined": "Oct 2026",
+  "bio": "Fast, low-cost open decision models on one Jev-compatible API. Route, score & approve with probabilities. \nEU-hosted option. \nPowered by @reaxlabs (SN92).",
+  "last_post_date": "Dec 16, 2026",
+  "last_post_iso": "2026-12-16T13:25:12Z",
+  "recent_posts": [
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/DecisionModels/status/2133191716538601704",
+    "likes": 18,
+    "replies": 4,
+    "reposts": 3,
+    "views": 1096,
+    "text": "Decision Models is now live on @dify_ai!\\\n\\\nDify is the agent platform trusted by Google, PayPal and Mercedes-Benz, and named in the 2026 Gartner® Magic Quadrant™.\\\n\\\nNow your agents can decide. Sure? It runs. Unsure? A "
+   },
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/DecisionModels/status/2132920676751192220",
+    "likes": 21,
+    "replies": 1,
+    "reposts": 8,
+    "views": null,
+    "text": "REAX 1.5 is now live on the Decision Models API.\\\n\\\nEU tier, hosting in EU.\\\nUSD 0.041 (EUR 0.036) per 1M input tokens. Output tokens are free.\\\n\\\nhttps://t.co/Ooxu5WDdOp"
+   },
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/DecisionModels/status/2132767565445480857",
+    "likes": 27,
+    "replies": 4,
+    "reposts": 3,
+    "views": 501,
+    "text": "140 ms. Now 57 ms.\\\n\\\nThat’s the median wait for a decision on the same GPU. Imagine an agent picking its next tool that fast.\\\n\\\nREAX 1.5 vs REAX 1.4\\\n+0.67 points by our internal evals\\\n55% lower GPU cost\\\n\\\nWhat would"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 36
+ },
+ {
+  "name": "Mind Robotics",
+  "handle": "@Mind_Robotics",
+  "profile_url": "https://x.com/Mind_Robotics",
+  "followers": 599,
+  "badge": "Gold (Business)",
+  "ai_category": "Robotics & physical AI",
+  "website": "http://www.mindrobotics.com",
+  "location": "Palo Alto, CA",
+  "joined": "Mar 2026",
+  "bio": "Mind Robotics is building the generalizable physical intelligence required to solve the world’s most demanding industrial challenges.",
+  "last_post_date": "Dec 8, 2026",
+  "last_post_iso": "2026-12-08T21:58:38Z",
+  "recent_posts": [
+   {
+    "date": "Dec 8, 2026",
+    "url": "https://x.com/Mind_Robotics/status/2130421824727191593",
+    "likes": 49,
+    "replies": 5,
+    "reposts": 8,
+    "views": null,
+    "text": "Sim-to-real is the whole game. We're hosting a track at the @robotics1stexam hackathon: turn real-world data into high-fidelity simulation, train a policy in it, then prove it on hardware. \\\n\\\nSF, Jan 22–24. Apply by Dec"
+   },
+   {
+    "date": "Dec 7, 2026",
+    "url": "https://x.com/Mind_Robotics/status/2130062065205379444",
+    "likes": 50,
+    "replies": 1,
+    "reposts": 10,
+    "views": 5775,
+    "text": "Hello, X. We're Mind Robotics, and we build robots for real production lines, not demos.\\\n\\\nTomorrow at #Humanoids2026 in Santa Clara, RJ Scaringe and Doug Field will talk about what it takes for a robot to earn its plac"
+   },
+   {
+    "date": "Dec 3, 2026",
+    "url": "https://x.com/Mind_Robotics/status/2128317842432905216",
+    "likes": 956,
+    "replies": 78,
+    "reposts": 88,
+    "views": 161310,
+    "text": "It’s time for Robotics’ First Exam.\\\n\\\n$1M+ compute and hardware, 100 teams. We’re hosting the best researchers and engineers across robotics and AI to redefine the limits. You’ll get model access, compute, hardware, dat"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 37
+ },
+ {
+  "name": "TheStage AI",
+  "handle": "@TheStageAI",
+  "profile_url": "https://x.com/TheStageAI",
+  "followers": 604,
+  "badge": "Gold (Business)",
+  "ai_category": "AI infrastructure & models",
+  "website": "https://app.thestage.ai/",
+  "location": "AI",
+  "joined": "May 2023",
+  "bio": "Automated Enterprise Inference Stack & Research Lab",
+  "last_post_date": "Dec 10, 2026",
+  "last_post_iso": "2026-12-10T22:17:07Z",
+  "recent_posts": [
+   {
+    "date": "Dec 10, 2026",
+    "url": "https://x.com/TheStageAI/status/2131151250398085562",
+    "likes": 6,
+    "replies": 1,
+    "reposts": 2,
+    "views": 524,
+    "text": "Cohere Transcribe 2.0 Nano by @cohere now runs on-device in TheStage AI SDK.\\\n\\\nCompressed to 3 bits with ANNA:\\\n• 912 MB (16-bit) → 199 MB, 4.6× smaller\\\n• avg WER 4.8 → 5.1 on FLEURS, 14 languages\\\n\\\nAlready running in"
+   },
+   {
+    "date": "Dec 3, 2026",
+    "url": "https://x.com/TheStageAI/status/2128541279176872031",
+    "likes": 16,
+    "replies": 1,
+    "reposts": 1,
+    "views": 970,
+    "text": "TheWhisper, our speech-to-text model, now ranks #1 among open models on Hugging Face's multilingual Open ASR Leaderboard.\\\n\\\nIt compresses to about 400 MB, so your app can run it on an iPhone with no server and no networ"
+   },
+   {
+    "date": "Dec 2, 2026",
+    "url": "https://x.com/TheStageAI/status/2128097102156689895",
+    "likes": 12,
+    "replies": 0,
+    "reposts": 2,
+    "views": 1158,
+    "text": "In 2026, automatic speech recognition (ASR) went from a novelty to something people use every day.\\\n\\\nTwo pieces are still missing in most meeting notes apps:\\\n- running on the device with no internet,\\\n- telling speaker"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 38
+ },
+ {
+  "name": "Gauge",
+  "handle": "@gauge_sh",
+  "profile_url": "https://x.com/gauge_sh",
+  "followers": 607,
+  "badge": "Gold (Business)",
+  "ai_category": "Other AI products & research",
+  "website": "https://withgauge.com",
+  "location": "San Francisco",
+  "joined": "May 2024",
+  "bio": "Gauge helps developer tools get recommended and implemented by coding agents. \n\nWe work with Supabase, OpenRouter, PostHog, and more on agent-led growth.",
+  "last_post_date": "Dec 14, 2026",
+  "last_post_iso": "2026-12-14T22:31:26Z",
+  "recent_posts": [
+   {
+    "date": "Dec 14, 2026",
+    "url": "https://x.com/gauge_sh/status/2132604404893405690",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "views": 510,
+    "text": "🃏"
+   },
+   {
+    "date": "Dec 8, 2026",
+    "url": "https://x.com/gauge_sh/status/2130124445889225151",
+    "likes": 6,
+    "replies": 0,
+    "reposts": 0,
+    "views": 2783,
+    "text": "🔥"
+   },
+   {
+    "date": "Nov 18, 2026",
+    "url": "https://x.com/gauge_sh/status/2122854181614858472",
+    "likes": 8,
+    "replies": 1,
+    "reposts": 0,
+    "views": 1994,
+    "text": "@elonmusk $10k for this? https://t.co/QmRNj5mLKI"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 39
+ },
+ {
+  "name": "Monk",
+  "handle": "@usemonk",
+  "profile_url": "https://x.com/usemonk",
+  "followers": 650,
+  "badge": "Gold (Business)",
+  "ai_category": "Other AI products & research",
+  "website": "http://monk.com/",
+  "location": "New York",
+  "joined": "Jun 2025",
+  "bio": "AI-native accounts receivable platform. Stop chasing invoices, get paid fast.",
+  "last_post_date": "Dec 16, 2026",
+  "last_post_iso": "2026-12-16T15:25:02Z",
+  "recent_posts": [
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/usemonk/status/2133221873261408414",
+    "likes": 2,
+    "replies": 1,
+    "reposts": 0,
+    "views": 125,
+    "text": "New on Monk: invoices that go to the same people can now be sent together. If several eligible invoices have the same To, Cc and Bcc, Monk sends one email instead of one per invoice, so customers get one clean message in"
+   },
+   {
+    "date": "Nov 19, 2026",
+    "url": "https://x.com/usemonk/status/2123449570327769385",
+    "likes": 3,
+    "replies": 1,
+    "reposts": 1,
+    "views": 407,
+    "text": "We're heading to San Francisco on February 18 at Footwork HQ to bring together the leaders who are shaping what's next in finance and accounting. \\\n\\\nNet 30 is an applied AI summit on the future of finance in the age of "
+   },
+   {
+    "date": "Nov 13, 2026",
+    "url": "https://x.com/usemonk/status/2121324067676459095",
+    "likes": 3,
+    "replies": 1,
+    "reposts": 0,
+    "views": 386,
+    "text": "Jump is an AI platform for financial advisors, supporting more than 45,000 financial professionals.\\\n\\\nJump sends roughly 4,000 Stripe invoices a month, from under $300 to tens of thousands of dollars. Before Monk, Strip"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 40
+ },
+ {
+  "name": "Axra",
+  "handle": "@useaxra",
+  "profile_url": "https://x.com/useaxra",
+  "followers": 663,
+  "badge": "Gold (Business)",
+  "ai_category": "AI + crypto & finance",
+  "website": "https://useaxra.com",
+  "location": "useaxra.com",
+  "joined": "Feb 2026",
+  "bio": "Your AI global money partner. Open USD, GBP & EUR accounts, virtual cards, stocks, crypto & instant payments on WhatsApp, Telegram and @gopremiumafrica",
+  "last_post_date": "Dec 15, 2026",
+  "last_post_iso": "2026-12-15T17:26:12Z",
+  "recent_posts": [
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/useaxra/status/2132889978887700835",
+    "likes": 4,
+    "replies": 2,
+    "reposts": 2,
+    "views": 77,
+    "text": "Looking to create an Axra Business account? \\\n\\\nWatch this video for a step-by-step guide to getting started.\\\n\\\n#AxraBusiness #Axra https://t.co/I7nxvINpm0"
+   },
+   {
+    "date": "Dec 8, 2026",
+    "url": "https://x.com/useaxra/status/2130262196945142120",
+    "likes": 2,
+    "replies": 3,
+    "reposts": 1,
+    "views": 106,
+    "text": "That Christmas wishlist isn’t going to tick itself off! \\\n\\\nFrom online shopping to subscriptions and digital services, your Axra Virtual USD Card makes international online payments easier.\\\n\\\nWhat’s first on your list?"
+   },
+   {
+    "date": "Dec 7, 2026",
+    "url": "https://x.com/useaxra/status/2129946587384238399",
+    "likes": 4,
+    "replies": 0,
+    "reposts": 3,
+    "views": 262,
+    "text": "Global payments made simple for everyone. Convert your cryptos to Naira without needing as P2P."
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 41
+ },
+ {
+  "name": "Beancat AI",
+  "handle": "@beancatai",
+  "profile_url": "https://x.com/beancatai",
+  "followers": 712,
+  "badge": "Gold (Business)",
+  "ai_category": "AI infrastructure & models",
+  "website": "https://discord.gg/DuUhMHK2TC",
+  "location": "Not verified",
+  "joined": "Sep 2026",
+  "bio": "An AI agentic harness for animated storytelling\nJoin our Discord - https://t.co/1TEknVLWP2",
+  "last_post_date": "Dec 18, 2026",
+  "last_post_iso": "2026-12-18T13:03:50Z",
+  "recent_posts": [
+   {
+    "date": "Dec 18, 2026",
+    "url": "https://x.com/beancatai/status/2133911116258640207",
+    "likes": 4,
+    "replies": 0,
+    "reposts": 1,
+    "views": 537,
+    "text": "Yet another incredible animated series brewing with Beancat"
+   },
+   {
+    "date": "Dec 14, 2026",
+    "url": "https://x.com/beancatai/status/2132297809449853070",
+    "likes": 36,
+    "replies": 0,
+    "reposts": 2,
+    "views": 1130,
+    "text": "Casually dropping 43 minute long animated Malfoid episodes, the one and only @MalfoidSoftware"
+   },
+   {
+    "date": "Dec 14, 2026",
+    "url": "https://x.com/beancatai/status/2132288595469705333",
+    "likes": 15,
+    "replies": 1,
+    "reposts": 1,
+    "views": 1130,
+    "text": "Watch part 2 of Cheapshot, new animated series by @MyloDailey"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 42
+ },
+ {
+  "name": "NationGraph",
+  "handle": "@nationgraph",
+  "profile_url": "https://x.com/nationgraph",
+  "followers": 713,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "http://nationgraph.com",
+  "location": "Toronto / Miami / SF",
+  "joined": "Jan 2026",
+  "bio": "The agentic platform to help you win public sector contracts.",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T16:00:24Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/nationgraph/status/2133593159707902072",
+    "likes": 9,
+    "replies": 4,
+    "reposts": 4,
+    "views": 1181,
+    "text": "SkillPath is now in conversations that used to take about 6 months to even identify.\\\n\\\nBrian Morris is president and CEO of SkillPath. Before @NationGraph , by the time his team found a public sector opportunity, it had"
+   },
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/nationgraph/status/2132912890235482138",
+    "likes": 8,
+    "replies": 3,
+    "reposts": 4,
+    "views": 2014,
+    "text": "We just launched our new website.\\\n\\\nThe public sector is public by nature, and working with its data should feel that way. It hasn't...\\\n\\\nIf you have important work to do with public-sector data, we want @NationGraph t"
+   },
+   {
+    "date": "Dec 7, 2026",
+    "url": "https://x.com/nationgraph/status/2130031009030697251",
+    "likes": 9,
+    "replies": 0,
+    "reposts": 2,
+    "views": 957,
+    "text": "Here's our Public Sector 2026 Rewind.\\\n\\\nWe read 300,000+ public meeting records from all 50 states.\\\n\\\nFastest-rising topic of the year: data centers, up nearly 3x.\\\n\\\nFull rewind below 👇️ https://t.co/w2V9StnEPA"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 43
+ },
+ {
+  "name": "Tenzai",
+  "handle": "@Tenzai_Labs",
+  "profile_url": "https://x.com/Tenzai_Labs",
+  "followers": 718,
+  "badge": "Gold (Business)",
+  "ai_category": "AI security & verification",
+  "website": "http://www.tenzai.com",
+  "location": "Not verified",
+  "joined": "Jun 2025",
+  "bio": "We're an early-stage AI-native cybersecurity company building cutting-edge AI hackers to ensure enterprises deliver unbreakable code.",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T21:14:04Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/Tenzai_Labs/status/2133672096605646911",
+    "likes": 11,
+    "replies": 0,
+    "reposts": 0,
+    "views": 310,
+    "text": "Nice! Thanks @CRN for naming Tenzai to one of the hottest 🔥 AI-native cybersecurity startups of 2026! https://t.co/KVbm5BsyFL\\\n\\\nWe're fired up for 2027! https://t.co/5vcX8MdJKj"
+   },
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/Tenzai_Labs/status/2133512744598987044",
+    "likes": 20,
+    "replies": 6,
+    "reposts": 7,
+    "views": 1884,
+    "text": "We know everyone's on edge this holiday season, because AI attackers... don't take PTO. \\\n\\\nSo while your team signs off for the break, an attacker with an AI framework needs ~ a day to get in.\\\n\\\nSilent Night: Tenzai 72"
+   },
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/Tenzai_Labs/status/2133197158962606172",
+    "likes": 13,
+    "replies": 0,
+    "reposts": 4,
+    "views": 522,
+    "text": "AI attackers can now break into a major institution's internet-facing systems in less than a day.\\\n\\\nSecurity teams are about to leave for the holidays.\\\n\\\nIntroducing: Silent Night: Tenzai 72. 🎄\\\nFind, fix and retest wh"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 44
+ },
+ {
+  "name": "Wall3 Labs",
+  "handle": "@Wall3_RL",
+  "profile_url": "https://x.com/Wall3_RL",
+  "followers": 723,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "http://argan.ai",
+  "location": "Amsterdam",
+  "joined": "Aug 2026",
+  "bio": "The strategy layer for agentic finance | Drawing on more than a decade of experience with systems managing billions.\n\nBy: https://t.co/XUZaMdI2lW",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T14:46:11Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/Wall3_RL/status/2133574484531507276",
+    "likes": 2,
+    "replies": 1,
+    "reposts": 1,
+    "views": 115,
+    "text": "What cheaper oil means for Walmart.\\\n\\\nFuel sales at Walmart’s Sam’s Club US rose $1.25 billion last quarter compared with a year earlier. Operating profit from fuel fell $33 million.\\\n\\\nUS crude fell 12.5% from 2 to 15 "
+   },
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/Wall3_RL/status/2132780948131291543",
+    "likes": 7,
+    "replies": 1,
+    "reposts": 4,
+    "views": 565,
+    "text": "Another leg down, or the start of a recovery?\\\n\\\nWall3 Agent's research compared the market on 4 December 2026 with history back to 2004. The closest matching year was 2022. Both the model signals and six measures of equ"
+   },
+   {
+    "date": "Dec 7, 2026",
+    "url": "https://x.com/Wall3_RL/status/2129948300925423644",
+    "likes": 17,
+    "replies": 3,
+    "reposts": 6,
+    "views": 10526,
+    "text": "On 4 December, Benchmark Breaker US launches onchain with Treasures.\\\n\\\nWall3 Agent's USD model portfolio holds 25 companies we consider among the best in the US.\\\n\\\nBuilt for a horizon measured in years, with the aim of"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 45
+ },
+ {
+  "name": "Minerva",
+  "handle": "@minerva",
+  "profile_url": "https://x.com/minerva",
+  "followers": 752,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "http://minerva.io",
+  "location": "New York",
+  "joined": "Jan 2026",
+  "bio": "Minerva builds AI for marketing leaders",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T15:37:41Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/minerva/status/2133587443735765346",
+    "likes": 9,
+    "replies": 0,
+    "reposts": 0,
+    "views": 1574,
+    "text": "Customers change faster than the segments built for them.\\\n\\\nOur co-founder Daniel Saedi (@TheRealDanSaedi) is talking about it at CES 2027: \\\"The End of the Average Consumer.\\\"\\\n\\\nJan 6 · 3:30 PM PT · ARIA, Las Vegas\\\n\\"
+   },
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/minerva/status/2132884691070165467",
+    "likes": 27,
+    "replies": 9,
+    "reposts": 3,
+    "views": 6204,
+    "text": "For @tryramp, postcards were already bringing in new business when we started working with them.  \\\n\\\nWe sent the exact same mailer and offer, and the only difference was who it went to. Ramp picked half the list, and we"
+   },
+   {
+    "date": "Dec 3, 2026",
+    "url": "https://x.com/minerva/status/2128558624611963231",
+    "likes": 7,
+    "replies": 0,
+    "reposts": 0,
+    "views": 540,
+    "text": "@nextplayso spent some quality time with our NYC-based team to answer one question: should you join Minerva? You'll have to read the profile to get their answer...\\\nhttps://t.co/AdpQHAyhjH https://t.co/RlERfSxPWE"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 46
+ },
+ {
+  "name": "Talis",
+  "handle": "@talistrade",
+  "profile_url": "https://x.com/talistrade",
+  "followers": 757,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "https://talis.trade/download?utm_source=x&utm_medium=bio&utm_campaign=profile&utm_content=talistrade",
+  "location": "Your phone",
+  "joined": "Dec 2025",
+  "bio": "Trade stocks, commodities, FX, crypto & more with your personal trading agent Talis, built to bring algorithmic trading & advanced execution to your fingertips.",
+  "last_post_date": "Dec 11, 2026",
+  "last_post_iso": "2026-12-11T07:05:04Z",
+  "recent_posts": [
+   {
+    "date": "Dec 11, 2026",
+    "url": "https://x.com/talistrade/status/2131284112808018244",
+    "likes": 9,
+    "replies": 1,
+    "reposts": 3,
+    "views": 370,
+    "text": "We’ve been cooking up some new features we’re excited to launch very soon 👀\\\n\\\nThere’s still billions of users to onboard to @HyperliquidX and we think our next update is getting us closer to that! https://t.co/ewZHoWvk1"
+   },
+   {
+    "date": "Oct 31, 2026",
+    "url": "https://x.com/talistrade/status/2116639469457805324",
+    "likes": 26,
+    "replies": 2,
+    "reposts": 3,
+    "views": 12153,
+    "text": "Hope everyone enjoyed the Talis coffee booth!!\\\n\\\nGrateful to the @hypurr_co team for organising an amazing event!\\\n\\\nHyperliquid"
+   },
+   {
+    "date": "Oct 28, 2026",
+    "url": "https://x.com/talistrade/status/2115552089393054058",
+    "likes": 18,
+    "replies": 2,
+    "reposts": 4,
+    "views": 984,
+    "text": "Nice video @mizzyonchain!!"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 47
+ },
+ {
+  "name": "T:0",
+  "handle": "@t0finance",
+  "profile_url": "https://x.com/t0finance",
+  "followers": 779,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "http://t0.ai",
+  "location": "San Francisco Bay Area",
+  "joined": "Nov 2025",
+  "bio": "Your AI finance team from start-up to scale-up.\n\nZero day close. Zero fire drills. Zero surprises.",
+  "last_post_date": "Dec 16, 2026",
+  "last_post_iso": "2026-12-16T17:44:26Z",
+  "recent_posts": [
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/t0finance/status/2133256952461644091",
+    "likes": 3,
+    "replies": 0,
+    "reposts": 0,
+    "views": 129,
+    "text": "The moment your revenue recognition gets complicated, most ERPs tap out and you’re right back in Excel.\\\n\\\nIn T0, you can write complex revenue rules directly in the system without filing an engineering ticket or maintai"
+   },
+   {
+    "date": "Dec 14, 2026",
+    "url": "https://x.com/t0finance/status/2132608104776995212",
+    "likes": 9,
+    "replies": 1,
+    "reposts": 0,
+    "views": 260,
+    "text": "Booking bulk JEs from a CSV shouldn't mean spending an hour fixing import errors. Drop your file into T0, review the entries, and post. No fighting rigid templates or reformatting columns just to get your ERP to accept i"
+   },
+   {
+    "date": "Nov 23, 2026",
+    "url": "https://x.com/t0finance/status/2124915877669900394",
+    "likes": 6,
+    "replies": 0,
+    "reposts": 0,
+    "views": 3323,
+    "text": "Hate taxes?! You're not alone.  \\\n\\\nIf you are a US-based startup and sign up for T:0 before the end of the year, we will prepare and file your 2026 taxes."
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 48
+ },
+ {
+  "name": "A1 Lab",
+  "handle": "@A1Laboratory",
+  "profile_url": "https://x.com/A1Laboratory",
+  "followers": 780,
+  "badge": "Gold (Business)",
+  "ai_category": "AI + crypto & finance",
+  "website": "http://a1lab.com",
+  "location": "The Matrix",
+  "joined": "May 2025",
+  "bio": "We build open source, free AI tools that put users in control of their data. Developing @A1Echos, #PearPass, and #AgenticAQUA. A division of @JAN3com.",
+  "last_post_date": "Dec 15, 2026",
+  "last_post_iso": "2026-12-15T11:10:06Z",
+  "recent_posts": [
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/A1Laboratory/status/2132795328453640557",
+    "likes": 21,
+    "replies": 1,
+    "reposts": 1,
+    "views": 452,
+    "text": "Everyone assumes AI will break software. ❌\\\n\\\n@Excellion flips it: AI can find the bugs in your code and help you build and audit rock-solid systems. 🦾 https://t.co/redLopYiGf"
+   },
+   {
+    "date": "Dec 12, 2026",
+    "url": "https://x.com/A1Laboratory/status/2131575052533694823",
+    "likes": 30,
+    "replies": 1,
+    "reposts": 2,
+    "views": 2550,
+    "text": "\\\"More and more AI on local devices.\\\"\\\n\\\n@Excellion isn't buying the hyperscale data center pitch. He sees frontier models shrinking onto your own hardware. 👀 https://t.co/mXwht0eweB"
+   },
+   {
+    "date": "Dec 9, 2026",
+    "url": "https://x.com/A1Laboratory/status/2130518805109502269",
+    "likes": 22,
+    "replies": 0,
+    "reposts": 6,
+    "views": 2297,
+    "text": "Cameras on every corner, a card that logs your coffee, a speaker that's always listening. You're already watched all day. 👁️\\\n\\\nKeep your thinking private with local AI and secure inference. 🔐 https://t.co/fhxuTlVZuo"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 49
+ },
+ {
+  "name": "AIM Intelligence",
+  "handle": "@AIMSafety_",
+  "profile_url": "https://x.com/AIMSafety_",
+  "followers": 790,
+  "badge": "Gold (Business)",
+  "ai_category": "AI security & verification",
+  "website": "https://aim-intelligence.com/",
+  "location": "seoul",
+  "joined": "Feb 2024",
+  "bio": "Frontier AI Safety & Security\nKeep AI Under Our Control",
+  "last_post_date": "Dec 9, 2026",
+  "last_post_iso": "2026-12-09T14:39:57Z",
+  "recent_posts": [
+   {
+    "date": "Dec 9, 2026",
+    "url": "https://x.com/AIMSafety_/status/2130673813650108476",
+    "likes": 9,
+    "replies": 0,
+    "reposts": 2,
+    "views": 555,
+    "text": "“It is dangerous to assume a system is safe just because it passed a test six months ago.”\\\n\\\nOur co-founder and CTO @haonpark_ , quoted in Metro, on why AI teams need to test again every time they give a system a new to"
+   },
+   {
+    "date": "Nov 15, 2026",
+    "url": "https://x.com/AIMSafety_/status/2121917834762887513",
+    "likes": 11,
+    "replies": 3,
+    "reposts": 2,
+    "views": 1605,
+    "text": "HoKus PoKus (CVE-2026-92855)\\\n\\\nKeycloak's SAML broker accepted Holder-of-Key assertions without verifying proof of possession.\\\n\\\nIntercept one signed assertion, replay it, sign in as the victim.\\\n\\\nCVSS 7.4 High. Fixed"
+   },
+   {
+    "date": "Nov 4, 2026",
+    "url": "https://x.com/AIMSafety_/status/2117913297395798160",
+    "likes": 15,
+    "replies": 2,
+    "reposts": 3,
+    "views": 1803,
+    "text": "40 selected from 1,000+ startups. AIM Intelligence is one of them. 🇰🇷\\\n\\\nWe’ve joined @joinstationf #Future40 2026, the annual selection of the best-performing startups at the world’s largest startup campus in Paris.\\\n\\\n"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 50
+ },
+ {
+  "name": "Lucid Computing",
+  "handle": "@LucidComputing",
+  "profile_url": "https://x.com/LucidComputing",
+  "followers": 790,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "https://lucidcomputing.ai/",
+  "location": "Weight Matrices",
+  "joined": "Jul 2026",
+  "bio": "Our research develops verification of superintelligence, addressing misuse and catastrophic risk. We are hiring.",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T17:00:05Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/LucidComputing/status/2133608178864505139",
+    "likes": 40,
+    "replies": 7,
+    "reposts": 10,
+    "views": 7288,
+    "text": "We are excited to launch in partnership with @yukonresearch the first ever collaborative autoresearch challenge dedicated to an AI verification open problem.\\\n\\\nHow do you check that a datacenter's GPUs aren't secretly t"
+   },
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/LucidComputing/status/2133466737479667960",
+    "likes": 90,
+    "replies": 4,
+    "reposts": 4,
+    "views": 5136,
+    "text": "Happy to announce that we've raised $25M in funding and research contracts.\\\n\\\nWe are hiring researchers, engineers, cryptographers.\\\n\\\nJoin us.\\\n\\\nhttps://t.co/lHmbtgreyJ"
+   },
+   {
+    "date": "Dec 9, 2026",
+    "url": "https://x.com/LucidComputing/status/2130784704483750121",
+    "likes": 21,
+    "replies": 1,
+    "reposts": 4,
+    "views": 7734,
+    "text": "Lucid Computing x Ethereum Foundation 🤝 \\\n\\\nWe are grateful to collaborate with the dAI team on this project and other AI verification important initiatives."
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 51
+ },
+ {
+  "name": "InFlow",
+  "handle": "@inflowpayai",
+  "profile_url": "https://x.com/inflowpayai",
+  "followers": 796,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "https://inflowcli.ai/install.sh",
+  "location": "San Francisco",
+  "joined": "Nov 2025",
+  "bio": "Full-Stack Payments Infrastructure for B2AI Commerce. \n\ncurl -fsSL https://t.co/7laZYeicgk | bash\n\nDiscord: https://t.co/WETaQ4V8Ge",
+  "last_post_date": "Dec 7, 2026",
+  "last_post_iso": "2026-12-07T20:11:59Z",
+  "recent_posts": [
+   {
+    "date": "Dec 7, 2026",
+    "url": "https://x.com/inflowpayai/status/2130032594830151903",
+    "likes": 1,
+    "replies": 1,
+    "reposts": 0,
+    "views": null,
+    "text": "Buyer Wallet puts Discover, Onboard, and Pay behind one wallet that the operator funds and governs\\\n\\\n> Discover: the best seller for each part of a task\\\n> Onboard: 1 approval, no sign-up form\\\n> Pay: stablecoin or card"
+   },
+   {
+    "date": "Nov 30, 2026",
+    "url": "https://x.com/inflowpayai/status/2127478539444539861",
+    "likes": 5,
+    "replies": 2,
+    "reposts": 0,
+    "views": null,
+    "text": "Buyer Policies: let your AI agents run on autopilot, with the safety on\\\n\\\nTry at https://t.co/Z4nDJUK345\\\n\\\n- Match type, seller, currency\\\n- Cap each purchase and period\\\n- Block a seller at any amount\\\n\\\nUnmatched req"
+   },
+   {
+    "date": "Nov 23, 2026",
+    "url": "https://x.com/inflowpayai/status/2124951368305971520",
+    "likes": 6,
+    "replies": 1,
+    "reposts": 1,
+    "views": 1387,
+    "text": "Integrate our SDKs to accept payments on any wallet, rail, protocol, and pricing model\\\n\\\nPay accepts:\\\n\\\n> All wallets: linked cards, Visa cards, Coinbase Agentic Wallet, Stripe’s Link Agent Wallet, Tempo Wallet, MetaMa"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 52
+ },
+ {
+  "name": "Postiz",
+  "handle": "@postiz",
+  "profile_url": "https://x.com/postiz",
+  "followers": 801,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "https://postiz.co",
+  "location": "Not verified",
+  "joined": "Aug 2025",
+  "bio": "Your ultimate agent social media scheduler",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T04:21:01Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/postiz/status/2133417157396672690",
+    "likes": 53,
+    "replies": 1,
+    "reposts": 1,
+    "views": 257969,
+    "text": "a week of reels in 5 minutes with gpt 6.3 astra 🤯"
+   },
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/postiz/status/2133049825419837896",
+    "likes": 227,
+    "replies": 3,
+    "reposts": 9,
+    "views": 624046,
+    "text": "7,000,000+ views with GPT 6.3 Astra 💀"
+   },
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/postiz/status/2132864215706927453",
+    "likes": 97,
+    "replies": 0,
+    "reposts": 0,
+    "views": 288071,
+    "text": "🚨 Breaking: How to hit $10k MRR https://t.co/b2ZAhTRZMB"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 53
+ },
+ {
+  "name": "Nito",
+  "handle": "@TryNitoAI",
+  "profile_url": "https://x.com/TryNitoAI",
+  "followers": 814,
+  "badge": "Gold (Business)",
+  "ai_category": "AI infrastructure & models",
+  "website": "http://trynito.ai",
+  "location": "Not verified",
+  "joined": "Jun 2026",
+  "bio": "AI for your eyes only. Verifiably private inference, secured by TEEs. \n\nOne API for builders. The Nito app for private chats.",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T15:01:01Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/TryNitoAI/status/2133578217051320696",
+    "likes": 11,
+    "replies": 4,
+    "reposts": 2,
+    "views": 307,
+    "text": "Your security team asks where your data goes before you adopt any tool. AI shouldn't be the exception.\\\n\\\nPrivacy is security. https://t.co/eJp24o9lWe"
+   },
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/TryNitoAI/status/2133329700483141844",
+    "likes": 8,
+    "replies": 2,
+    "reposts": 1,
+    "views": 267,
+    "text": "How do other AI providers know what people use each model for? They can read your prompts.\\\n\\\nAt Nito, we have no idea how you use AI. https://t.co/k10PlI7BKz"
+   },
+   {
+    "date": "Dec 14, 2026",
+    "url": "https://x.com/TryNitoAI/status/2132520797776605672",
+    "likes": 6,
+    "replies": 0,
+    "reposts": 1,
+    "views": 324,
+    "text": "Unless your AI can prove it’s private 👋 https://t.co/7wORVUoOOC"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 54
+ },
+ {
+  "name": "Parloa",
+  "handle": "@parloa",
+  "profile_url": "https://x.com/parloa",
+  "followers": 818,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "https://www.parloa.com/",
+  "location": "New York | Berlin I London",
+  "joined": "Apr 2024",
+  "bio": "AI agents for the world's most customer centric enterprises 💡",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T10:31:14Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/parloa/status/2133510324921757935",
+    "likes": 4,
+    "replies": 2,
+    "reposts": 0,
+    "views": 239,
+    "text": "Design is a conversation every Parloan participates in.\\\n\\\nToday we’re sharing our refreshed brand language.\\\n\\\nA design system brought to life everywhere from billboards in San Francisco to product demos in Istanbul.\\\n\\"
+   },
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/parloa/status/2133150703191249183",
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "views": 110,
+    "text": "Teams should give their AI agents a revenue target. \\\n\\\nBecause when leads go cold, appointment slots sit empty and payment reminders aren’t sent, revenue is lost. \\\n\\\nThe problem? It's capacity. No team can make every o"
+   },
+   {
+    "date": "Dec 14, 2026",
+    "url": "https://x.com/parloa/status/2132475714444185796",
+    "likes": 1,
+    "replies": 1,
+    "reposts": 0,
+    "views": 92,
+    "text": "Your CSAT looks strong. But do you know if that average is hiding a frustrated customer or a serious compliance failure?\\\n\\\nParloa's Relationship Score, built on Parloa Lens, is a single composite metric that shows how y"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 55
+ },
+ {
+  "name": "Luxor Agent Cloud",
+  "handle": "@luxorcloud",
+  "profile_url": "https://x.com/luxorcloud",
+  "followers": 845,
+  "badge": "Gold (Business)",
+  "ai_category": "AI infrastructure & models",
+  "website": "https://luxor.ai",
+  "location": "San Francisco, CA",
+  "joined": "Jan 2025",
+  "bio": "Cloud infrastructure for code and AI agents: Sandboxes, Runners, and AI Code Reviewer. Built by @luxor.",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T18:35:50Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/luxorcloud/status/2133632278765130183",
+    "likes": 2,
+    "replies": 0,
+    "reposts": 0,
+    "views": 1377,
+    "text": "Wonder what other cool ideas could be possible with this..."
+   },
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/luxorcloud/status/2133268422951645515",
+    "likes": 3,
+    "replies": 0,
+    "reposts": 0,
+    "views": 823,
+    "text": "1960s: Records\\\n1980s: Cassettes\\\n2000s: iPods/MP3 players\\\n2026:"
+   },
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/luxorcloud/status/2132982536619929736",
+    "likes": 8,
+    "replies": 0,
+    "reposts": 2,
+    "views": 706,
+    "text": "@SGarvin20 built a game where you scream at your agents in all caps to make them cook faster.\\\n\\\nThis is, as far as we can tell, accurate."
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 56
+ },
+ {
+  "name": "VLM Run",
+  "handle": "@vlmrun",
+  "profile_url": "https://x.com/vlmrun",
+  "followers": 870,
+  "badge": "Gold (Business)",
+  "ai_category": "AI infrastructure & models",
+  "website": "https://vlm.run/",
+  "location": "Santa Clara, CA",
+  "joined": "Jan 2022",
+  "bio": "Visual Intelligence for Developers",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T19:00:15Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/vlmrun/status/2133638422439026779",
+    "likes": 35,
+    "replies": 8,
+    "reposts": 12,
+    "views": 2909,
+    "text": "Chat-completions APIs were built for chat, not for real-time video.\\\n\\\nToday we're launching the @vlmrun Realtime API, built on our new vision runtime. Stream any live video, from a camera or broadcast to a screen share,"
+   },
+   {
+    "date": "Dec 10, 2026",
+    "url": "https://x.com/vlmrun/status/2131087239690252563",
+    "likes": 9,
+    "replies": 1,
+    "reposts": 1,
+    "views": 396,
+    "text": "New: Inkling 2 Mini from @thinkymachines on the @vlmrun Gateway.\\\n\\\nAn open-weight VLM for visual tasks, agents, coding, chat and RAG.\\\n\\\n26.4B params, 3.4B active. https://t.co/dtg9PddMTI"
+   },
+   {
+    "date": "Dec 9, 2026",
+    "url": "https://x.com/vlmrun/status/2130786809542254609",
+    "likes": 11,
+    "replies": 1,
+    "reposts": 2,
+    "views": 432,
+    "text": "At 5.1 ms vs 28.8 ms per image, ViTPose+ Large on @vlmrun Gateway is 5.6x faster than the native PyTorch equivalent.\\\n\\\nSame open weights, served as an optimized runtime. https://t.co/zLabj5WDkk"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 57
+ },
+ {
+  "name": "REAX",
+  "handle": "@reaxlabs",
+  "profile_url": "https://x.com/reaxlabs",
+  "followers": 880,
+  "badge": "Gold (Business)",
+  "ai_category": "AI infrastructure & models",
+  "website": "https://REAX.co",
+  "location": "@bittensor",
+  "joined": "Sep 2026",
+  "bio": "Decisions at reflex speed: fast open decision models.",
+  "last_post_date": "Dec 16, 2026",
+  "last_post_iso": "2026-12-16T22:22:20Z",
+  "recent_posts": [
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/reaxlabs/status/2133326888114499782",
+    "likes": 7,
+    "replies": 0,
+    "reposts": 1,
+    "views": 213,
+    "text": "REAX 1.5 now also runs on @KubeTEEAI, inside a TEE. Thanks, KubeTEE!\\\n\\\nhttps://t.co/kGCwk97dse"
+   },
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/reaxlabs/status/2132766904062288163",
+    "likes": 73,
+    "replies": 6,
+    "reposts": 18,
+    "views": 36125,
+    "text": "Faster. Smarter. Cheaper.\\\nPick three.\\\n\\\nMeet REAX 1.5, our strongest open decision model yet by our internal evals.\\\nhttps://t.co/SgokrO5t5O https://t.co/dyygv9okr7"
+   },
+   {
+    "date": "Dec 8, 2026",
+    "url": "https://x.com/reaxlabs/status/2130362009627787551",
+    "likes": 72,
+    "replies": 15,
+    "reposts": 14,
+    "views": 3506,
+    "text": "Introducing Secret Guard 🛡️\\\n\\\nA free, open-source local proxy that stops coding agents sending API keys, passwords and seed phrases to AI providers.\\\n\\\nOne command guards Claude Code, Codex, OpenCode, Hermes, OpenClaw +"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 58
+ },
+ {
+  "name": "Eon.io",
+  "handle": "@Eon_io_",
+  "profile_url": "https://x.com/Eon_io_",
+  "followers": 885,
+  "badge": "Gold (Business)",
+  "ai_category": "Other AI products & research",
+  "website": "https://www.eon.io/",
+  "location": "New York, NY",
+  "joined": "Nov 2024",
+  "bio": "Intelligent Cloud Infra for Backup, Data Lakes, & AI.",
+  "last_post_date": "Dec 17, 2026",
+  "last_post_iso": "2026-12-17T19:03:51Z",
+  "recent_posts": [
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/Eon_io_/status/2133639327372689797",
+    "likes": 6,
+    "replies": 1,
+    "reposts": 1,
+    "views": 594943,
+    "text": "A new Era is here. 🧡\\\n\\\nYou can now fast-forward a simulated enterprise by a month, rewind, change a single detail and see how your AI agent responds.\\\n\\\nWe’re excited to see what you build (and break).\\\n\\\nTry it yoursel"
+   },
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/Eon_io_/status/2132886858996519381",
+    "likes": 2,
+    "replies": 0,
+    "reposts": 0,
+    "views": 151,
+    "text": "Your backup software is supposed to protect your data. It shouldn’t give attackers another way in.\\\n\\\nEarlier this month, two critical vulnerabilities in Veeam’s backup management console and a high-severity vulnerabilit"
+   },
+   {
+    "date": "Dec 14, 2026",
+    "url": "https://x.com/Eon_io_/status/2132537810179829824",
+    "likes": 2,
+    "replies": 0,
+    "reposts": 0,
+    "views": 11119,
+    "text": "usually we help you find your data. nice to be the search result for once 🤝"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 59
+ },
+ {
+  "name": "Nasiko",
+  "handle": "@nasiko",
+  "profile_url": "https://x.com/nasiko",
+  "followers": 887,
+  "badge": "Gold (Business)",
+  "ai_category": "Other AI products & research",
+  "website": "https://www.nasiko.com/",
+  "location": "Palo Alto, California",
+  "joined": "Jul 2023",
+  "bio": "Redefining Agentic Intelligence",
+  "last_post_date": "Dec 18, 2026",
+  "last_post_iso": "2026-12-18T07:28:42Z",
+  "recent_posts": [
+   {
+    "date": "Dec 18, 2026",
+    "url": "https://x.com/nasiko/status/2133826777332199709",
+    "likes": 5,
+    "replies": 0,
+    "reposts": 0,
+    "views": 164,
+    "text": "At NeurIPS 2026, we explored the challenges of human oversight and shared memory in multi-agent systems.\\\n\\\nA dinner, a research paper, and some important questions about the future of agentic AI.\\\n\\\nHere's the story. 👇 "
+   },
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/nasiko/status/2133607571101557023",
+    "likes": 2,
+    "replies": 1,
+    "reposts": 0,
+    "views": 51,
+    "text": "How should AI agents be priced? Seat, usage, or outcome?\\\n\\\nHard to say until you know what one agent run costs. One task can mean dozens of LLM calls, and the bill shows one line.\\\n\\\nNasiko tracks AI agent costs step by"
+   },
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/nasiko/status/2133118059418468610",
+    "likes": 13,
+    "replies": 6,
+    "reposts": 1,
+    "views": 1329,
+    "text": "Introducing the @firecrawl integration.\\\n\\\nAgents can now crawl documentation, retrieve linked pages as Markdown, and verify technical claims against source references.\\\n\\\nWe built a Docs Reviewer to demonstrate how it w"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 60
+ },
+ {
+  "name": "VeWorld.ai",
+  "handle": "@VeWorldAI",
+  "profile_url": "https://x.com/VeWorldAI",
+  "followers": 894,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "http://veworld.ai",
+  "location": "Not verified",
+  "joined": "May 2026",
+  "bio": "Create & hire specialized AI agents. No code needed. Built on VeChain.",
+  "last_post_date": "Dec 18, 2026",
+  "last_post_iso": "2026-12-18T09:28:22Z",
+  "recent_posts": [
+   {
+    "date": "Dec 18, 2026",
+    "url": "https://x.com/VeWorldAI/status/2133856890975096991",
+    "likes": 17,
+    "replies": 1,
+    "reposts": 2,
+    "views": 59170,
+    "text": "Sometimes we forget how small our AI bubble is.\\\n\\\nWhile we're comparing models, experimenting with agents and discussing the latest AI capabilities, there are people who are only just discovering what AI can do for them"
+   },
+   {
+    "date": "Dec 17, 2026",
+    "url": "https://x.com/VeWorldAI/status/2133605684507787542",
+    "likes": 43,
+    "replies": 3,
+    "reposts": 14,
+    "views": 4795,
+    "text": "You’re the one people come to for that one thing you know well. \\\n\\\nNow your agent can share it with everyone who needs it, and earn for you while it does.\\\n\\\nCreator Earning is now live on VeWorld AI. https://t.co/b2rTD"
+   },
+   {
+    "date": "Dec 16, 2026",
+    "url": "https://x.com/VeWorldAI/status/2133098658400965076",
+    "likes": 31,
+    "replies": 0,
+    "reposts": 4,
+    "views": 135224,
+    "text": "There's something exciting about AI enabling not just greater productivity but new social experiences too.\\\n\\\nThe fact that you could simply talk to AI/a screen to set things up and jump straight into the experience is k"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 61
+ },
+ {
+  "name": "Keiki",
+  "handle": "@onkeiki",
+  "profile_url": "https://x.com/onkeiki",
+  "followers": 938,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "https://onkeiki.link/lander",
+  "location": "Not verified",
+  "joined": "Aug 2026",
+  "bio": "Infrastructure for conversational agents",
+  "last_post_date": "Dec 11, 2026",
+  "last_post_iso": "2026-12-11T02:01:21Z",
+  "recent_posts": [
+   {
+    "date": "Dec 11, 2026",
+    "url": "https://x.com/onkeiki/status/2131207679599116795",
+    "likes": 78,
+    "replies": 47,
+    "reposts": 7,
+    "views": 16621,
+    "text": "Along with @MonidHQ, we’re giving away $6,750 in credits to the builders who make the best iMessage agents that kill a subscription.\\\n\\\nTake a product people pay a subscription for. Build its replacement as an iMessage a"
+   },
+   {
+    "date": "Dec 7, 2026",
+    "url": "https://x.com/onkeiki/status/2129977487602168113",
+    "likes": 7,
+    "replies": 0,
+    "reposts": 0,
+    "views": 4666,
+    "text": "MARU!"
+   },
+   {
+    "date": "Dec 4, 2026",
+    "url": "https://x.com/onkeiki/status/2128918521144909943",
+    "likes": 3,
+    "replies": 0,
+    "reposts": 1,
+    "views": 3222,
+    "text": "You can use me for your Shopify stores!!"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 62
+ },
+ {
+  "name": "Sable",
+  "handle": "@SableHQ",
+  "profile_url": "https://x.com/SableHQ",
+  "followers": 965,
+  "badge": "Gold (Business)",
+  "ai_category": "AI agents & assistants",
+  "website": "https://sable.ai/",
+  "location": "San Francisco, CA",
+  "joined": "Jul 2026",
+  "bio": "Building Aidan, the first AI that leads real-time conversations on your live product interface. Give every customer a human-grade interaction.",
+  "last_post_date": "Dec 15, 2026",
+  "last_post_iso": "2026-12-15T18:33:32Z",
+  "recent_posts": [
+   {
+    "date": "Dec 15, 2026",
+    "url": "https://x.com/SableHQ/status/2132906921976111526",
+    "likes": 426,
+    "replies": 5,
+    "reposts": 25,
+    "views": 104769,
+    "text": "Aidan's improvement engine now extends to Slack \\\n\\\nWhen Aidan encounters a question he can’t answer, he searches your team’s conversations, surfaces an answer, and asks for your approval. And if he finds that a pitch re"
+   },
+   {
+    "date": "Dec 11, 2026",
+    "url": "https://x.com/SableHQ/status/2131452707802390787",
+    "likes": 1058,
+    "replies": 16,
+    "reposts": 55,
+    "views": 215936,
+    "text": "@NotionHQ is shipping faster than ever. Every release brings a new wave of customers eager to understand how it can solve their problems.\\\n\\\nAidan allows Notion to scale its best pitch to every customer and prospect.\\\n\\\n"
+   },
+   {
+    "date": "Dec 2, 2026",
+    "url": "https://x.com/SableHQ/status/2128187858594959374",
+    "likes": 54,
+    "replies": 7,
+    "reposts": 13,
+    "views": 164037,
+    "text": "Leading real-time sales conversations takes far more than a face and a voice. It requires human-grade capabilities. \\\n\\\nTo learn more about how Aidan works, check out this page: https://t.co/c30CdspWX7 https://t.co/nbCxo"
+   }
+  ],
+  "verified_on": "Dec 18, 2026",
+  "rank": 63
+ }
+]
